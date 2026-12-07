@@ -1,0 +1,77 @@
+{
+  "pdf_page": 120,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "111",
+  "entries": [
+    {
+      "index_number": "574",
+      "heading_above": "",
+      "title": "Cēkkiḻārin iyaṟkai puṉaivu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "1 Mukavurai 2 Nāṉilap pākupīṭu 3 Marutam 4 Kuriñci 5 Mullai 6 Neytal 7 Paruvakāla nikaḻccikaḷ 8 Cōlai varuṇanai 9 Iyaṟkaiyiṉkan pakti veḷippīṭu 10 Iyaṟkaiyum icaiyum 11 Aṇinayam 12 Uvamamāyniṉṟa iyaṟkai 13 Muṭivurai",
+      "notes": "The final n of 'Cēkkiḻārin' in the title shows no underline; copied as printed. 'pākupīṭu' (item 2) and 'Kuriñci' (plain r) are as printed. 'varu-ṇanai' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "575",
+      "heading_above": "",
+      "title": "Cēkkiḻār tanta cēyiḻaiyār mūvar",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "54",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Pāttirap paṭaippu 3 Cēkkiḻār perumīṉum ilaṅkō aṭikaḷum 4 Mēṉaṭṭu ilakkiyaṅkaḷuṭaṉ oppu nōkku 5 Camayamum makaḷirum 6 Cēkkiḻāriṉ collōviyam 7 Muṭivurai",
+      "notes": "'perumīṉum' and 'Mēṉaṭṭu' (no macron on the second a) are as printed; the ō of 'nōkku' and the ṭ of 'Muṭivurai' are partly broken."
+    },
+    {
+      "index_number": "576",
+      "heading_above": "",
+      "title": "Cilampil ciṟu pāttiraṅkaḷ (makaḷir maṭṭum)",
+      "language_marker": "T",
+      "author": "Raju, P",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "56",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Cilampiṉ ciṟappu 3 Pāttirappaṭaippu 4 Kavunti aṭikaḷ 5 Mātari 6 Tēvanti 7 Vacanta mālai 8 Maturā pati 9 Aṭyai 10 Ūr aravam kēṭṭa orutti 11 Cēramātēvi 12 Aṭittōḷi 13 Kaṇṇakiyiṉ tāy 14 Kōvalaṉiṉ tāy 15 Muṭivurai",
+      "notes": "'Aṭyai' (item 9) and lower-case 'kēṭṭa' are as printed; the ā of the second 'tāy' is faint."
+    },
+    {
+      "index_number": "577",
+      "heading_above": "",
+      "title": "Cilampil iyaṟkai iṟanta nikaḻccikaḷ",
+      "language_marker": "T",
+      "author": "Rajieya, M. k.",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "K",
+      "pages": "2 + 126 + 3",
+      "abstract": "",
+      "table_of_contents": "Mukavurai. 1 Iyaṟkai iṟattal 2 Cilampiṉ iyaṟkai iṟanta nilai 3 Kaṟpaṉaiyum iyaṟkai iṟattalum 4 Cilampil pēykaḷ nilai 5 Iyaṟkai iṟanta nilaiyil teyva iṭupīṭu 6 Cilampil iyaṟkai iṟaṉta purāṇa nikaḻccikkaḷ 7 Kiḷaik kataikaḷil iyaṟkai iṟanta nilai 8 Kāppiyat talaivarkaḷiṉ iyaṟkai iṟanta ceyalkaḷ 9 Uruvattai māṟṟutal. Tuṇai nūṟkaḷ",
+      "notes": "Author printed with lower-case 'k.'. In item 2 the 'n' of 'iṟanta' is broken/missing in print (reads 'iṟa ta'). In item 6 'iṟaṉta' has an underlined n, as printed. 'māṟṟutal' in item 9: the vowel mark is broken, ā is a best reading. The a of 'talaivarkaḷiṉ' is broken."
+    },
+    {
+      "index_number": "578",
+      "heading_above": "",
+      "title": "Cilampil kaṇṇaki",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "58",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Kaṇṇakiyiṉ tirumaṇamum ilvāḻkkaiyum 3 Kaṇavaṉ paktiyum iṟaipaktiyum 4 Peṇmaiyiṉ perumai 5 Kaṇṇakiyiṉ aṟappuraṭci 6 Pattiṉit teyvam 7 Kaṇṇaki Mātavi oppīṭu 8 Kaṇṇakiyiṉ paṇpu nalaṉkaḷ 9 Muṭivurai",
+      "notes": "Contents continue at the top of the next page (from 'perumai 5 ...'); merged here. The ṇ in 'tirumaṇamum' and 'Peṇmaiyiṉ' is broken in print; best reading."
+    }
+  ]
+}

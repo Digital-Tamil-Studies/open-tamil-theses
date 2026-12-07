@@ -1,0 +1,77 @@
+{
+  "pdf_page": 204,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "195",
+  "entries": [
+    {
+      "index_number": "1020",
+      "heading_above": "",
+      "title": "Pārati pāṭalkaḷil pakti ilakkiyattiṉ tākkam",
+      "language_marker": "T",
+      "author": "Venkataraman, S",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "63",
+      "abstract": "",
+      "table_of_contents": "Pakuti I Pāratiyum 1 Tirunāvukkaracarum 2 Toṇṭaraṭippoṭi yāḻvārum 3 Māṇikkavācakarum 4 Periyāḻvārum 5 Āṇṭāḷum 6 Nammāḻvārum Pakuti II Pāratiyum 1 Tāyumāṉavarum 2 Kōpāla kiruṣṇa Pāratiyum 3 Irāmaliṅkarum 4 Nāṭōṭi paktip pāṭalkaḷum Pakuti III 1 Pārati marapu pōṟṟutalum marapu putuppittalum 2 Pāratiyiṉ tattuvam",
+      "notes": "'Pakuti I', 'Pakuti II' and 'Pakuti III' are printed in italics. 'Toṇṭa-raṭippoṭi', 'Periyāḻ-vārum' and 'Pārati-yum' are hyphenated across line breaks and joined. The marks under l in 'yāḻvārum', 'Periyāḻvārum' and 'Nammāḻvārum' are short bars (read as ḻ). 'Tirunāvukkaracarum' is printed with plain n."
+    },
+    {
+      "index_number": "1021",
+      "heading_above": "",
+      "title": "Pārati tācaṉār kavitaikaḷil camutāyappārvai",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "59",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Vāḻvum vaḻiyum 3 Kaviñarum camutāyamum 4 Camutāya nōkku 5 Camutāyac cīrtiruttam",
+      "notes": "No author printed. 'camutā' ends a line with no hyphen printed and 'yamum' begins the next; joined as one word. The marks under l in 'Vāḻvum' and 'vaḻiyum' are short bars (read as ḻ)."
+    },
+    {
+      "index_number": "1022",
+      "heading_above": "",
+      "title": "Pārati tācaṉil iyaṟkai",
+      "language_marker": "T",
+      "author": "Doctor Nazeemdeen, S. P",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "K",
+      "pages": "xi+162+14",
+      "abstract": "",
+      "table_of_contents": "Aṟimukam. Pāvēntaraip parric cila coṟkaḷ 1 Iyaṟkaiyum Pārati tācaṉum 2 Uṇarcci veliyīṭṭil iyaṟkai 3 Kaṟpaṉai, Uvamai, Uruvakam 4 Ulakiyal payanul iyaṟkai 5 Iyaṟkai aṟiviyal karuttukkaḷ 6 Pāratitācaṉ pāṭalkaḷil iyaṟkai. uyirkaḷ peṟum paṅku. Piṉṉiṇaippu. Aṭṭavaṇai. Payaṉ paṭṭa nūṟkaḷ",
+      "notes": "Published. 1973 Meenatchi puttaka Nilayam, Madurai. Author line printed as 'Doctor Nazeemdeen, S. P'. As printed: 'parric' (plain r r), 'veliyīṭṭil' (plain l), 'payanul' (plain n, plain l)."
+    },
+    {
+      "index_number": "1023",
+      "heading_above": "",
+      "title": "Pāratitācaṉ kavitaikaḷ",
+      "language_marker": "T",
+      "author": "Anbhalakan, P",
+      "degree": "MOL",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "114+9",
+      "abstract": "Muṉṉurai. Vāḻkkai varalāṟu. Pāratitācaṉiṉ paṭaippukkaḷ. Tamiḻk kaviñar. Kaṟpaṉaik kaviñar. Puraṭcik kaviñar. Uvamaik kaviñar. Camutāyak kaviñar. Kātaṟ kaviñar. Muṭivurai. Piṟcērkkai",
+      "table_of_contents": "",
+      "notes": "'paṭaippuk-kaḷ' is hyphenated across a line break and joined. The marks under l in 'Vāḻkkai' and 'Tamiḻk' are short bars (read as ḻ)."
+    },
+    {
+      "index_number": "1024",
+      "heading_above": "",
+      "title": "Pāratitācaṉ kavittiṟaṉ",
+      "language_marker": "T",
+      "author": "Sankara kumaru Chettiyar, C",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "54",
+      "abstract": "",
+      "table_of_contents": "1 Uḷḷaṅkavar kaḷvaṉ: 2 Kavivāḻvu 3 Iyaṟkai 4 Tamiḷk kātal 5 Uvamaikaḷ 6 Camutāyam 7 Muṭivurai",
+      "notes": "Contents list is printed at the top of the next page (printed page 196); merged here. The mark under l in 'Kavivāḻvu' is a short bar (read as ḻ). The mark under l in 'Tamiḷk' looks like a heavy dot, against the usual spelling 'Tamiḻk'; kept as printed (ḷ), but the mark is blotted and doubtful. A colon follows 'kaḷvaṉ' as printed."
+    }
+  ]
+}

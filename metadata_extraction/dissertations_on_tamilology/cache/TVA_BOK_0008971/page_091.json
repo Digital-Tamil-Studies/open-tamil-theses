@@ -1,0 +1,91 @@
+{
+  "pdf_page": 91,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "82",
+  "entries": [
+    {
+      "index_number": "426",
+      "heading_above": "",
+      "title": "Puṟanāṉūṟṟil Pāṭāṇ tiṇai",
+      "language_marker": "T",
+      "author": "Gnanasambandan, M",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Tolkāppiya marapum pāṭāṇum 3 Peṟṟōrum pāṭiyōrum 4 Tuṟaip pakuppum pāṭalkaḷum 5 Araciyaḷ paṇpu 6 Centamiḻp pulavar cenneṟi 7 Kāvalar pāvalar aṉpiṉ tiṟam 8 Varalāṟu 9 Tamiḻariṉ kaṭavuṭ koḷkai 10 Kalaiyaṟivu 11 Ilakkiyac cuvaiyum aṇi nalaṉum 12 Muṭivurai",
+      "notes": "'Araciyaḷ' appears to be printed with a dot under the final l; 'pāṭāṇum' has a damaged ṇ."
+    },
+    {
+      "index_number": "427",
+      "heading_above": "",
+      "title": "Puṟanāṉūṟṟil pāṭāṇ tiṇai",
+      "language_marker": "T",
+      "author": "Jayaraj, J",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "56",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai 2 Pāṭāṇ tiṇaiyil pōrttuṟai 3 Vāḻttiyal tuṟai 4 Paricil tuṟai 5 Aṟṟuppaṭai 6 Tamiḻar nākarikam",
+      "notes": "No numeral '1' is printed before 'Muṉṉurai'. 'Aṟṟuppaṭai' is printed without a macron on A."
+    },
+    {
+      "index_number": "428",
+      "heading_above": "",
+      "title": "Puṟanāṉūṟṟil pāṭāṇ tiṇaip pāṭalkaḷ",
+      "language_marker": "T",
+      "author": "Madavan, K",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "429",
+      "heading_above": "",
+      "title": "Puṟanāṉūṟṟil tamiḻar vīram",
+      "language_marker": "T",
+      "author": "Lakshmanan, E",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "72",
+      "abstract": "",
+      "table_of_contents": "1 Nuḻaivāyil 2 Puṟanāṉūṟu 3 Vīram 4 Māṉa vīram 5 Tiyāka vīram 6 Koṭai vīram 7 Taṟukaṇ vīram 8 Vīrar iyalpu",
+      "notes": ""
+    },
+    {
+      "index_number": "430",
+      "heading_above": "",
+      "title": "Puṟanāṉūṟṟil taṉṉuṇarccip pāṭalkaḷ",
+      "language_marker": "T",
+      "author": "Fathima, J",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "1 Taṉṉuṇarccip pāṭal atippaṭai viḷakkam 2 Cōkam tanta cuṭark kavitaikaḷ 3 Perumitam poṅkum puṟap pākkaḷ 4 Kātal kaṉinta taṉṉuṇarvup pākkaḷ",
+      "notes": "'atippaṭai' shows no dot under the first t."
+    },
+    {
+      "index_number": "431",
+      "heading_above": "",
+      "title": "Puṟanāṉūṟṟu aracap pulavarkaḷ",
+      "language_marker": "T",
+      "author": "Nagalingam pillai, M",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "77",
+      "abstract": "",
+      "table_of_contents": "1 Mukavurai 2 Puṟanāṉūṟum pōrum 3 Vañciṉam 4 Pāvalarum kāvalarum 5 Aracar kaṇṭa aracu 6 Aracar uraitta aṟivurai 7 Makkaḷaip pāṭiya māmaṉṉarkaḷ 8 Kaiyaṟunilai",
+      "notes": ""
+    }
+  ]
+}

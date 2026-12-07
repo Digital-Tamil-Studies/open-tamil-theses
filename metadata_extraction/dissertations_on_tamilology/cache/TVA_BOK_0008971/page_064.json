@@ -1,0 +1,77 @@
+{
+  "pdf_page": 64,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "55",
+  "entries": [
+    {
+      "index_number": "284",
+      "heading_above": "",
+      "title": "Caṅka ilakkiyattil uṭaṉ pōkku",
+      "language_marker": "T",
+      "author": "Pakyavathi, S",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "61",
+      "abstract": "",
+      "table_of_contents": "1 Nūṉmukam 2 Uṭaṉpōkku etaṉāl 3 Talaivaṉum talaiviyum 4 Uṭaṉ pōkkil tōḻi 5 Uṭaṉpōkkil cevili 6 Uṭaṉpōkkil naṟṟāy 7 Uṭaṉpōkkil kaṇṭār 8 Potuc ceytikaḷ 9 Ciṟantu niṟkum pulavar",
+      "notes": ""
+    },
+    {
+      "index_number": "285",
+      "heading_above": "",
+      "title": "Caṅka ilakkiyattil uvamaikaḷ",
+      "language_marker": "T",
+      "author": "Srinivasan, R",
+      "degree": "PhD",
+      "year": "1971",
+      "university_code": "Ms",
+      "pages": "8 + 224 + 68",
+      "abstract": "Published. 1973 Aniyakam",
+      "table_of_contents": "Muṉṉurai 1 Caṅka ilakkiya uvamaiyum ataṉ vakaikaḷum 2 Uvama urupukaḷ 3 Caṅka ilakkiyattil uruvakaṅkaḷ 4 Uvamaiyil colliyal marapukaḷ 5 Uvamai nayaṅkaḷum taṉic ciṟappukkaḷum 6 Caṅka ilakkiya uvamaikaḷiṉ poruḷ marapukaḷ 7 Caṅka ilakkiyattil uḷḷuṟaiyum iṟaicciyum. Piṉṉiṇaippukkaḷ. Nūṟpaṭṭiyal",
+      "notes": "The annotation is a contents list followed by a publication note; the publication note is in abstract. The last digit of the page count is broken: read as 68, could be 63. 'uvamaikaḷiṉ' (item 6) is garbled in print, with what looks like a stray dotted t before the final ṉ."
+    },
+    {
+      "index_number": "286",
+      "heading_above": "",
+      "title": "Caṅka kāla auvaiyār",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "Mi",
+      "pages": "92",
+      "abstract": "",
+      "table_of_contents": "1 Auvaiyār 2 Auvaiyār pāṭiya pāṭalkaḷ 3 Auvai tarum muccuvaikaḷ 4 Akapporuḷ pāttiraṅkaḷ 5 Akattil puṟam 6 Varalāṟum marapum 7 Uvamai 8 Iyaṟkai 9 Collāṭcittiṟaṉ 10 Niṟaivurai",
+      "notes": "No author printed. In item 2 'pāṭalkaḷ' the ṭ has dropped out in print (reads 'pā alkaḷ'); in item 4 the macron of 'pāttiraṅkaḷ' is damaged. 'Collāṭcit-tiṟaṉ' is hyphenated across a line break and joined here; it may be two words (Collāṭcit tiṟaṉ)."
+    },
+    {
+      "index_number": "287",
+      "heading_above": "",
+      "title": "Caṅka kālap peṇpāṟ pulavar pāṭaṟpāṅku",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "99",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Caṅka kāla makaḷir nilai 3 Caṅkakālap peṇpāṟ pulavarkaḷ 4 Vīram pāṭiya makaḷir 5 Peṇpāṟ pulavarkaṭkum puravalarkaṭkum iṭaiyē uḷḷa toṭarpu 6 Makaḷir kaiyāṇṭa uvamaikaḷ 7 Uṇarcci 8 Muṭivurai",
+      "notes": "No author printed."
+    },
+    {
+      "index_number": "288",
+      "heading_above": "",
+      "title": "Caṅkakālattil camūkat toṇṭu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "78",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No author printed. Last entry on the page; the next page begins directly with entry 289, so there is no annotation."
+    }
+  ]
+}

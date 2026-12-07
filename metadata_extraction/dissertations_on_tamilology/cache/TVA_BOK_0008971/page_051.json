@@ -1,0 +1,63 @@
+{
+  "pdf_page": 51,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "42",
+  "entries": [
+    {
+      "index_number": "223",
+      "heading_above": "",
+      "title": "A Critical review of Tamil moḻiyiṉ varalāṟu",
+      "language_marker": "",
+      "author": "Neethivanan, J",
+      "degree": "MA",
+      "year": "1962",
+      "university_code": "A",
+      "pages": "71",
+      "abstract": "",
+      "table_of_contents": "1 Introduction 2 Internal and external history 3 Influence of Sanskrit 4 Three fold classification 5 Development of the grammar 6 Scientific approach to the study of origin 7 Characteristic features of Tamil language 8 Gradual changes in a living language 9 Reforms to be made 10 Conclusion. Notes. The summary of Tamil moḻiyiṉ varalāṟu. Bibliography",
+      "notes": ""
+    },
+    {
+      "index_number": "224",
+      "heading_above": "",
+      "title": "A Critical review of tirāviṭattāy",
+      "language_marker": "",
+      "author": "Suseendirarajah, S",
+      "degree": "MA",
+      "year": "1962",
+      "university_code": "A",
+      "pages": "89",
+      "abstract": "",
+      "table_of_contents": "1 Introduction 2 Clumsy remarks on language 3 Un scientific approach 4 Modern method and our author's stand 5 Inconclusive theories 6 An analysis of the reason for the separation of language 7 Dogmatic views 8 Other Dravidian languages: Malayalam, Kannada, Telugu, Tulu. Conclusion. Bibliography. A summary of Tirāviṭattāy",
+      "notes": "'Un scientific' breaks across a line after 'Un' with no hyphen; kept as two words as printed."
+    },
+    {
+      "index_number": "225",
+      "heading_above": "SPEECH",
+      "title": "A Study of the varieties between colloquial speech and written language in Tamil",
+      "language_marker": "",
+      "author": "Ranganayaki Mahapatra",
+      "degree": "PhD",
+      "year": "1962",
+      "university_code": "P",
+      "pages": "367",
+      "abstract": "",
+      "table_of_contents": "Part I Phonology: Phonemics of written language, A note on Tamil orthography, Variations between colloquial speech and written language-Phonemics, Distribution, Phonemic correspondences Part II Morphology: General morphophonemic rules, Nouns, Number, Cases, Pronouns, General remarks on verbs, Bases, Finite verbs, Non-finite verbs Part III Texts Part IV Comparative glossary, etc",
+      "notes": "The P after the year is the university code (Poona), not an initial. A handwritten underline beneath 'PhD' is ignored."
+    },
+    {
+      "index_number": "226",
+      "heading_above": "",
+      "title": "Distribution Characteristics of speech elements in Tamil (An investigation into typology of written Tamil at the phonemic and morphemic levels)",
+      "language_marker": "",
+      "author": "Ganesh Sundaram, P.C",
+      "degree": "PhD",
+      "year": "",
+      "university_code": "P",
+      "pages": "x + 133",
+      "abstract": "Published. 1959 Deccan college, Poona",
+      "table_of_contents": "Preface, etc. 1 The typology of Tamil phonemic distribution 2 The typology of Tamil morpheme distribution. Conclusion. Abbreviation and references. Index of entries made from the text. Name index. Subject index",
+      "notes": "No year printed (line reads 'Ganesh Sundaram, P.C PhD P x+133'); P.C are the author's initials and the following P is the university code. The contents list and publication note are printed at the top of the next page; the publication note is in abstract."
+    }
+  ]
+}

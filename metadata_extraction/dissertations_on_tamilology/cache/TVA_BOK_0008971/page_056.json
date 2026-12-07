@@ -1,0 +1,91 @@
+{
+  "pdf_page": 56,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "47",
+  "entries": [
+    {
+      "index_number": "243",
+      "heading_above": "",
+      "title": "A Critical study of Purananuru",
+      "language_marker": "",
+      "author": "Sanjeevi, N",
+      "degree": "MLitt",
+      "year": "1962",
+      "university_code": "Ms",
+      "pages": "271 + xxxii",
+      "abstract": "",
+      "table_of_contents": "1 Puram and its place in Tamizh literature 2 Political conditions as reflected in puram 3 Civilization and culture as portrayed in puram 4 Ethics, religion and philosophy as revealed in puram 5 Linguistic value and literary excellance of puram. Appendices",
+      "notes": "'excellance' is printed so."
+    },
+    {
+      "index_number": "244",
+      "heading_above": "",
+      "title": "A Critical study of the life sketches of the cankam poets in the chronological order",
+      "language_marker": "",
+      "author": "Indira Subbulakshmi",
+      "degree": "PhD",
+      "year": "1970",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed (line reads 'Indira Subbulakshmi PhD 1970 Ms')."
+    },
+    {
+      "index_number": "245",
+      "heading_above": "",
+      "title": "Adornments of womenfolk as evidenced from (Ancient) Tamil literature",
+      "language_marker": "",
+      "author": "Vasuki, M",
+      "degree": "MLitt",
+      "year": "1964",
+      "university_code": "Ms",
+      "pages": "ix + 214 + xvii + 7",
+      "abstract": "",
+      "table_of_contents": "Introduction 1 Literature as a reflexion of society 2 Literature as a source of history 3 Attire 4 Ornaments 5 Tattooing and thoyyil 6 Toilets 7 Icons 8 Results of foreign contacts. Drawings. Bibliography",
+      "notes": "In the author line 'Vasuki, M MLitt 1964 Ms' the single M is the author's initial; the university code is Ms."
+    },
+    {
+      "index_number": "246",
+      "heading_above": "",
+      "title": "Aiṅkuṟunūṟṟil kuṟiñci",
+      "language_marker": "T",
+      "author": "Sakunthala, T",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "64",
+      "abstract": "",
+      "table_of_contents": "1 Tōṟṟuvāy 2 Tiṇai ārāycci 3 Uvamai nalam 4 Iyaṟkai varuṇaṉai 5 Uḷḷuṟai uvamam 6 Iṟaicci 7 Nāṭaka māntar 8 Kavitai nayam 9 Mutalum karuvum 10 Varalāṟṟuk kuṟippukaḷ 11 Iṟuvāy",
+      "notes": "The T after 'Sakunthala,' in the author line is the author's initial; the T ending the title line is the language marker."
+    },
+    {
+      "index_number": "247",
+      "heading_above": "",
+      "title": "Aiṅkuṟunūṟṟil neytal",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "55",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Nūl pulavar kālam 3 Tiṇaip pākupāṭu 4 Neytaliṟ putumai 5 Nūliṉ ciṟappu 6 Talai makkaḷ 7 Tōḻi 8 Muṭivurai",
+      "notes": "No author and no year printed (line reads 'MA Mi 55')."
+    },
+    {
+      "index_number": "248",
+      "heading_above": "",
+      "title": "Aiṅkuṟunūṟu marutam",
+      "language_marker": "T",
+      "author": "Natarajan, A",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "63",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Nuvalun tiṟaṉ 3 Marutattiṇai māntarkaḷ 4 Eṇ cuvaikaḷ 5 Marutattiṇaic ceytikaḷ",
+      "notes": "In the author line 'Natarajan, A MA 1971 Mi 63' the A is the author's initial; the university code is Mi."
+    }
+  ]
+}

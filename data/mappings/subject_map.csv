@@ -1,0 +1,53 @@
+source_id,printed,subject_ids
+dot,Ancient literature,sangam-literature
+dot,Epics,epics
+dot,Modern,modern-literature
+dot,Literary Varieties,minor-literary-genres
+dot,Language,grammar-linguistics
+dot,Grammar,grammar-linguistics
+dot,Dialects,dialects;grammar-linguistics
+dot,History and politics,history
+dot,Devotional literature,devotional-literature
+dot,Didactic Literature,didactic-literature
+dot,Art and Culture,art-culture
+dot,Philosophy and Religion,religion-philosophy
+dot,Literary History,literary-history
+dot,Tamil and other Languages,comparative-studies
+dot,Commentaries,commentaries
+dot,Folk Literature,folklore
+dot,Teaching,language-teaching
+dot,Supplement,
+tamiliyal,சங்க இலக்கியம்,sangam-literature
+tamiliyal,காப்பியம்,epics
+tamiliyal,பக்தி இலக்கியம்,devotional-literature
+tamiliyal,நீதிநூல்,didactic-literature
+tamiliyal,நீதிநூல்கள்,didactic-literature
+tamiliyal,புராணம்,puranas
+tamiliyal,சிற்றிலக்கியம்,minor-literary-genres
+tamiliyal,உரையாசிரியர்கள்,commentaries
+tamiliyal,இக்கால இலக்கியம்,modern-literature
+tamiliyal,இக்கால இலக்கியம் - பொது,modern-literature
+tamiliyal,நாவல்,novel;modern-literature
+tamiliyal,சிறுகதை,short-story;modern-literature
+tamiliyal,கவிதை,poetry;modern-literature
+tamiliyal,நாடகம்,drama;modern-literature
+tamiliyal,உரைநடை,prose;modern-literature
+tamiliyal,பயண இலக்கியம்,travel-literature
+tamiliyal,இலக்கியம் - பொது,literature-general
+tamiliyal,இலக்கியக் கொள்கைகள்,literary-theory
+tamiliyal,ஒப்பாய்வு,comparative-studies
+tamiliyal,மொழிபெயர்ப்பு,translation
+tamiliyal,இலக்கணம் - மொழியியல்,grammar-linguistics
+tamiliyal,"சொல்லடைவு, பொருளடைவு, இலக்கணம்",indexes-concordances;grammar-linguistics
+tamiliyal,பெயராய்வு,onomastics
+tamiliyal,நாட்டுப்புறவியல்,folklore
+tamiliyal,சமயம்,religion-philosophy
+tamiliyal,கோயில் ஆய்வு,temple-studies
+tamiliyal,வரலாறு,history
+tamiliyal,கல்வெட்டுக்கள்,epigraphy
+tamiliyal,சுவடியியல்,manuscriptology
+tamiliyal,சமூகவியல்,sociology
+tamiliyal,நுண்கலை,fine-arts
+tamiliyal,திரைப்படம்,cinema
+tamiliyal,இதழியல்,journalism
+tamiliyal,பங்கும் பணியும்,contributions

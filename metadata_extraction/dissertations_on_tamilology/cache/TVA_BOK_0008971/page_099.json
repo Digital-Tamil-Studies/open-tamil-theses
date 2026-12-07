@@ -1,0 +1,77 @@
+{
+  "pdf_page": 99,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "90",
+  "entries": [
+    {
+      "index_number": "465",
+      "heading_above": "",
+      "title": "A critical study of Cēkkiḻār and his historical material",
+      "language_marker": "",
+      "author": "Rajamanickam, M",
+      "degree": "MOL",
+      "year": "",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "Published",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "466",
+      "heading_above": "",
+      "title": "A critical study of St. Gnanacampantar's tevaram",
+      "language_marker": "",
+      "author": "Rajalakshmi, S",
+      "degree": "MLitt",
+      "year": "1963",
+      "university_code": "Ms",
+      "pages": "iii + 218 + 3",
+      "abstract": "",
+      "table_of_contents": "Preface, etc. I Introduction II The religious condition in the age of campantar III Classification of Tirumurai 4 Life history of campantar examined 5 Pilgrimage of campantar 6 The celebrated Civa temples and the places visited by campantar 7 Saivism and Saivite practices as depicted by campantar in his tēvāram 8 Struggle between Saivism and the anti vedic religions of Buddhism and Jainism and the references found in tēvāram 9 Campantar's observation of Nature as seen from the coastal tract. Bibliography",
+      "notes": "Chapter numbering switches from Roman (I, II, III) to Arabic (4 onward) in print; copied as printed."
+    },
+    {
+      "index_number": "467",
+      "heading_above": "",
+      "title": "A critical study of St. Ramalinkar's works",
+      "language_marker": "",
+      "author": "Annamalai, Sp",
+      "degree": "PhD",
+      "year": "1968",
+      "university_code": "Ms",
+      "pages": "25 + 3 + 476",
+      "abstract": "",
+      "table_of_contents": "Part I 1 Introductory 2 Sources of study 3 Our saint's life 4 Our saint's mission 5 Our saint as a social reformer 6 Literary studies : Poems and Prose works Part II 1 Our saint's religion and philosophy 2 Our saint's experiences 3 Our saint's attainments. Index. Bibliograpy",
+      "notes": "'Bibliograpy' is as printed. The italic part numbers look like '1' and '1I' in print; read as I and II."
+    },
+    {
+      "index_number": "468",
+      "heading_above": "",
+      "title": "Akattuṟait tēvāram",
+      "language_marker": "T",
+      "author": "Jeyaraman, C",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "53",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Eṇṇum iṭamum 3 Ceytikaḷ 4 Tiṇaip pākupāṭukaḷ 5 Nayamum nalamum 6 Meypporuḷ 7 Kaiyāḷu kiṉṟa tiṟam 8 Muṭivurai",
+      "notes": "'Kaiyāḷu kiṉṟa' is split over a line break with no hyphen; kept as two words."
+    },
+    {
+      "index_number": "469",
+      "heading_above": "",
+      "title": "A linguistic and critical study of Appar tevaram hymns",
+      "language_marker": "",
+      "author": "Singaravelan, C",
+      "degree": "PhD",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "564",
+      "abstract": "",
+      "table_of_contents": "Part I Linguistic study 1 Phonemics 2 Sandhi 3 Nouns 4 Verbs 5 Appellative verbs 6 Particles 7 Clitics Part II Critical study 1 Introduction 2 Life of Saint Appar 3 Life of Saint Appar examined 4 The age of Appar 5 Devotional mysticism 6 Metre 7 Sanskrit words and ideas 8 Textual variations 9 Social life, customs and manners 10 Appar's Jaina hymns. Appendix. Bibliography",
+      "notes": "The contents list continues at the top of the next page (Part II onward); merged here."
+    }
+  ]
+}

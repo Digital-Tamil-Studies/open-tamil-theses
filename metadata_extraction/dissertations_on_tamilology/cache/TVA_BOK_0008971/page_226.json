@@ -1,0 +1,63 @@
+{
+  "pdf_page": 226,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "217",
+  "entries": [
+    {
+      "index_number": "1136",
+      "heading_above": "",
+      "title": "A Study of administration of the second pandyan empire in the thirteenth century",
+      "language_marker": "T",
+      "author": "Selladhurai gunasingam",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "SL",
+      "pages": "192",
+      "abstract": "",
+      "table_of_contents": "1 Rise and growth of second Pandyan empire 2 System of joint rule by five princes in the empire 3 Nature and the system of monarchy 4 The royal kinship and the right of succession 5 Judicial administration 6 Revenue administration",
+      "notes": "Title printed in English but followed by the marker T."
+    },
+    {
+      "index_number": "1137",
+      "heading_above": "",
+      "title": "Cōḻaṉ pūrva paṭṭayam kūṟum koṇkunāṭṭu ūrkaḷ",
+      "language_marker": "T",
+      "author": "Nachimuthu, K",
+      "degree": "MA",
+      "year": "1969",
+      "university_code": "K",
+      "pages": "3+147",
+      "abstract": "",
+      "table_of_contents": "1 Ūrum pērum 2 Koṅkunāṭṭu varalāṟṟiṉ vaḻiyē 3 Cōḻaṉ pūrva paṭṭayam 4 Āyvu muṟai 5 Āṟai nāṭu 6 Āṉaimalai nāṭu 7 Oṭuvaṅka nāṭu 8 Kāṅkēya nāṭu 9 Kuṟuppu nāṭu 10 Taṭṭaiyūr nāṭu 11 Teṉkarai nāṭu 12 Pūntuṟai nāṭu 13 Mēlkari araiya nāṭu 14 Vaṭakarai nāṭu 15 Vāyaṟaikkāl nāṭu 16 Veṅkāla nāṭu 17 Vaiyāpuri nāṭu 18 Muṭivurai. Tuṇainūlkaḷ. Ūrppeyar akarāti",
+      "notes": "Published. 1969 Jayakumari stores, Nagercoil. The title prints 'koṇkunāṭṭu' with a dot under n (ṇ), while the contents print 'Koṅkunāṭṭu' with a dot above n (ṅ); both kept as printed. 'Cōḻaṉ' (title and item 3) and 'vaḻiyē' have a bar under l (ḻ); 'ūrkaḷ' and 'Tuṇainūlkaḷ' have a dot (ḷ), checked at zoom. 'Vaiyā-puri' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "1138",
+      "heading_above": "",
+      "title": "Community development in Madras state",
+      "language_marker": "",
+      "author": "Natarajan, P",
+      "degree": "MLitt",
+      "year": "1963",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed."
+    },
+    {
+      "index_number": "1139",
+      "heading_above": "",
+      "title": "Cucīntiram kalveṭṭukkaḷil peyarāyvu (Iṭappeyar, Āṭpeyar)",
+      "language_marker": "T",
+      "author": "Nainar, M",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "K",
+      "pages": "2+120+19",
+      "abstract": "",
+      "table_of_contents": "Pakuti I 1 Cucīntiram oru muṉṉurai 2 Cucīntiram kōyil kalveṭṭukkaḷ 3 Peyarāyvu oru aṟimukam 4 Iṭap peyarāyvu oru muṉṉurai 5 Āṭpeyrāyvu oru muṉṉurai 6 Cucīntiram kalveṭṭukkaḷil iṭappeyarkaḷ 7 Cucīntiram kalveṭṭukkaḷil āṭpeyarkaḷ Pakuti II Iṭappeyar akarāti. Āṭpeyar akarāti. Tuṇainūṟkaḷ",
+      "notes": "Contents list is printed at the top of the next page (printed page 218); merged here. 'Pakuti I' and 'Pakuti II' are in italics. 'Iṭap peyarāyvu' (item 4) breaks across a line with no hyphen, kept as two words. 'Āṭpeyrāyvu' (item 5) is as printed. All the l-marks in 'kaḷ'/'kaḷil' are dots (ḷ), checked at zoom."
+    }
+  ]
+}

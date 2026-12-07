@@ -1,0 +1,77 @@
+{
+  "pdf_page": 86,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "77",
+  "entries": [
+    {
+      "index_number": "399",
+      "heading_above": "",
+      "title": "Paṭṭiṉappālai",
+      "language_marker": "",
+      "author": "Gunasekaran",
+      "degree": "MA",
+      "year": "1967",
+      "university_code": "A",
+      "pages": "155",
+      "abstract": "",
+      "table_of_contents": "Introduction. Substance of the poem. A life sketch of the poet. Pāṭṭuṭait talaivaṉ. Similes. Prosody. Literary beauties. Justification of the title. Internal and external references. Civilization. The high culture. The life of the people. Religion during the period of karikala. Karikalan is a neytal king. Karikalan, historical sketch. Commerce and valavan. Conclusion",
+      "notes": ""
+    },
+    {
+      "index_number": "400",
+      "heading_above": "",
+      "title": "Paṭṭiṉappālai",
+      "language_marker": "T",
+      "author": "Veluchamy",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "58",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Aṟimukam 3 Akamum puṟamum 4 Nāṭum nakarum 5 Aracaṉum āṭciyum 6 Vāḻvum vaḷamum 7 Ilakkiya nayam",
+      "notes": ""
+    },
+    {
+      "index_number": "401",
+      "heading_above": "",
+      "title": "Pattuppāṭṭil āṟṟuppaṭai nūrkaḷ",
+      "language_marker": "T",
+      "author": "Rajagopal, K",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "78",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Āṟṟuppaṭai ilakkaṇam tōṟṟam vaḷarcci 3 Āṟṟuppaṭai iyaṟṟiya pulavarkaḷ 4 Āṟṟuppaṭai ilakkaṇapporuttam 5 Tirumurukāṟṟuppaṭaiyiṉ taṉic ciṟappu 6 Āṟṟuppaṭai ilakkiyattil varalāṟṟuk kuṟippukkaḷ 7 Aṟṟuppaṭai ilakkiya nayam 8 Muṭivurai",
+      "notes": "Title is printed 'nūrkaḷ' (r not underlined) and item 7 'Aṟṟuppaṭai' (no macron on A); kept as printed."
+    },
+    {
+      "index_number": "402",
+      "heading_above": "",
+      "title": "Pattuppāṭṭil iyaṟkai",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "59",
+      "abstract": "",
+      "table_of_contents": "1 Mukavurai 2 Pattuppāṭṭil iyaṟkai 3 Maṇṇum viṇṇum 4 Payiriṉamum uyiriṉamum 5 Vilaṅkum puḷḷum 6 Iyaṟkai varuṇaṉaiyil uvamaikaḷ 7 Iyaṟkaiyil kaṟpaṉai 8 Muṭivurai",
+      "notes": "No author printed."
+    },
+    {
+      "index_number": "403",
+      "heading_above": "",
+      "title": "Pattuppāttil kalaikaḷ",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "62",
+      "abstract": "",
+      "table_of_contents": "1 Kalai eṉṟāl eṉṉa 2 Nuṇkalaikaḷ 3 Payaṉ kalaikaḷ 4 Muṭivurai",
+      "notes": "No author and no year printed. In the title the dots under 'tt' of Pattuppāttil are not visible (other entries print Pattuppāṭṭil); given as seen. Contents list is printed at the top of the next page (printed p. 78)."
+    }
+  ]
+}

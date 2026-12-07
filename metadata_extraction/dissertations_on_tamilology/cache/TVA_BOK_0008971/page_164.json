@@ -1,0 +1,91 @@
+{
+  "pdf_page": 164,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "155",
+  "entries": [
+    {
+      "index_number": "808",
+      "heading_above": "",
+      "title": "Kalampakaṅkaḷ oru tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "Vijayalakshmi, P",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "K",
+      "pages": "3+197+6",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai 1 Kalampakam oru viḷakkam 2 Kalampakaṅkaḷ oru kaṇṇōṭṭam 3 Kalampakaṅkaḷil Nantik kalampakam 4 Nantik kalampakattil varalāṟṟuc ceytikaḷ 5 Camayac ceytikaḷ 6 Akattuṟai 7 Uvamaikaḷ 8 Cuvaikaḷ 9 Yāppu 10 Aṟam pāṭiya nilai 11 Tuṇai nūlkaḷ",
+      "notes": "'Kalampakaṅ-kaḷ', 'kalampa-kam' and 'Cama-yac' are hyphenated across line breaks and joined. 'Muṉṉurai' is unnumbered, as printed."
+    },
+    {
+      "index_number": "809",
+      "heading_above": "",
+      "title": "Kaḷavaḻi nāṟpatu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "57",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Kiḻkkaṇakku nūlkaḷ 3 Kaḷavaḻi nāṟpatu 4 Pāṭiṉōr, pāṭappaṭṭōr 5 Poykaiyār vēṇṭiya paricu 6 Nūlporuḷ 7 Kaḷattiṉ kāṭci 8 Kaṟpaṉaiyum kavittiṟaṉum 9 Kaḷavaḻiyum paraṇiyum",
+      "notes": "No author or year printed. In 'Kaḷavaḻi' (title, item 3, item 9) the first l has a dot (ḷ) and the second a short bar (ḻ); in item 9 the bar is faint. 'Kiḻkkaṇakku' is printed with short i (no macron) and a bar under l. 'kavittiṟa-ṉum' is hyphenated across a line break and joined. 'Nūlporuḷ' printed with plain l."
+    },
+    {
+      "index_number": "810",
+      "heading_above": "",
+      "title": "Kaliṅkattupparaṇi ōr āyvu",
+      "language_marker": "T",
+      "author": "Pankajam",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed. Author printed without an initial."
+    },
+    {
+      "index_number": "811",
+      "heading_above": "",
+      "title": "Kaliṅkattup paraṇi ōr ilakkiyat tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "58",
+      "abstract": "",
+      "table_of_contents": "1 Ceyaṅkoṇṭār kāṭṭum varalāṟṟuc cāṉṟukaḷ 2 Putiya kaṟpaṉaikaḷ 3 Nakaic cuvaik kāṭcikaḷ 4 Akkālap paḻakka vaḻakkaṅkaḷ 5 Purāṇa varalāṟukaḷ 6 Muṭivurai",
+      "notes": "No author or year printed. The marks under l in 'paḻakka' and 'vaḻakkaṅkaḷ' are faint flat bars (read as ḻ). 'varalāṟukaḷ' is printed with a single ṟ."
+    },
+    {
+      "index_number": "812",
+      "heading_above": "",
+      "title": "Kantar antāti",
+      "language_marker": "",
+      "author": "Tirumal, K",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "78+6",
+      "abstract": "Introduction. The life history of the author. The hero of the work. Literary merit. Love theme songs. Philosophical and puranic references. Bibliography. Appendix",
+      "table_of_contents": "",
+      "notes": "No language letter is printed after the title, though the title is Tamil. 'Philoso-phical' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "813",
+      "heading_above": "",
+      "title": "Kaṭampar kōyil ulā",
+      "language_marker": "",
+      "author": "Chandramurthi, K",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "A",
+      "pages": "98",
+      "abstract": "Introduction. Kaṭampar kōyil ulā. The author, place, religion, family and age. The verses of the ulā. Substance. Holy places described. Criticism of the subject matter and parallels. Similes and metaphors. Prosody. The stories from purana. Role of this ulā in Tamil literature. Conclusion. Appendix: Subject index, references",
+      "table_of_contents": "",
+      "notes": "Abstract continues at the top of the next page (printed page 156) from 'The stories from purana'; merged here. No language letter is printed after the title, though the title is Tamil. 'Subs-tance' and 'litera-ture' are hyphenated across line breaks and joined."
+    }
+  ]
+}

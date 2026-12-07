@@ -1,0 +1,77 @@
+{
+  "pdf_page": 87,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "78",
+  "entries": [
+    {
+      "index_number": "404",
+      "heading_above": "",
+      "title": "Pattuppāṭṭil kuṟiñcip pāṭṭu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "70",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Pattuppāṭṭu nūṟkaḷum perumaiyum 3 Kuṟiñcip pāṭṭu 4 Kapilar varalāṟu 5 Kuṟiñci pāṭak kāraṇam 6 Kuṟiñci nuvalum poruḷ 7 Kuṟiñciyum piṟa nūlkaḷum 8 Uvamai 9 Paḻakka vaḻakkaṅkaḷ",
+      "notes": "No author and no year printed."
+    },
+    {
+      "index_number": "405",
+      "heading_above": "",
+      "title": "Pāvalla kāvalarkaḷ",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Kāvalarkaḷ, vakaippaṭuttal 3 Kāvalariṉum pāvalarkkēciṟappu 4 Kāvalarum kaviñarē 5 Vañciṉa moḻi 6 Kavitai kāṭṭum camutāyam 7 Kavitai nayam 8 Kavitaiyāl aṟiyap paṭum ceytikaḷ 9 Muṭivurai",
+      "notes": "No author and no year printed. The mark after 'Kāvalarkaḷ' in item 2 is a raised dot or comma; given as a comma. 'pāvalarkkēciṟappu' is printed as one word, with the ē faint."
+    },
+    {
+      "index_number": "406",
+      "heading_above": "",
+      "title": "Pēricāttaṉār",
+      "language_marker": "",
+      "author": "Glory Dori, K",
+      "degree": "MA",
+      "year": "1969",
+      "university_code": "A",
+      "pages": "105",
+      "abstract": "",
+      "table_of_contents": "Introduction. The author. Substance. Customs, manners and practices. Parallel references. Similes and metaphors. Prosody. Conclusion. Appendices: Hard words. Diagrams. Bibliography",
+      "notes": "The serial number is misprinted in the book as 405 (a second 405); it falls between 405 and 407 and is recorded here as 406."
+    },
+    {
+      "index_number": "407",
+      "heading_above": "",
+      "title": "Perumpāṇāṟṟuppaṭai māṇpu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "84",
+      "abstract": "",
+      "table_of_contents": "1 Pāṭṭuṭait talaivaṉ 2 Āciriyar 3 Āṟṟupaṭai 4 Peyarp poruttam 5 Mēṉāṭṭu ilakkiyattil perumpāṇāṟṟup paṭaiyiṉ iṭam 6 Kaṟpaṉaivaḷam 7 Varuṇaṉai 8 Collāṭci 9 Uvamai 10 Tamiḻar paṇpāṭu 11 Muṭivurai",
+      "notes": "No author printed. Item 3 is printed 'Āṟṟupaṭai' (single p); kept as printed."
+    },
+    {
+      "index_number": "408",
+      "heading_above": "",
+      "title": "Perumpāṇāṟṟuppaṭai oru tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "Sowkath Ali Jinnah, N",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "54",
+      "abstract": "",
+      "table_of_contents": "1 Āciriyar varalāṟu 2 Aṟṟuppaṭaiyiṉ ilakkaṇamum amaippum 3 Ilakkiyac cevvi 4 Iḷantiraiyaṉ perumai 5 Vaḻakka oḻukkam",
+      "notes": "Item 2 'Aṟṟuppaṭaiyiṉ' is printed without a macron on A. The marks under l in 'Iḷantiraiyaṉ', 'Vaḻakka' and 'oḻukkam' are faint or damaged; read as ḷ, ḻ, ḻ."
+    }
+  ]
+}

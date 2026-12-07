@@ -1,0 +1,77 @@
+{
+  "pdf_page": 181,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "172",
+  "entries": [
+    {
+      "index_number": "892",
+      "heading_above": "",
+      "title": "Tiruvārūr ulā",
+      "language_marker": "",
+      "author": "Sathivel, C",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "A",
+      "pages": "213",
+      "abstract": "",
+      "table_of_contents": "Introduction. Ula compositions, some features. The author. Some hints on Tiruvārūr. The substance of tiruvārūr. Literary beauties. Similes and metaphors. Tamil culture and civilization. Historical references. Mythical references. Parallels. Prosody. Conclusion. Appendix",
+      "notes": "No language letter is printed after the title. 'Ula' (no macron) and lower-case 'tiruvārūr' are as printed."
+    },
+    {
+      "index_number": "893",
+      "heading_above": "",
+      "title": "Tiruvēkampa muṭaiyār tiruvantāti",
+      "language_marker": "",
+      "author": "Vijayalakshmi, K",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "73",
+      "abstract": "",
+      "table_of_contents": "Introduction. The author. Kāñci and other places of religious importance. Customs and manners. References. Parallels. Similes and metaphors. Prosody. Literary beauties. Bibliography",
+      "notes": "No language letter is printed after the title."
+    },
+    {
+      "index_number": "894",
+      "heading_above": "",
+      "title": "Tiruvēkampar antāti",
+      "language_marker": "",
+      "author": "Mahariba, S.M",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "71",
+      "abstract": "",
+      "table_of_contents": "Introduction. The author. The holy place kāñci and the hero lord Siva. References. Parallels. Customs and manners and practices. Similes and metaphors. Prosody. Literary beauties. Bibliography",
+      "notes": "No language letter is printed after the title."
+    },
+    {
+      "index_number": "895",
+      "heading_above": "",
+      "title": "Tiruveṅkai ulā",
+      "language_marker": "",
+      "author": "Mangayarkarasi, S",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "A",
+      "pages": "229",
+      "abstract": "",
+      "table_of_contents": "Introduction. The author of Tiruveṅkai ulā. Substance. The history of Tiruveṅkai The different kinds of references. Parallels. Similes. Aṇikaḷ (figures of speech.) Ulā makaḷir. Literary beauties. Prosody. Customs and manners. The place of Tiruveṅkai ulā in Tamil literature. Conclusion. Bibliography. Subject index",
+      "notes": "No language letter is printed after the title. 'refer-ences' is hyphenated across a line break and joined. No full stop after 'The history of Tiruveṅkai'. The full stop after 'Similes' is very small and low; it may be a speck."
+    },
+    {
+      "index_number": "896",
+      "heading_above": "",
+      "title": "Tiruvēṅkaṭat tantāti",
+      "language_marker": "T",
+      "author": "Syed kan, S",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "72+30",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Antātiyum tiruveṅkaṭat tantātiyum. Nūlāciriyar. Nūṟporuḷ. Antātiyiṉ akapporuṭ pāṭalkaḷ. Viruppum veṟuppum Yāppum naṭaiyum. Aṇi nalaṉkaḷ. Meyppāṭu. Piṉṉurai. Piṉṉiṇaippu",
+      "notes": "Contents list continues at the top of the next page (printed page 173); merged here. 'Nūlā-ciriyar' is hyphenated across a line break and joined. The title has ē in 'Tiruvēṅkaṭat' while the contents have e in 'tiruveṅkaṭat', both as printed. 'akapporuṭ' has a dot under t, as printed. No full stop after 'Viruppum veṟuppum'. 'nalaṉkaḷ' is printed with ṉ before k, as transcribed."
+    }
+  ]
+}

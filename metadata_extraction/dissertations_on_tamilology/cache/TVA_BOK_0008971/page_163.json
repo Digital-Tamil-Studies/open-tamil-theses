@@ -1,0 +1,91 @@
+{
+  "pdf_page": 163,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "154",
+  "entries": [
+    {
+      "index_number": "802",
+      "heading_above": "",
+      "title": "Iravikkuṭṭip piḷḷaip pōr",
+      "language_marker": "T",
+      "author": "Bhagavathy Appan",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed. Author printed without an initial ('Bhagavathy Appan, MA 1972 C')."
+    },
+    {
+      "index_number": "803",
+      "heading_above": "",
+      "title": "Kacciyappa muṉivar iyaṟṟiya Neñcu viṭu tūtu",
+      "language_marker": "T",
+      "author": "Pannir selvam, K",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "52+5",
+      "abstract": "Muṉṉurai. Nūlāciriyar. Poruṭ pākupāṭu. Tūtup poruḷiṉ ciṟappu. Ilakkiya nalam. Pulamai nalam. Yāppamaiti. Muṭivurai. Piṉṉiṇaippu",
+      "table_of_contents": "",
+      "notes": "Capital 'N' in 'Neñcu' and 'pākupāṭu' are as printed."
+    },
+    {
+      "index_number": "804",
+      "heading_above": "",
+      "title": "Kailai pāti kāḷatti pāti",
+      "language_marker": "",
+      "author": "Vijayam, N",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "58",
+      "abstract": "Introduction. The author. Mount kailas and Mount kalatti. Mythological references. Parallels. Customs and manners. Similes and metaphors. Prosody. Literary beauties. Bibliography",
+      "table_of_contents": "",
+      "notes": "No language letter is printed after the title, though the title is Tamil."
+    },
+    {
+      "index_number": "805",
+      "heading_above": "",
+      "title": "Kalaicai patiṟṟuppattantāti",
+      "language_marker": "",
+      "author": "Shajahan, K. R",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "77",
+      "abstract": "Introduction. About the author and his work. Analysis of the subject matter. Literary beauties. Language of Kalacai patiṟṟuppat tantāti. Bibliography",
+      "table_of_contents": "",
+      "notes": "No language letter is printed after the title, though the title is Tamil. The abstract prints 'Kalacai patiṟṟuppat tantāti' (not 'Kalaicai'), as transcribed."
+    },
+    {
+      "index_number": "806",
+      "heading_above": "",
+      "title": "Kāḷamēkap pulavar pāṭalkaḷ oru tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "Reginold Stalin, R",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "K",
+      "pages": "6+143+2",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Cilēṭai 3 Colviḷaiyāṭal 4 Vacai pāṭak kāḷamēkam 5 Paḻikarappu aṅkatam 6 Taṉip pāṭalkaḷil iṟai nilai 7 Tiru āṉaikkā ulā 8 Piṟcērkkai 9 Payaṉpaṭṭa nūlkaḷ",
+      "notes": "The mark under l in 'Paḻikarappu' is a short bar (ḻ); the mark in 'Colviḷaiyāṭal' is a dot (ḷ). 'pāṭalkaḷ' / 'pāṭalkaḷil' printed with plain l before k."
+    },
+    {
+      "index_number": "807",
+      "heading_above": "",
+      "title": "Kāḷamēkap pulavar tiruvāṉaikkā ulā",
+      "language_marker": "",
+      "author": "Sivathanu Pillai, R",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "A",
+      "pages": "124",
+      "abstract": "Preface. Introduction. The origin of the ulā. The author. Tiruvāṉaikkā ulā. References, historical. Religious references. Puranic references. Literary beauties. Beauty of imagery presented. Similes and metaphors. Prosody. Parallel words and ideas. Conclusion. Subject index",
+      "table_of_contents": "",
+      "notes": "No language letter is printed after the title, though the title is Tamil. 'Reli-gious' is hyphenated across a line break and joined. In 'of the ulā' the 'e' of 'the' is broken and looks like 'thc'; read as 'the'."
+    }
+  ]
+}

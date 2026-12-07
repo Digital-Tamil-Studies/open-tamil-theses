@@ -1,0 +1,91 @@
+{
+  "pdf_page": 208,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "199",
+  "entries": [
+    {
+      "index_number": "1042",
+      "heading_above": "",
+      "title": "Pāratiyiṉ tēcīyap paṭal māṇpu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "150",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Nāṭṭup paṟṟu 3 Moḻip paṟṟu 4 Araciyal peṇṇurimai viṭutalai muḻakkaṅkaḷ 5 Orumaippāṭum oṟṟumaiyum 6 Tēcīyap pāṭalkaḷ aḻiyum taṉmai yuṭai yaṉavā? 7 Kavitai naṭai",
+      "notes": "'paṭal' in the title is printed without a macron, and 'tēcīyap' with a long ī, as transcribed. 'yuṭai yaṉavā?' is split across a line break without a hyphen; kept as two words."
+    },
+    {
+      "index_number": "1043",
+      "heading_above": "",
+      "title": "Pāratiyum pakti neṟiyum",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "70",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "1044",
+      "heading_above": "",
+      "title": "Pāratiyum Pāratitācaṉum",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "57",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Kavittiṟaṉ 3 Pārati vaḻiyil Tācaṉ 4 Tācaṉ kavittiṟaṉ 5 Pāratiyum Tācaṉum 6 Muṭivurai",
+      "notes": "No year printed. The mark under the l of 'vaḻiyil' is a small blob, read as a bar (ḻ); slightly doubtful."
+    },
+    {
+      "index_number": "1045",
+      "heading_above": "",
+      "title": "Pārttacāratiyiṉ poṉvilaṅku tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "Parvathy, V",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "K",
+      "pages": "2+154+3",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Tamiḻil camūka nāvaliṉ tōṟṟamum vaḷarcciyum 3 Putiṉattiṉ ilakkiya uṟuppukkaḷ 4 Poṉvilaṅkil karu 5 Nāval amaippu 6 Poṉvilaṅkil iṭamum kālamum 7 Poṉvilaṅkil uraiyāṭal 8 Poṉvilaṅkil urai naṭai 9 Poṉvilaṅkil pāttirap paṭaippu 10 Nā pā viṉ camūka nāvalkaḷil ponvilaṅkiṟkuriya iṭam. Tuṇai purinta nūṟkaḷ",
+      "notes": "'vaḷarcci-yum' and 'Poṉ-vilaṅkil' (item 9) are hyphenated across line breaks and joined. 'ponvilaṅkiṟkuriya' in item 10 is printed with a plain n (no underline), as transcribed. Page count printed as '2+154+3'."
+    },
+    {
+      "index_number": "1046",
+      "heading_above": "",
+      "title": "Paṭṭukkōṭṭai kaliyāṇa cuntaram pāṭalkaḷ",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "55",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Vāḻkkai varalāṟu. Camutāyam. Kavittiṟaṉ Perumita uṇarvum periyōr paṇivum. Moḻip paṟṟu. Potuvutaimaik koḷkai. Muṭivurai",
+      "notes": "No year printed. Contents are unnumbered and separated by full stops; no full stop is printed after 'Kavittiṟaṉ'. 'Potu-vutaimaik' is hyphenated across a line break and joined. 'kaliyāṇa' is printed with plain l, as transcribed."
+    },
+    {
+      "index_number": "1047",
+      "heading_above": "",
+      "title": "Pāvēntar kavitai vaḷam",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "Mi",
+      "pages": "50",
+      "abstract": "",
+      "table_of_contents": "1 Pāvēntar kaṇṭa camutāyam 2 Uvamaikaḷ 3 Kāṭal 4 Kuṭumpa viḷakku 5 Aḻakiṉ cirippu",
+      "notes": "Contents list is printed at the top of the next page (printed page 200); merged here. 'Kāṭal' (dotted t) and 'cirippu' (plain r) are as printed. The mark under the l of 'Aḻakiṉ' is read as a bar (ḻ)."
+    }
+  ]
+}

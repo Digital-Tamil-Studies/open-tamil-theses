@@ -1,0 +1,77 @@
+{
+  "pdf_page": 132,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "123",
+  "entries": [
+    {
+      "index_number": "644",
+      "heading_above": "",
+      "title": "Kampaṉil tāmarai",
+      "language_marker": "T",
+      "author": "Bagavathy Ammal, K",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "K",
+      "pages": "2 + 168 + 6",
+      "abstract": "",
+      "table_of_contents": "1 Iyaṟkaiyum ilakkiyamum 2 Tāmarai 3 Varuṇaṉaiyum tāmaraiyum 4 Aṇiyum tāmaraiyum 5 Purāṇamum tāmaraiyum 6 Pāttiramum tāmaraiyum 7 Kampaṉil tāmarai payilum iṭaṅkaḷ. Tuṇai nūṟkaḷ",
+      "notes": "'tāmarai-yum' in item 5 is hyphenated across a line break and joined. The second a of 'Bagavathy' is small/raised in print."
+    },
+    {
+      "index_number": "645",
+      "heading_above": "",
+      "title": "Kampaṉil tampiyar mūvar",
+      "language_marker": "T",
+      "author": "Ramasubbu, S",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "72",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Kukan 3 Cukrīvaṉ 4 Vīṭaṇaṉ 5 Tampiyar mūvar 6 Muṭivurai",
+      "notes": ""
+    },
+    {
+      "index_number": "646",
+      "heading_above": "",
+      "title": "Kampaṉil tāvaraṅkaḷ",
+      "language_marker": "T",
+      "author": "Mohana kumari, K",
+      "degree": "MA",
+      "year": "1969",
+      "university_code": "K",
+      "pages": "3 + xvii + 230",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai Pakuti I Pūkkum tāvaraṅkaḷ 1 Mūṉṟuvitait tāvaraṅkaḷ: Iraṭṭai viṭaiyilait tāvaraṅkaḷ, Oṟṟai vitai yilait tāvaraṅkaḷ 2 Mūṭā vitait tāvaraṅkaḷ Pakuti II Pūvāta tāvaraṅkaḷ 1 Pācikaḷ 2 Kāḷāṉ. Piṟcērkkai",
+      "notes": "'Pakuti I' and 'Pakuti II' are printed in italics. 'vitai' ends a line and 'yilait' begins the next with no hyphen; joined with a space. A further line after the contents reads 'Published. 1969 Jayakumari Stores, Nagercoil'."
+    },
+    {
+      "index_number": "647",
+      "heading_above": "",
+      "title": "Kampaṉil toṇṭu",
+      "language_marker": "T",
+      "author": "Neela kumari, K",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "K",
+      "pages": "1 + 99 + 2",
+      "abstract": "",
+      "table_of_contents": "1 Mnṉṉurai 2 Kaṟṟōr ēttum kavik kampaṉ 3 Toṇṭu 4 Tampiyar toṇṭu 5 Uṭaṉ piṟavāt tampiyar tam uṉṉatat toṇṭu 6 Kavikkulac cemmal taṉ Kaviṉmiku toṇṭu 7. Vīṭaṇaṉ taṉ viyattaku toṇṭu 8 Irākavaṉ taṉatu piṟa aṉparkaḷ āṟṟiya aḷapparum toṇṭu 9 Iṟuvāy. Payaṉpaṭṭa nūṟkaḷ",
+      "notes": "The line is printed in the order 'Neela kumari, K MA K 1975 1+99+2' (university code before the year). 'Mnṉṉurai' is a misprint copied as printed. The ṇ in 'Vīṭaṇaṉ' is partly broken."
+    },
+    {
+      "index_number": "648",
+      "heading_above": "",
+      "title": "Kampaṉiṉ uvamaic ciṟappu",
+      "language_marker": "T",
+      "author": "Janaki, N",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "54",
+      "abstract": "",
+      "table_of_contents": "1 Ārācciyiṉ nōkkam 2 Collum uvamaiyum 3 Orumai eḻil miḷira uvamaiyai āḷum tiṟaṉ 4 Nikaḻcciyai uvamai yākkum tiṟaṉ 5 Uyir uvamait tiṟaṉ 6 Ciṟappu nikaḻcciyil tuṇai nikaḻccikaḷai uvamaiyāka iṇaikkum tiṟaṉ 7 Uvamaiyai aṭittaḷamākki maṟaittal 8 Iṅaipput tiṟaṉ 9 Caraḷamum vaḷamum 10 Uḷḷuṟai uvamam 11 Kāḷitācaṉum kampaṉum 12 Tokuppurai",
+      "notes": "Printed 'J anaki' with a space. In 'miḷira' the letter after 'mi' is not inked (only an under-dot shows); read as ḷ. 'uvamai' ends a line and 'yākkum' begins the next with no hyphen; joined with a space. 'Iṅaipput' shows a dot above the n (ṅ) as printed. The bars under l in 'Nikaḻcciyai', 'nikaḻcciyil' and 'nikaḻccikaḷai' are faint. The under-mark in 'miḷira' is a dot, kept as ḷ. The T of 'Tokuppurai' is broken. 'Uva-maiyai' and 'Caraḷa-mum' are hyphenated across line breaks and joined."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "pdf_page": 174,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "165",
+  "entries": [
+    {
+      "index_number": "860",
+      "heading_above": "",
+      "title": "Tamiḻil paḷḷup pāṭṭu nūlkaḷ",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "52",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "The mark under the first l of 'Tamiḻil' is a short bar (ḻ); the marks under 'paḷḷup' are round dots (ḷ)."
+    },
+    {
+      "index_number": "861",
+      "heading_above": "",
+      "title": "Tamiḻil talapurāṇa ilakkiyam",
+      "language_marker": "T",
+      "author": "Krishnasamy, V",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "K",
+      "pages": "vii+217",
+      "abstract": "",
+      "table_of_contents": "Pakuti I 1 Talapurāṇaṅkaḷiṉ tōṟṟamum vaḷarcciyum 2 Ilakkaṇamum amaippum 3 Kataiyamaippum vakaikaḷum 4 Tala puṟāṇamum pirapantaṅkaḷum oppāyvu 5 Talapurāṅamum naṭōṭi ilakkiyamum 6 Talapurāṇamum pira kalaikaḷum 7 Talapurāṇamum varalāṟum 8 Tala purāṇamum paṇpāṭum 9 Talapurāṇamum tattuvamum 10 Tamiḻil talapurāṇaṅkaḷ oru kaṇṇōṭṭam Pakuti II Tamiḻt talapurānaṅkaḷ oru tokuppu. Talapurāṇam pāṭiya pulavarkaḷ akarāti. Tuṇai purinta nūṟkaḷ",
+      "notes": "Published. 1974 Jayakumari Stores, Nagercoil. 'Pakuti I' and 'Pakuti II' are printed in italics. 'vakai-kaḷum' is hyphenated across a line break and joined. As printed: 'puṟāṇamum' (ṟ) in item 4, 'Talapurāṅamum' (ṅ, dot above) in item 5, 'pira' (plain r) in item 6, 'Talapurānaṅkaḷ' (plain n) in Pakuti II. The marks under l in 'Tamiḻil' (item 10) and 'Tamiḻt' are short bars (ḻ)."
+    },
+    {
+      "index_number": "862",
+      "heading_above": "",
+      "title": "Tañcaip peruvuṭaiyār ulā",
+      "language_marker": "",
+      "author": "Ulagappan, C",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "A",
+      "pages": "147",
+      "abstract": "",
+      "table_of_contents": "Introduction. The author of the ulā. The origin and development of the ulā. The appearance of Cola empire and peruvuṭaiyār temple. The substance of the ulā. The critieal essay of the seven stages of the woman. Literary beauties. The historical references. Religious and mythical references. Similes and metaphors. Prosody. External and internal references. Conclusion. Appendix: Subject index. refrences",
+      "notes": "No language letter printed after the title. 'critieal' and 'refrences' are as printed. 'mythi-cal' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "863",
+      "heading_above": "",
+      "title": "Teṉṟal viṭu tūtu",
+      "language_marker": "T",
+      "author": "Prabhavathy, W",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "87+17",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Tūtiṉ ilakkaṇamum varalāṟum. Āciriyar varalārum kālamum. Nūliṉ poruṭ pākupāṭum tūtup poruḷiṉ taṉic ciṟappum. Āciriyar pulamai. Ilakkiya nalam. Kaṟpaṉaic ciṟappu. Teṉṟal viṭu tūtil cila kuṟippukkaḷ. Aṇi nalaṉkaḷ. Yāppamaiti. Oppumai āyvu. Paṇṭai ilakkiyaṅkaḷil tūtu. Muṭivurai. Piṉṉiṇaippu",
+      "notes": "'kuṟip-pukkaḷ' is hyphenated across a line break and joined. 'varalārum' (second occurrence, plain r) is as printed."
+    },
+    {
+      "index_number": "864",
+      "heading_above": "",
+      "title": "Tēvai ulā",
+      "language_marker": "",
+      "author": "Thangavel, M.B",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "A",
+      "pages": "146",
+      "abstract": "",
+      "table_of_contents": "Introduction. History of the talam. The author of the ulā. The origin and development of the ulā. The substance of the ulā. A critical estimate of the seven fold division of women. Historical, religious, mythical and philosophical references. Similes. Culture and civilization. Prosody. The internal and external references. Conclusion. Subject index. Bibliography",
+      "notes": "Entry is cut off at the bottom of the page; the contents list is printed at the top of the next page (printed page 166) and merged here. No language letter printed after the title. The last digit of the page count '146' is partly blurred; read as 6. 'subs-tance' and 'civiliza-tion' are hyphenated across line breaks and joined."
+    }
+  ]
+}

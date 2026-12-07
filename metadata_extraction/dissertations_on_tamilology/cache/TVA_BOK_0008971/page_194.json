@@ -1,0 +1,91 @@
+{
+  "pdf_page": 194,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "185",
+  "entries": [
+    {
+      "index_number": "963",
+      "heading_above": "",
+      "title": "Kavimaṇi tēcika vināyakam piḷḷai",
+      "language_marker": "T",
+      "author": "Ganesan, V",
+      "degree": "MOL",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "99",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Āciriyar varalāṟu. Kavitaip poruṭ pākupāṭu. Paḻamaiyum putumaiyum. Kaṟpaṉai. uvamai. Aṇikaḷ. Kavitai iyaṟkai. Naṭai. Pulamai. Piṟcērkkai",
+      "notes": "'pāku-pāṭu' is hyphenated across a line break and joined. Lower-case 'uvamai.' is as printed."
+    },
+    {
+      "index_number": "964",
+      "heading_above": "",
+      "title": "Kavimaṇiyiṉ kavimaṇikaḷ",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "52",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "965",
+      "heading_above": "",
+      "title": "Kavimaṇiyiṉ kuḻantaip pāṭalkaḷ",
+      "language_marker": "T",
+      "author": "Arumugam, S",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "K",
+      "pages": "2+195+4",
+      "abstract": "",
+      "table_of_contents": "1 Kuḻantai ilakkiyattiṉ tōṟṟamum vaḷarcciyum 2 Kuḻantai, col viḷakkam 3 Kuḻantaip pāṭal varaiyaṟai 4 Nāñcil kaviñar 5 Karuttu veḷiyīṭṭu muṟai 6 Kuḻantaiyai paṟṟiya pāṭalkaḷ 7 Aṟivuraip pāṭalkaḷ 8 Kataip pātalkaḷ 9 Eṇṇappāṭalkaḷ 10 Palvakaip pāṭalkaḷ 11 Mūlamum taḻuvalum 12 Uvamaikaḷ 13 Purāṇak kataikaḷ 14 Kuḻantaip pāṭalkaḷil pāratiyum kavimaṇiyum 15 Nēraṭi āyvup paṭṭiyal 16 Kuḻantaip pattirikaikaḷ paṭṭiyal 17 Muṭivurai. Tuṇai nūlkaḷ",
+      "notes": "'Kuḻan-tai', 'Eṇṇap-pāṭalkaḷ' and 'pāṭal-kaḷil' are hyphenated across line breaks and joined. In item 2 the mark under l of 'Kuḻan-' is broken and hard to read; read as ḻ (bar), uncertain. 'pātalkaḷ' in item 8 is printed without the dot under t, as transcribed. 'Kuḻantai, col' (with comma) is as printed."
+    },
+    {
+      "index_number": "966",
+      "heading_above": "",
+      "title": "Kavimaṇiyiṉ kuḻantaip pāṭalkaḷ",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Kavitaikkilakkaṇam 3 Uṇarcci 4 Kaṟpaṉai 5 Amaippu 6 Kuḻatai ilakkiyaṅkaḷ 7 Tattuvam 8 Iyaṟkai 9 Moḻipeyarppu 10 Muṭivurai",
+      "notes": "Same title as 965 but a separate entry (Madurai). 'Kaṟ-paṉai' is hyphenated across a line break and joined. 'Kuḻatai' (no n) is as printed; the mark under its l is small, read as ḻ (bar)."
+    },
+    {
+      "index_number": "967",
+      "heading_above": "",
+      "title": "Kavimaṇiyiṉ moḻipeyarppup pāṭalkaḷ",
+      "language_marker": "T",
+      "author": "Ramalingom, S",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "93",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Moḻipeyarppu 3 Moḻipeyarppu ilakkiyam 4 Kaviyuḷḷam 5 Kavimaṇiyiṉ moḻipeyarypup paṭalkaḷ 6 Muṭivurai",
+      "notes": "'Ramalingom' is as printed. In item 5 the l of 'moḻipeyarypup' is broken (prints like an apostrophe) and its under-mark is not visible; read as ḻ by comparison with items 2-3, uncertain. 'peyarypup' (for 'peyarppup') and 'paṭalkaḷ' (short a) are as printed."
+    },
+    {
+      "index_number": "968",
+      "heading_above": "",
+      "title": "Kavimaṇiyiṉ taḻuvalkaḷ",
+      "language_marker": "T",
+      "author": "Dharma Joseph",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed. Last entry on the page; the next page (printed 186) begins with 969, so nothing continues."
+    }
+  ]
+}

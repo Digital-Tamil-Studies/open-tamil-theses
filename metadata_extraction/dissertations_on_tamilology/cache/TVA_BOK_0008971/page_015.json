@@ -1,0 +1,91 @@
+{
+  "pdf_page": 15,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "6",
+  "entries": [
+    {
+      "index_number": "26",
+      "heading_above": "",
+      "title": "A Descriptive study of the Telugu Chettiar Dialect of Tamil",
+      "language_marker": "",
+      "author": "Jagadeesan, M",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "A",
+      "pages": "239",
+      "abstract": "",
+      "table_of_contents": "Introduction 1 Phonomics 2 Sandhi 3 Noun 4 Verbs 5 Appellative verbs 6 Particles 7 Clitics. Appendix: Lexical items. Select Bibliography",
+      "notes": ""
+    },
+    {
+      "index_number": "27",
+      "heading_above": "",
+      "title": "A Descriptive study of the Udayar (Parkkakkula Malayaman) Dialect of Tamil",
+      "language_marker": "",
+      "author": "Jayapal, Y",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "263",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonemics. Sandhi. Nouns. Verbs. Appellative verbs. Particles. Clitics",
+      "notes": ""
+    },
+    {
+      "index_number": "28",
+      "heading_above": "",
+      "title": "A Descriptive study of Vaṇṇār Tamil Dialect of South Arcot District (Phonology and Morphology)",
+      "language_marker": "",
+      "author": "Velusamy, C",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "147",
+      "abstract": "The dialect analysed here is spoken by the Vannar community in South Arcot district. The analyst has listed about three hundred lexical items peculiar to the Vannar community. He has also separated the distinct Phonological and Morphological features of this dialect",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "29",
+      "heading_above": "",
+      "title": "A Descriptive study of Yadava Tamil Dialect",
+      "language_marker": "",
+      "author": "Jayapal, S",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "220",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonemics. Sandhi. Nouns. Verbs. Particles. Clitics. Selected Bibliography",
+      "notes": ""
+    },
+    {
+      "index_number": "30",
+      "heading_above": "",
+      "title": "A Lexical study of Tamil Dialects in Lower Perak, Malaya",
+      "language_marker": "",
+      "author": "Rama subbiah",
+      "degree": "MA",
+      "year": "1964",
+      "university_code": "M",
+      "pages": "vi + 219. 72 maps",
+      "abstract": "Published. 1966 Department of Indian Studies, University of Malaya, Kualalumpur",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "31",
+      "heading_above": "",
+      "title": "A Pilot Dialect survey of Tondai Mandalam",
+      "language_marker": "",
+      "author": "Gnana Sundaram, V",
+      "degree": "PhD",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "15 + 447",
+      "abstract": "",
+      "table_of_contents": "Introduction 1 Phonemics 2 Sandhi 3 Diaphonemic rules 4 Nouns 5 Verbs 6 Appellative verbs 7 Particles 8 Clitics 9 Isogloss maps 10 Lexical differences. Bibliography",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "pdf_page": 78,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "69",
+  "entries": [
+    {
+      "index_number": "359",
+      "heading_above": "",
+      "title": "Marutat tiṇai māṇpu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "111",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Kalittokaiyil marutak kali 3 Marutakkali uṇarttum ceytikaḷ 4 Marutak kaliyiṉ ilakkiyap paṭaippu 5 Iyaṟkai, kaṟpaṉai, varuṇaṉai 6 Cuvai nalaṉkaḷ 7 Uvamai poruntum ciṟappu 8 Ōcaic ciṟappu",
+      "notes": "The author line is printed 'MA 1970 Mi 1970 111', with the year twice; 111 is taken as the page count."
+    },
+    {
+      "index_number": "360",
+      "heading_above": "",
+      "title": "Maturai aḷakkar Nāḷār makaṉār maḷḷaṉār",
+      "language_marker": "",
+      "author": "Rajagopalan, N",
+      "degree": "MA",
+      "year": "1969",
+      "university_code": "A",
+      "pages": "79",
+      "abstract": "",
+      "table_of_contents": "Introduction. The author of the poems. The substance of the poems. Important characters in the poems of Maḷḷaṉār. Contemporary poets. The culture and civilization. Prosody. Nature in the songs. The administration of the country. Literary aspects of maḷḷaṉār's poems. Similes and variant readings. External references. Couclusion. Appendix: Subject index, The poems of maḷḷaṉār, Bibliography",
+      "notes": "In the title 'Nāḷār' the l looks dotted like those in aḷakkar and maḷḷaṉār, but it could be an underlined l (Nāḻār); doubtful. 'Couclusion' is the book's misprint."
+    },
+    {
+      "index_number": "361",
+      "heading_above": "",
+      "title": "Maturaik kāñci",
+      "language_marker": "",
+      "author": "Murugan, S",
+      "degree": "MA",
+      "year": "1967",
+      "university_code": "A",
+      "pages": "162",
+      "abstract": "",
+      "table_of_contents": "Introduction. Title of the poem. The author. The hero. Similes. Civilization of the Tamils as reflected in the poem. Historical references. Literary beauty of maturaik kāñci. City of maturai as depicted in ancient Tamil literary works. Conclusion. Appendix: Internal and external references. Subject index.",
+      "notes": ""
+    },
+    {
+      "index_number": "362",
+      "heading_above": "",
+      "title": "Maturaik kāñci",
+      "language_marker": "T",
+      "author": "Sankara raju, V",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "54",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Maṉṉaṉum mācaṟak kaṟṟōrum 3Kāñcittiṇai amaippu 4 Aiṉtiṇai vaḷam 5 Maturai nakarac ciṟappu 6 Ilakkiya nalaṉ",
+      "notes": "'3Kāñcittiṇai' is printed without a space after the number; 'Aiṉtiṇai' is printed with an underlined n."
+    },
+    {
+      "index_number": "363",
+      "heading_above": "",
+      "title": "Maturaik kāñci",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "61",
+      "abstract": "",
+      "table_of_contents": "1 Tōṟṟuvāy 2 Nūl amaippu 3 Kāñcittiṇai viḷakkam 4 Talai yālaṅkāṉattuc ceruveṉṟa pāṇṭiyaṉ 5 Maturai mānakar 6 Marutaṉār pulamaittiṟaṉ 7 Ilakkiyac ciṟappu 8 Iṟuvāy",
+      "notes": "Entry starts at the foot of the page; its contents list is printed at the top of the next page. 'Talai yālaṅkāṉattuc' is split across a line end without a hyphen."
+    }
+  ]
+}

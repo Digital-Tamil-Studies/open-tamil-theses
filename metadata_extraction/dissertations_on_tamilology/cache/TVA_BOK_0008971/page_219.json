@@ -1,0 +1,77 @@
+{
+  "pdf_page": 219,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "210",
+  "entries": [
+    {
+      "index_number": "1101",
+      "heading_above": "",
+      "title": "Paṇṭait tamiḻar vāṇikam (ki mu 3000- ki pi 200)",
+      "language_marker": "T",
+      "author": "Ramachandran, K",
+      "degree": "MLitt",
+      "year": "1973",
+      "university_code": "Ms",
+      "pages": "13+199+8",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai 1 Ulakam taḻuviya vāṇikam, tōṟṟuvāy 2 Ilakkiyac Cāṉṟukaḷum ayalavar kuṟippuraikaḷum 3 Tuṟaimukaṅkaḷum nāvāykaḷum 4 Ēṟṟumati iṟakkumatip poruḷkaḷ 5 Vāṇika vaḷamum moḻik kalappum 6 Kācukaḷum paḻamporuḷ Ciṉṉaṅkaḷum 7 Muṭivurai. Āyvukkup payaṉpaṭṭa nūṟkaḷ",
+      "notes": "'iṟakku-matip' is hyphenated across a line break and joined. The dash in the title's date range is printed as a short dash with no space before it. The mark under the l of 'moḻik' is small and broken; read as a bar (ḻ), best reading. 'ayalavar' has plain l. The macron on 'Kācukaḷum' is faint and the l there is partly broken."
+    },
+    {
+      "index_number": "1102",
+      "heading_above": "",
+      "title": "Ramayana in sculpture and iconography in the Tamil country",
+      "language_marker": "",
+      "author": "Hema, C. A",
+      "degree": "MLitt",
+      "year": "1961",
+      "university_code": "Ms",
+      "pages": "129",
+      "abstract": "",
+      "table_of_contents": "Introduction 1 Influence of the epic on the Tamil literature of the Sangam epoch 2 Kampan's treatment of Ramayana themes and possible influence of Kamparamayana on Ramayana sculptures 3 Ramayana sculptures in the far east 4 Description of individual ramayana sculptures in the various South Indian temples and their chronological sequence: Images of Rama, Sita and Lakshmana. Bibliography. Plates",
+      "notes": "'Biblio-graphy' is hyphenated across a line break and joined. The S of 'Sita' is broken in print."
+    },
+    {
+      "index_number": "1103",
+      "heading_above": "",
+      "title": "Science in ancient Tamil literature",
+      "language_marker": "",
+      "author": "Ramakrishnan, V",
+      "degree": "MLitt",
+      "year": "1957",
+      "university_code": "A",
+      "pages": "169",
+      "abstract": "",
+      "table_of_contents": "Preface, etc 1 Introduction 2 Astronomy 3 The elements and the evolution of earth 4 Geography 5 Physical sciences 6 Natural sciences 7 Agriculture 8 Medicine 9 Engineering 10 Conclusion. References. Index",
+      "notes": ""
+    },
+    {
+      "index_number": "1104",
+      "heading_above": "",
+      "title": "Social and political developments in Indian community of malaya 1920-1941",
+      "language_marker": "",
+      "author": "Rajeswary Ampalavanar",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "M",
+      "pages": "371",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "'malaya' is printed lowercase. The dash in '1920-1941' is printed as a dash between the years."
+    },
+    {
+      "index_number": "1105",
+      "heading_above": "",
+      "title": "Social life of the Tamils in the nineteenth century",
+      "language_marker": "",
+      "author": "Subramaniyan, P",
+      "degree": "PhD",
+      "year": "1971",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed. The entry ends at the foot of the page; the next page begins with 1106."
+    }
+  ]
+}

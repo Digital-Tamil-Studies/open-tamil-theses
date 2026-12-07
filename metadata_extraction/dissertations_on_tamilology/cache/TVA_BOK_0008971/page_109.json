@@ -1,0 +1,91 @@
+{
+  "pdf_page": 109,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "100",
+  "entries": [
+    {
+      "index_number": "518",
+      "heading_above": "",
+      "title": "Aruṅkalac ceppu",
+      "language_marker": "T",
+      "author": "Arunagiri, R",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "2 + 84 + 36",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Nūlum nūlaciriyarum. Poruṭ pākupāṭu. Ilakkiya nalam. Tirukkuṟaḷōṭu otta nītikaḷ. Tirukkuṟaḷōṭu vēṟupaṭṭa nītikaḷ. Vaṭacollākkam. Camutāya nilai Piṟa nūlkaḷōṭu oppumai. Piṉṉiṇaippu",
+      "notes": "'nūlaciriyarum' is printed without a macron on the a; no full stop is printed after 'Camutāya nilai'."
+    },
+    {
+      "index_number": "519",
+      "heading_above": "",
+      "title": "Ciṟupañca mūlam",
+      "language_marker": "T",
+      "author": "Kulamani, S",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "2 + 70 + 9",
+      "abstract": "",
+      "table_of_contents": "Mukavurai. Nūliṉ amaippu. Poruṭ pākupāṭu. Tirukkuṟaḷōṭu otta nītikkaḷ. Tirukuṟaḷiṉ vēṟākak kāṇappaṭum nītikaḷ. Ilakkiyat tiṟaṉ. Piṉṉiṇaippu",
+      "notes": "'nītikkaḷ' and 'Tirukuṟaḷiṉ' (single k) are as printed; that line is smudged."
+    },
+    {
+      "index_number": "520",
+      "heading_above": "",
+      "title": "Ēlāti",
+      "language_marker": "T",
+      "author": "Alagirisamy, R",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "73 + 11",
+      "abstract": "",
+      "table_of_contents": "Mukavurai. Ēlātiyiṉ peyark kāraṇam. Poruṭpākupāṭu. Aṇinalaṉ. Ilakkiya nalaṉ. Ēlātic cōlaiyil vaḷḷuvap pūkkaḷ. Ēlāti iyampum putiya karuttukkaḷ. Piṟa nītinūlkaḷil ēlātik karuttukkaḷ. Ēlātiyum piṟa ilakkiya oppumaiyum. Camutāya nōkku",
+      "notes": "The title is printed in lighter type than the other titles."
+    },
+    {
+      "index_number": "521",
+      "heading_above": "",
+      "title": "Iṉṉā nāṟpatu iṉiyavai nāṟpatu",
+      "language_marker": "T",
+      "author": "Ramachandran, K.V",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "2 + 93 + 20",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Nūlamaippum kālamum. Poruṭ pākupāṭu. Ilakkiya nalam. Tirukkuṟaḷuṭaṉ oppumai. Ilakkiyaṅkaḷōṭu oppumai. Iru nūlkaḷilum uvamaikaḷ. Iru nūlkaḷum kāṭṭum camūtāyam. Piṉṉiṇaippu",
+      "notes": "'K.V' is read as the author's initials; the university code is A. 'camūtāyam' is as printed. The second figure of the page count (93) is slightly damaged."
+    },
+    {
+      "index_number": "522",
+      "heading_above": "",
+      "title": "Ītalum icaipaṭa vāḻtalum",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "61",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Ītal icaimai aṭippaṭait taṉmaikaḷ 3 Ītar ciṟappu 4 Icaimaic ciṟappu 5 Ītal icaimai iṇaintataṉ cirappu. 6 Eccattiṉ arumai 7 Ītal ēṉ 8 Ītal piriviṉai 9 Icaipaṭa vāḻvōr 10 Ītaliṉ muṟaimai 11 Īṭṭum muṟai 12 Muṭivurai",
+      "notes": "'Ītar' in chapter 3 shows no underline on the r, and 'cirappu.' in chapter 5 is printed without the underline and with a full stop; copied as read. 'Ītal ēṉ' in chapter 7 is smudged."
+    },
+    {
+      "index_number": "523",
+      "heading_above": "",
+      "title": "Kailāca nātar catakam",
+      "language_marker": "T",
+      "author": "Vimala, S",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "6 + 73 + 13",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Poruṭ pākupāṭu. Kailācanātar catakam. Tirukkuṟaḷ oppumai. Piṟa ilakkiya oppumai. Purāṇak karuttukkaḷ. Muṭivurai. Piṟcērkkai",
+      "notes": "The whole contents list is printed at the top of the next page; merged here. The macrons in 'Kailācanātar' there are broken."
+    }
+  ]
+}

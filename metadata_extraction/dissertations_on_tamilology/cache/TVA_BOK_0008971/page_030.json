@@ -1,0 +1,63 @@
+{
+  "pdf_page": 30,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "21",
+  "entries": [
+    {
+      "index_number": "103",
+      "heading_above": "",
+      "title": "The Conceptual basis of the Tamil adverbial participle",
+      "language_marker": "",
+      "author": "James Milton Lindholm",
+      "degree": "PhD",
+      "year": "1975",
+      "university_code": "Co",
+      "pages": "6 + 107",
+      "abstract": "",
+      "table_of_contents": "1 Tamil verbal categories and clause relation 2 Some properties of the adverbial participle 3 The conceptual basis of adverbial participle function. Conclusion. Bibliograpy",
+      "notes": "\"Bibliograpy\" is printed so (\"Biblio-grapy\" across a line break). The two lines at the top of this page continue entry 102 from the previous page and are recorded there."
+    },
+    {
+      "index_number": "104",
+      "heading_above": "",
+      "title": "The Morphological structure of Tamil",
+      "language_marker": "R",
+      "author": "Rudin, S.G",
+      "degree": "PhD",
+      "year": "1968",
+      "university_code": "Ld",
+      "pages": "168",
+      "abstract": "Published. 1972 Moscow",
+      "table_of_contents": "Part I The word Part II The parts of speech Part III Problems of syntax. Bibliography",
+      "notes": "\"Part I\", \"Part II\", \"Part III\" are printed in italics."
+    },
+    {
+      "index_number": "105",
+      "heading_above": "",
+      "title": "The Phonological grammar of Tamil tense",
+      "language_marker": "",
+      "author": "Venugopal, S",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "223",
+      "abstract": "This thesis deals exclusively with the finite verbs in Tamil. An attempt is made here to bring out the Tamil verbs under one major class and to reduce the number of tense markers to one for each tense using such phonological features as syllabic structure, retroflexion, non-retroflexion and vowel length",
+      "table_of_contents": "",
+      "notes": "The end of the line at \"non-retroflexion\" is damaged: the final n is not clearly printed (looks like \"non-retroflexio-\")."
+    },
+    {
+      "index_number": "106",
+      "heading_above": "",
+      "title": "The Tamil sounds",
+      "language_marker": "",
+      "author": "Meenakshi sundaram, T.P",
+      "degree": "MOL",
+      "year": "1937",
+      "university_code": "Ms",
+      "pages": "166",
+      "abstract": "",
+      "table_of_contents": "The Tamil sounds. Necessity for a phonetic study in Tamil. The physics of sound. Metaphysics of sound. Breath emanations. Vowels and consonants. Syllables. Medials. Dipthongs. Alapetai. Quantity. Stress. Tamil sounds: Vowels, Consonants. The dependent letters. The theory of plosivies and glides. Assimilation. Punarcci. A historical survey of Tamil grammars. Histroy of Tamil sounds",
+      "notes": "\"Dipthongs\", \"plosivies\" and \"Histroy\" are printed so. \"Alapetai\" and \"Punarcci\" are printed without diacritics."
+    }
+  ]
+}

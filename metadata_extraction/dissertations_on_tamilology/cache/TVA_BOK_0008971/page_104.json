@@ -1,0 +1,91 @@
+{
+  "pdf_page": 104,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "95",
+  "entries": [
+    {
+      "index_number": "491",
+      "heading_above": "",
+      "title": "Philosophy of Saint Ramalingam with special reference to its basic concepts",
+      "language_marker": "",
+      "author": "Sivasubramonia Pillai, A",
+      "degree": "PhD",
+      "year": "1971",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "492",
+      "heading_above": "",
+      "title": "Poykai yāḻvār paṭalkaḷ oru tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "Alagirisami, T",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "51",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Āḻvārkaḷukku muṉtamiḻakattil vaiṇavam 3 Mutal āḻvārkaḷiṉ kālattil vaiṇavam 4 Poykaiyār varalāṟu 5 Pāṭiya talaṅkaḷ 6 Poykaiyār varuṇikkum avatārac ceytikaḷ 7 Pakti veḷḷam 8 Poykaiyār pāṭalkaḷil caiva vaiṇava orumaippāṭu 9 Aṇinayaṅkaḷ 10 Āḻvār kāṇum iṟaivaṉiṉ uruvam 11 ñāṉap pāṭalkal 12 Pulaṉaṭakkamē teyuattaik kāṭṭum 13 Oppumaip pakutikaḷ 14 Muṭivurai",
+      "notes": "'paṭalkaḷ' in the title is printed without a macron. 'teyuattaik' in chapter 12 is as printed (apparent misprint for teyvattaik); the final vowel of 'Pulaṉaṭakkamē' is a damaged sort and doubtful."
+    },
+    {
+      "index_number": "493",
+      "heading_above": "",
+      "title": "Religion and philosophy of Nalayiram with special reference to Nammalvar",
+      "language_marker": "",
+      "author": "Subbu Reddiar, N",
+      "degree": "PhD",
+      "year": "1968",
+      "university_code": "SV",
+      "pages": "xxi + 1113 + xxxix",
+      "abstract": "",
+      "table_of_contents": "1 Preface, etc. 2 Pre-Āḻvār period 3 A prefactory study of the Nālāyiram 4 Vaiṣṇavaite religion and philosophy in the Nalayiram 5 Post Āḻvār period 6 Conclusion. Appendices",
+      "notes": "'prefactory' is as printed."
+    },
+    {
+      "index_number": "494",
+      "heading_above": "",
+      "title": "Religion and philosophy of Tevaram with special reference to Nambi arurar, Sundarar",
+      "language_marker": "",
+      "author": "Dorai rangasami, M. A",
+      "degree": "PhD",
+      "year": "1955",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "Published. 1959",
+      "table_of_contents": "",
+      "notes": "'M. A' is read as the author's initials (not a degree or the Annamalai code); degree PhD, code Ms."
+    },
+    {
+      "index_number": "495",
+      "heading_above": "",
+      "title": "Saint Tayumanavar, a study of religious experience",
+      "language_marker": "",
+      "author": "Rasamma Sivakumar",
+      "degree": "PhD",
+      "year": "1972",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "Handwritten pen marks beside and below this entry were ignored."
+    },
+    {
+      "index_number": "496",
+      "heading_above": "",
+      "title": "Saiva Siddhanta as expounded in the Sivannana siddhiyar and its six commentaries",
+      "language_marker": "",
+      "author": "Devasenapathy, V.A",
+      "degree": "PhD",
+      "year": "1948",
+      "university_code": "Ms",
+      "pages": "vii + 308 + 2 + 2 + 6",
+      "abstract": "Published. 1960 Madras University",
+      "table_of_contents": "Preface, etc. 1 Introduction 2 Aḷavai 3 Pati, the lord 4 Pāsa, bonds 5 Pasu, soul 6 means of release 7 Pertaining to release 8 Conclusion. Appendix: Bibliography, Subject index, Index of proper names",
+      "notes": "The whole annotation (contents list and publication note) is printed at the top of the next page; merged here, publication note in abstract. 'V.A' is read as the author's initials. The mark under the l of 'Aḷavai' is doubtful (dot or underline)."
+    }
+  ]
+}

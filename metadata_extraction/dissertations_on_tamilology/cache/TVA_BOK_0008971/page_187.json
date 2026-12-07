@@ -1,0 +1,77 @@
+{
+  "pdf_page": 187,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "178",
+  "entries": [
+    {
+      "index_number": "924",
+      "heading_above": "",
+      "title": "A Study of the Tamil dramas of the nineteenth century",
+      "language_marker": "",
+      "author": "Arunachalam, S",
+      "degree": "MLitt",
+      "year": "148",
+      "university_code": "A",
+      "pages": "iii+132+xii",
+      "abstract": "",
+      "table_of_contents": "Preface, etc 1 Introduction 2 The choice of subject 3 The street plays 4 Plays in the western type 5 Humour 6 Literature, religion, society and politics of the last century 7 Nataka iyal-Dramatic criticism. Conclusion. Books consulted",
+      "notes": "The year is printed as '148' (evidently a misprint, a digit missing); recorded as printed. 'Lite-rature' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "925",
+      "heading_above": "",
+      "title": "A Study of Tamil fiction after Independence",
+      "language_marker": "",
+      "author": "Chandra sekaran, R",
+      "degree": "PhD",
+      "year": "",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No year or page count printed."
+    },
+    {
+      "index_number": "926",
+      "heading_above": "",
+      "title": "A Study of the Poetical works of Subramaniya Bharathi",
+      "language_marker": "",
+      "author": "Meenakshi sundaram, K",
+      "degree": "MLitt",
+      "year": "1957",
+      "university_code": "A",
+      "pages": "iii+141+3",
+      "abstract": "",
+      "table_of_contents": "Foreword, etc 1 Introduction 2 Bharathi's national songs 3 Pāñcāli capatam 4 The moral maxims and the song for children 5 Philosophical and devotional songs 6 Songs on kaṇṇaṉ 7 Bharathi's contradictions, a defence 8 Bharathi and the English poets 9 The song of the cuckoo 10 Bharathi's knowledge of prosody 11 Greatness of Bharathi. Bibliography",
+      "notes": "Published. 1965 Paari Nilayam, Madras"
+    },
+    {
+      "index_number": "927",
+      "heading_above": "",
+      "title": "Bharathi and whitman",
+      "language_marker": "",
+      "author": "Sachithanandam, V",
+      "degree": "PhD",
+      "year": "1967",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "Published. No page count printed."
+    },
+    {
+      "index_number": "928",
+      "heading_above": "",
+      "title": "Cāṇtilyaṉiṉ varalāṟṟup putiṉaṅkaḷ tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "Kanna, M",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "K",
+      "pages": "4+122+9",
+      "abstract": "",
+      "table_of_contents": "1 Nāval- varalāṟṟu- nāval muṉṉurai 2 Ulaka varalāṟṟu nāvalkaḷ 3 Tamiḷ nāvaliṉ tōṟṟamum vaḷarcciyum 4 Tamiḻiṉ varalāṟṟu nāvalkaḷ 5 Cāṇṭilyaṉiṉ varalāṟṟu nāvalkaḷ 6 Yavaṉa rāṇi 7 Muṭivurai. Karuvi nūṟ paṭṭiyal",
+      "notes": "Title 'Cāṇtilyaṉiṉ' has plain t, while item 5 prints 'Cāṇṭilyaṉiṉ' with ṭ; both as printed. Item 1 is printed with hyphens followed by spaces ('Nāval- varalāṟṟu- nāval'), kept as printed. In item 3 the mark under the final l of 'Tamiḷ' is a small dot-like blob (read as ḷ, against the usual spelling tamiḻ), whereas 'Tamiḻiṉ' in item 4 has a clear bar; the item 3 mark is small and somewhat uncertain. 'paṭ-ṭiyal' is hyphenated across a line break and joined."
+    }
+  ]
+}

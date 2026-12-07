@@ -1,0 +1,63 @@
+{
+  "pdf_page": 140,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "131",
+  "entries": [
+    {
+      "index_number": "678",
+      "heading_above": "",
+      "title": "Kamparāmāyaṇam—Cuntara kāṇṭam: Kaṭal tāvu paṭalam, Kāṭcip paṭalam",
+      "language_marker": "T",
+      "author": "Piccai Raju, V",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "95 + 14",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Kampar varalāṟu, kālam, perumai. Kāṇṭattiṉ amaippum ciṟappum. Kataic curukkamum poruṭ pākupāṭum. Paṭala iyaipu. Pāttira ārāycci. Kampariṉ pulamaik kūṟukaḷ. Piṟa ciṟappukkaḷ. Yāppamaiti. Muṭivurai. Piṟcērkkai",
+      "notes": "In 'varalāṟu' the ā is faint (only the macron and a thin stem show; could be mistaken for ī); read as ā. 'pāku-pāṭum' is hyphenated across a line break and joined. 'Yāppamaiti' is as printed."
+    },
+    {
+      "index_number": "679",
+      "heading_above": "",
+      "title": "Kamparāmāyaṇam—Cuntara kāṇṭam: Ūrtēṭu paṭalam",
+      "language_marker": "T",
+      "author": "Radhakrishnan, R",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "96",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Kampar varalāṟu kālam perumai. Kāṇṭattiṉ amaippum ciṟappum. Paṭalattiṉ kataic curukkamum poruṭ pākupāṭum. Paṭala iyaipu muṟai. Pāttira ārāycci. Pāttira oppumai ārāycci. Aṇinalaṉkaḷ. Yāppamaiti. Piṟa ciṟappukkaḷ. Muṭivurai",
+      "notes": "'paṭa-lam' in the title and 'Kāṇṭat-tiṉ' in the contents are hyphenated across line breaks and joined. The ṇ in 'Kāṇṭattiṉ' is broken (only its under-dot clearly shows). 'Aṇinalaṉkaḷ' is printed with ṉ (not ṅ) before k, as transcribed."
+    },
+    {
+      "index_number": "680",
+      "heading_above": "",
+      "title": "Kamparāmāyaṇam—Cuntarakāṇṭam: Urukkāṭṭup paṭalam, Cūṭāmanip paṭalam",
+      "language_marker": "T",
+      "author": "Maharajan, R",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "75 + 13",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Kampar varalāṟu, kālam, perumai. Kaṇṭattiṉ amaippum ciṟappum. Kataic curukkam. Paṭalaṅkaḷiṉ iyaipu. Pāttira ārāycci. Pāttira oppārāycci. Uvamaikaḷum nayaṅkaḷum. Uṟuppu varuṇaṉai. Yāppu amaippu. Piṟcērkkai",
+      "notes": "'Urukkāṭṭup' (plain r) and 'Cūṭāmanip' (plain n) are as printed. 'Kaṇṭattiṉ' is printed without a macron on the a. The ṇ in 'varuṇaṉai' is broken (only its under-dot shows). 'Uvamai-kaḷum' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "681",
+      "heading_above": "",
+      "title": "Kamparāmāyaṇam—Cuntarakāṇṭam Poḻiliṟutta paṭalam, Kiṅkarar vataip paṭalam, Campumālip vatai paṭalam, Pañca cēṉapatiyar vataip paṭalam",
+      "language_marker": "T",
+      "author": "Alagappan, Pon",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "87 + 27",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Kampar. Kāṇṭattiṉ amaippum ciṟappum. Kataic curukkamum pākupāṭum. Paṭalaṅkaḷiṉ iyaipu. Pāttira ārāycci. Uvamai mutaliya kūṟukaḷ Yāppamaippu. Piṟa ciṟappukkaḷ. Muṭivurai. Piṉṉiṇaippu",
+      "notes": "Contents continue at the top of the next page (printed page 132) from 'Pāttira ārāycci'; merged here. No colon after 'Cuntarakāṇṭam' in the title. The mark under the l of 'Poḻiliṟutta' is a short bar merged with the serif (read as ḻ). 'paṭa-lam' in the title is hyphenated across a line break and joined (plain l). 'Campumālip vatai' is as printed. The ṇ in 'Kāṇṭattiṉ' and in 'Piṉṉiṇaippu' is broken (partly inked); the vowels in 'pākupāṭum' are faint. No full stop after 'kūṟukaḷ', as printed."
+    }
+  ]
+}

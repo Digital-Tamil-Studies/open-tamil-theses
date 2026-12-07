@@ -1,0 +1,77 @@
+{
+  "pdf_page": 128,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "119",
+  "entries": [
+    {
+      "index_number": "623",
+      "heading_above": "",
+      "title": "Culture of the Tamils as revealed by the Periyapurānam",
+      "language_marker": "",
+      "author": "Nambi Arooran, K",
+      "degree": "MLitt",
+      "year": "1968",
+      "university_code": "Ms",
+      "pages": "235 + 54",
+      "abstract": "",
+      "table_of_contents": "1 Introduction 2 Age of the Nāyaṉmārs 3 The government 4 Society 5 Religion, Saivism, Jainism, Buddhism 6 Education and literature 7 Fine arts. Appendices: Cēramāṉ perumal, Māṇikka vācakar, Periyapurāṇam scenes in Dārāsuram sculptures, Asterisms of Nāyaṉmārs, Map, Index, Bibliography, etc",
+      "notes": "'Periya-purānam' in the title is hyphenated across a line break and joined; the title has no dot under the n, while the contents print 'Periyapurāṇam' with ṇ. 'govern-ment' is joined. In 'Dārāsuram' the second character is broken (only a mark like ':' is visible); 'ā' is a best reading."
+    },
+    {
+      "index_number": "624",
+      "heading_above": "",
+      "title": "Epic tradition in Silappathikaram and Manimekalai",
+      "language_marker": "",
+      "author": "Lakshmanaswami",
+      "degree": "PhD",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "398",
+      "abstract": "In press",
+      "table_of_contents": "",
+      "notes": "The annotation line reads only 'In press'; placed in abstract. Author printed without initials."
+    },
+    {
+      "index_number": "625",
+      "heading_above": "",
+      "title": "Evolution and evaluation of epic literature in Tamil with special reference to Cilappatikāram",
+      "language_marker": "",
+      "author": "Kasirajan, R",
+      "degree": "PhD",
+      "year": "1975",
+      "university_code": "K",
+      "pages": "15 + 780 + 300",
+      "abstract": "",
+      "table_of_contents": "Preface Part I Evolution Part II Evaluation: Characters Description. Events in general. Events on politics. Technique of Narration. Scenes. Other aspects. Conclusion. Bibliography",
+      "notes": "'Part' is printed in italics. 'Conclu-sion' is hyphenated across a line break and joined. The middle digit of '300' is faint."
+    },
+    {
+      "index_number": "626",
+      "heading_above": "",
+      "title": "Female characters in Kamparamayanam",
+      "language_marker": "",
+      "author": "Ruth Joy, L",
+      "degree": "PhD",
+      "year": "1975",
+      "university_code": "K",
+      "pages": "24 + 855 + 86",
+      "abstract": "",
+      "table_of_contents": "1 Introduction 2 The four traditional qualities of women 3 Main characters 4 Turning point characters 5 Minor characters 6 Characters in relative terms 7 Description of Ladies 8 The place of female characters in kamparamayanam 9 Conclusion. Appendix: Bibliography, Charts 1 to 4 External description of ladies, charts 5 and 6 Ladies and their places",
+      "notes": "'kampa-ramayanam' is hyphenated across a line break and joined. A broken i in 'qualities' and the r of 'Minor' sit slightly off the line; read as plain letters."
+    },
+    {
+      "index_number": "627",
+      "heading_above": "",
+      "title": "Ilakkiyattiṟaṉāyvu - Cilappatikārattil camutāyam",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "58",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai 1 Tiṟaṉāyvu 2 Camutāyamum iḷaṇkō vaṭikaḷum 3 Vāḻkkai muṟai 4 Tamiḻ makaḷir camutāyam 5 Viḻākkaḷ 6 Mūṉṟu nakaraṅkaḷ 7 Kalaikaḷ kalaiñar nilai 8 Kalaikaḷiṉ vakai 9 Araciyal nilai",
+      "notes": "Contents items 5 to 9 are printed at the top of the next page (printed page 120); merged here. 'iḷaṇkō' is printed with a dot under the n (ṇ), not ṅ, as transcribed. 'vaṭi-kaḷum' is hyphenated across a line break and joined. A cedilla-like speck under the c of 'camutāyam' in item 4 is ignored."
+    }
+  ]
+}

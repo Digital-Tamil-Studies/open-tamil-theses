@@ -1,0 +1,77 @@
+{
+  "pdf_page": 35,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "26",
+  "entries": [
+    {
+      "index_number": "126",
+      "heading_above": "",
+      "title": "A Study of the vocabulary of Cilappatikāram",
+      "language_marker": "",
+      "author": "Kanaka soundari, S",
+      "degree": "MLitt",
+      "year": "1958",
+      "university_code": "Ms",
+      "pages": "iii + vi + 311",
+      "abstract": "",
+      "table_of_contents": "1 Preface 2 Bibliography 3 Introduction Part I 4 Classification of vocabulary according to Tolkāppiyam 5 Sanskrit words 6 Dialect words 7 Semantics Part II 8 A study of the administrative terms 9 Signification of the words relating to music and dancing 10 Terms relating to agriculture 11 The vocabulary dealing with commerce and navigation 12 The vocabulary relating to religion and philosophy 13 Terms relating to arts and crafts",
+      "notes": ""
+    },
+    {
+      "index_number": "127",
+      "heading_above": "",
+      "title": "Description of the language of Patiṟṟuppattu, with transliteration translation and index",
+      "language_marker": "",
+      "author": "Agesthialingom, S",
+      "degree": "PhD",
+      "year": "1962",
+      "university_code": "K",
+      "pages": "209 + 303 + 15 + 226 + 31 + 8",
+      "abstract": "",
+      "table_of_contents": "1 Introduction 2 Phonology 3 Morphology 4 Syntax (Transformational approach)",
+      "notes": "First digit of the page count '209' is faintly printed; read as 2."
+    },
+    {
+      "index_number": "128",
+      "heading_above": "",
+      "title": "Descriptive analysis of Āṟṟāmai with index",
+      "language_marker": "",
+      "author": "Harihara Subramanya Iyer",
+      "degree": "MA",
+      "year": "1964",
+      "university_code": "K",
+      "pages": "4 + 3 + 34",
+      "abstract": "",
+      "table_of_contents": "Introduction. Summary. 1 Stems 2 Affixes 3 Common affixes",
+      "notes": ""
+    },
+    {
+      "index_number": "129",
+      "heading_above": "",
+      "title": "Descriptive grammar of Cilappatikāram",
+      "language_marker": "",
+      "author": "Subramanian, S.V",
+      "degree": "PhD",
+      "year": "1961",
+      "university_code": "K",
+      "pages": "12 + vi + 88 + 308 + 8",
+      "abstract": "Published. 1965 Paari Nilayam",
+      "table_of_contents": "Preface, etc. Introduction. Part I Grammar of Cilapatikāram: 1 Phonology 2 Sandhi 3 Morphology 4 Appellative-verbs 5 Nouns 6 Clitics 7 Uriccol. Bibliography Part II Index",
+      "notes": "Last digit of '308' in the page count is partly broken (could be 303). 'Cilapatikāram' in the contents is printed with a single p and is split across a line without a hyphen. 'Appellative-verbs' has its hyphen at a line end, so it may be a plain line-break hyphen for 'Appellative verbs'. Contents list is followed by a publication note, placed in abstract."
+    },
+    {
+      "index_number": "130",
+      "heading_above": "",
+      "title": "Descriptive grammar of Kalittokai",
+      "language_marker": "",
+      "author": "Andiyappa Pillai, T",
+      "degree": "PhD",
+      "year": "1971",
+      "university_code": "K",
+      "pages": "883",
+      "abstract": "",
+      "table_of_contents": "Preface, etc. Introduction. Part I Grammar; Phonology and syllable. Morpho-phonemics. Morphology. Verb. Appellatives. Noun. Clitics. Syntax. Part II Index",
+      "notes": "Contents list runs over to the top of the next page (printed page 27). Third digit of the page count '883' is slightly broken."
+    }
+  ]
+}

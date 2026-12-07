@@ -1,0 +1,63 @@
+{
+  "pdf_page": 240,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "231",
+  "entries": [
+    {
+      "index_number": "1206",
+      "heading_above": "",
+      "title": "Studies in the religious experiences of the Saiva Samayacharyas",
+      "language_marker": "",
+      "author": "Jesudass, D.I",
+      "degree": "PhD",
+      "year": "1968",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed."
+    },
+    {
+      "index_number": "1207",
+      "heading_above": "",
+      "title": "The Development of Saivism in South India under the Pallavas of Kanchi and the imperial Cholas (AD 300 - 1300)",
+      "language_marker": "",
+      "author": "Rajamanickam, M",
+      "degree": "PhD",
+      "year": "1950",
+      "university_code": "Ms",
+      "pages": "321",
+      "abstract": "",
+      "table_of_contents": "1 Sources 2 Saivism before Pallavas (Before AD 300) 3 Saivism during the period of early Pallavas (300 -600AD) 4 Tirumantiram 5-6 Saivism during the period of latu Pallavas (600-900 AD) 7 Saivism during the period of Cōlās (900-1300 AD) 8 Religious activities in temples and matts 9 Matts and caves 10 Saiva literature of Cōḻa period 11 Development of Saiva siddhanta 12 Social life under Pallavas. Appendix",
+      "notes": "Published. 1958 Avvai Noolaham 'Caiva camaya vaḷarcci' (Tamil). 'Cōlās' is printed with plain l (no mark); in 'Cōḻa' the mark under l is a short bar (ḻ); in 'vaḷarcci' it is a dot (ḷ). 'latu' is as printed. The closing parenthesis after '600-900 AD' is damaged in print."
+    },
+    {
+      "index_number": "1208",
+      "heading_above": "",
+      "title": "The Ethics of Saiva siddhanta philosophy",
+      "language_marker": "",
+      "author": "Rasamma Sivakumar",
+      "degree": "MLitt",
+      "year": "1956",
+      "university_code": "Ms",
+      "pages": "11 + 276 + 5",
+      "abstract": "",
+      "table_of_contents": "1 A historical account of saivism 2 A definition of ethics 3 The standard of morality 4 Virtues 5 Sin, punishment and redemption 6 An estimate of Saiva siddhanta ethics. Bibliography",
+      "notes": "Page count is printed '11 + 276 + 5' (the first part looks like the digits 11, possibly meant as roman ii), as transcribed."
+    },
+    {
+      "index_number": "1209",
+      "heading_above": "",
+      "title": "The Idea of soul-pacu and the place of the grace of God-aruḷ in the philosophy of saiva siddhanta",
+      "language_marker": "",
+      "author": "Muthuraman, M",
+      "degree": "PhD",
+      "year": "1965",
+      "university_code": "Ms",
+      "pages": "222 + 33 + 4",
+      "abstract": "",
+      "table_of_contents": "Preface 1 Reality of soul 2 Nature of soul 3 Plurality of souls 4 The bonds: āṇava, Karma and maya 5 The soul in bondage 6 The idea of God 7 The nature of god 8 The place of grace 9 The religious life 10 The practical aspects of religion 11 The place of wisdom and grace 12 The universal outlook of Saivism. References. Bibliography",
+      "notes": "The mark under l in 'aruḷ' is a dot (ḷ). 'Biblio-graphy' is hyphenated across a line break and joined."
+    }
+  ]
+}

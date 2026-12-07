@@ -1,0 +1,63 @@
+{
+  "pdf_page": 108,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "99",
+  "entries": [
+    {
+      "index_number": "514",
+      "heading_above": "DIDACTIC LITERATURE",
+      "title": "Ācārak kōvai",
+      "language_marker": "T",
+      "author": "Sukumaran, V",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "2 + 79 + 5",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Nūlum nūlāciriyar varalāṟum. Oppumaip pakutikaḷ. Ācārak kōvaiyiṉ ceyyuḷ amaippu muṟai. Camutāya nilai. Putiya nītikaḷ. Piṉṉiṇaippu",
+      "notes": ""
+    },
+    {
+      "index_number": "515",
+      "heading_above": "",
+      "title": "A Critical study of Ethical literature in Tamil",
+      "language_marker": "",
+      "author": "Sarangapani, R",
+      "degree": "PhD",
+      "year": "1968",
+      "university_code": "Ms",
+      "pages": "4 + 369 + 8",
+      "abstract": "",
+      "table_of_contents": "Introduction. 1 The definition of ethics 2 Evolution of ethics 3 References of ethics in Tolkāppiyam 4 Didacticism in Caṅkam literature 5 Ethical works in Patiṉeṇkīḻkkaṇakku 6 Tirukkuṟaḷ. 7 Minor ethical works 8 Conclusion. Appendix: List of ethical works in Tamil, etc.",
+      "notes": ""
+    },
+    {
+      "index_number": "516",
+      "heading_above": "",
+      "title": "Aṟaneṟic cāram",
+      "language_marker": "T",
+      "author": "Padmanabhan. P",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "83",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Nūlum nūlāciriyar varalāṟum. Porutpākupāṭū. Tirukkuṟaḷum aṟaneṟic cāramum. Aṟaneṟic cāramum piṟanīti nūlkaḷum. Putiya nītikaḷ. Ilakkiya nayam. Aṇinalaṉkaḷ. Piṉṉiṇaippu",
+      "notes": "The author is printed 'Padmanabhan. P' with a full stop where a comma is expected. 'Porutpākupāṭū' is as printed (no under-dot on the first t, macron on the final u). In the second 'cāramum' the c is a damaged sort that looks like e."
+    },
+    {
+      "index_number": "517",
+      "heading_above": "",
+      "title": "Aṟappaḷīcura catakam",
+      "language_marker": "T",
+      "author": "Panner, M",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "64 + 18",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Nūlum nūlāciriyar varalāṟum. Poruṭ pākupāṭu. Aṟappaḷīcuracatakam. Tirukkuṟaḷ oppumai. Aṟappaḷicura catakattiṉ piṟa nītikaḷ. Piṟa nītinūlkaḷōṭum ilakkiyaṅkaḷōṭum oppumai. Aṇinalam. Ilakkiyanalam. Purāṇak karuttukkaḷ. Muṭivurai. Piṟcērkkai",
+      "notes": "The macron on the i of 'Aṟappaḷīcura' is faint in the title and absent in one occurrence in the contents; several macrons in this entry are broken ('pākupāṭu', 'varalāṟum'). 'Poruṭ' may be printed with an underlined r ('Poṟuṭ'); doubtful."
+    }
+  ]
+}

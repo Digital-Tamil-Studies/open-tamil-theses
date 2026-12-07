@@ -1,0 +1,63 @@
+{
+  "pdf_page": 101,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "92",
+  "entries": [
+    {
+      "index_number": "474",
+      "heading_above": "",
+      "title": "A study of mysticism in Tiruvasagam",
+      "language_marker": "",
+      "author": "Radha Thiagarajan",
+      "degree": "PhD",
+      "year": "1972",
+      "university_code": "Mi",
+      "pages": "248",
+      "abstract": "",
+      "table_of_contents": "1 A glimpse of the poet's life 2 The soul's struggle 3 The awakening of the self 4 The purgation or purification of the self 5 The illuminative way 6 Dark night of the soul 7 The unitive life 8 Symbolism 9 Conclusion",
+      "notes": "The author line is printed 'Radha Thiagarajan, PhD', with a comma and no initial before the degree."
+    },
+    {
+      "index_number": "475",
+      "heading_above": "",
+      "title": "A study of Saint Tirunanacampantar (3 Volumes)",
+      "language_marker": "",
+      "author": "Soundra, P",
+      "degree": "PhD",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "356 + 1333",
+      "abstract": "",
+      "table_of_contents": "Vol I. 1 The study of Tēvāram and the sources for it 2 The plaee of Campantar among Nāyaṉmārs 3 The biography of campantar 4 The reliability of the sources 5 The age of campantar 6 The religious conditions 7 The patikams, their number and structure 8 The prosodical variation of Tēvāram hymns 9 Tēvāram hymns and koccaka orupōku 10 The pans and kaṭṭalais 11 pans and emotions 12 The personality of campantar and his contribution to the society. Appendix. Tiru eḻukūṟṟirukkai and mālaimāṟṟup patikam. Vol II + III word Index",
+      "notes": "'(3 Volumes)' is printed in lighter type after the bold title; kept in the title. 'plaee' in chapter 2 looks like a misprint for 'place' (or a damaged c); doubtful."
+    },
+    {
+      "index_number": "476",
+      "heading_above": "",
+      "title": "A study of Tirunavukkaracar's tevaram",
+      "language_marker": "",
+      "author": "Balasubramanian, V. T",
+      "degree": "MLitt",
+      "year": "1963",
+      "university_code": "Ms",
+      "pages": "6 + 195 + 42",
+      "abstract": "",
+      "table_of_contents": "1 Preface 2 Dawn of a new era 3 Spread of Buddhism and Jainism 4 The methods adopted by Jains and Buddhists for their propagation 5 Struggle between religious institutions 6 Life of Saint Tirunavukkaracar examined 7 Special features of Saint Tirunavukkaracar's Tevaram 8 Poetical forms 9 Treatment of Nature 10 Tiruttāṇṭakam 11 Celebrated centres of religious and cultural activity 12 The message of saint Tirunavukkaracar. Appendices. Bibliography",
+      "notes": ""
+    },
+    {
+      "index_number": "477",
+      "heading_above": "",
+      "title": "Aṭaṅkaṉ muṟai",
+      "language_marker": "M",
+      "author": "Ganesan, N",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "54",
+      "abstract": "",
+      "table_of_contents": "1 Aṟimukam 2 Vāḻkkai varalāṟu 3 Tirumuṟai vaippu 4 Tēvārap paṇ rāka vakaikaḷ 5 Tēvāratṭil pāvakaikaḷ 6 Pāṭiya talaṅkaḷ 7 Mūvar kaṇṭa kaṭavuḷ kāṭciyum avarkaḷ viḷakkum caiva cittāntak karutturaiyum 8 Mūvar pāṭalkaḷil mukkiya amcaṅkaḷ 9 Iyaṟkaiccittiram 10 Uvamai 11 Aṭankaṉmuṟaiyil caṅkanūṟk karuttukkaḷ 12 Tēvārattil tirukkuṟaḷ 13 Tamiḻ vēntarkaḷ 14 Tamiḻar paṇpāṭu 15 Kalai vaḷarcci 16 Taṟkāla nilai 17 Muṭivurai",
+      "notes": "The letter printed after the title is 'M', not T or R; recorded as printed (possibly a misprint for T). No year is printed. The contents list continues at the top of the next page (6 onward); merged here. 'Tēvāratṭil' in chapter 5 seems to carry an under-dot on one t; doubtful."
+    }
+  ]
+}

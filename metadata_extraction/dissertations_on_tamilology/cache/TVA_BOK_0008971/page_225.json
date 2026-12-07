@@ -1,0 +1,91 @@
+{
+  "pdf_page": 225,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "216",
+  "entries": [
+    {
+      "index_number": "1130",
+      "heading_above": "",
+      "title": "A History of Madurai under the Nawabs of Arcot 1736–1801",
+      "language_marker": "",
+      "author": "Rajayyan, K",
+      "degree": "PhD",
+      "year": "1965",
+      "university_code": "Ms",
+      "pages": "iv+iii+602+xvii",
+      "abstract": "",
+      "table_of_contents": "Historical introduction 1 Sources of information 2 The Mughal Maratha interlude 3 The Wallajah Newayet conflict 4 The Wallajah Mysore struggle 5 A Period of turmoil, revolt of maphuzkhan 6 Madurai under Khan sahib, revulsion and progress of the Wallajahs 7 The poligars 8 The wallajah power at its zenith 9 A set back to the wallajah ascendency 10 Expansion of British power, treaties and engagements 11 Eff and tide of the duel system 12 The anti British outbreaks 13 Establishment of British rule 14 Administration 15 Life in the 18th century southern carnatic. Bibliography",
+      "notes": "'Eff and tide', 'duel system', lowercase 'maphuzkhan' and 'wallajah' are as printed. 'wallajah' in item 9 is printed with a wide gap ('wal lajah'), joined here. The date range in the title is printed with a dash."
+    },
+    {
+      "index_number": "1131",
+      "heading_above": "",
+      "title": "A History of public health in the Madras presidency 1882–1918",
+      "language_marker": "",
+      "author": "Nirmala C. J",
+      "degree": "PhD",
+      "year": "1970",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No comma printed after 'Nirmala'. No page count printed."
+    },
+    {
+      "index_number": "1132",
+      "heading_above": "",
+      "title": "A History of the Madras secretariat with special reference to its organisation and procedure",
+      "language_marker": "",
+      "author": "Vijayalakshmi, S",
+      "degree": "MLitt",
+      "year": "1953",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed."
+    },
+    {
+      "index_number": "1133",
+      "heading_above": "",
+      "title": "Ancient capitals of Tamilnadu",
+      "language_marker": "",
+      "author": "Jeyaraman, M. R",
+      "degree": "MLitt",
+      "year": "1963",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed."
+    },
+    {
+      "index_number": "1134",
+      "heading_above": "",
+      "title": "A Proposal for the establishment of a state wide adult education programme for Madras (Tamilnadu)",
+      "language_marker": "",
+      "author": "John philip Johnston",
+      "degree": "PhD",
+      "year": "1970",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed. 'Proposal' is underlined by hand in the scan (ignored)."
+    },
+    {
+      "index_number": "1135",
+      "heading_above": "",
+      "title": "A Short history of Madras legislature",
+      "language_marker": "",
+      "author": "Vijayalakshmi, S",
+      "degree": "PhD",
+      "year": "1959",
+      "university_code": "Ms",
+      "pages": "vii+9+330+99",
+      "abstract": "",
+      "table_of_contents": "Introduction 1 Legislation and legislature before 1892 2 The legislative council (1892-1909). Its structure 3 The legislative council Madras (1893-1909). The principles of organization. A history of its operation. A review of the history 4 The legislative council (1910-1920). The circumstances of passing the act of 1909. Its consequences 5 The working of legislative council under the Morley Minto reforms 1909. Appendices and charts",
+      "notes": "Contents list is printed at the top of the next page (printed page 217); merged here. '(1910-1920)' breaks across a line after the hyphen; the hyphen is kept as part of the date range."
+    }
+  ]
+}

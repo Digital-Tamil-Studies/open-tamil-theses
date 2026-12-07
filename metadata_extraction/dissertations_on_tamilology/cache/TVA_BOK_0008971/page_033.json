@@ -1,0 +1,77 @@
+{
+  "pdf_page": 33,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "24",
+  "entries": [
+    {
+      "index_number": "116",
+      "heading_above": "",
+      "title": "A Morphological study of ancient Tamil with special reference to Akanāṉūṟu (2 Volumes)",
+      "language_marker": "",
+      "author": "Murugarathanam, T",
+      "degree": "PhD",
+      "year": "1966",
+      "university_code": "Ms",
+      "pages": "xi + 229 + 40 + 3 ; 14 + 737",
+      "abstract": "",
+      "table_of_contents": "Introduction 1 Noun classes 2 Pronouns 3 Cases 4 Attributes 5 Finite verbs 6 Negatives 7 Participal nouns 8 Verbal and derivative nouns 9 Verbal participles 10 Relative participles 11 Verbal stems and tenses 12 Post positions, expletives, etc. Appendix. Bibliography. Index verborum",
+      "notes": "\"Participal\" is printed so. \"(2 Volumes)\" is in lighter type than the rest of the title. The second plus sign in the page count is faint. The six lines at the top of this page continue entry 115 from the previous page and are recorded there."
+    },
+    {
+      "index_number": "117",
+      "heading_above": "",
+      "title": "A Morphological study of Nācciyārtirumoḻi",
+      "language_marker": "",
+      "author": "Ananthakrishna Pillai, A",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "K",
+      "pages": "6 + 187",
+      "abstract": "",
+      "table_of_contents": "Introduction. Morpology 1 Verbs 2 Appellative verbs 3 Nouns 4 Clitics 5 Uriccol. Select Bibliography. Index",
+      "notes": "\"Morpology\" is printed so. The mark under the l of Nācciyārtirumoḻi is small (ḻ or ḷ)."
+    },
+    {
+      "index_number": "118",
+      "heading_above": "",
+      "title": "An Index verborum and a study (based thereon) of Kainnilai",
+      "language_marker": "",
+      "author": "Sarah Padmini",
+      "degree": "MA",
+      "year": "1961",
+      "university_code": "A",
+      "pages": "78 + 73",
+      "abstract": "",
+      "table_of_contents": "Subjects occuring in the book. The dramatic speeches and contexts. Similes and metaphors. Other nouns. Nouns or derived nouns. Pronouns. Abstract nouns. Verbal nouns. Numerals. Cases. Cāriyai or empty morphemes. Finite verbs. Index verborum",
+      "notes": "\"occuring\" is printed so."
+    },
+    {
+      "index_number": "119",
+      "heading_above": "",
+      "title": "Āṇṭāḷiṉ tiruppāvai viḷakkaviyal ilakkaṇam",
+      "language_marker": "T",
+      "author": "Perumal, A.K",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "120",
+      "heading_above": "",
+      "title": "A Philological study of Kuṟuntokai",
+      "language_marker": "",
+      "author": "Kumaraswami Raja, N",
+      "degree": "MLitt",
+      "year": "1961",
+      "university_code": "A",
+      "pages": "361",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology. Recurrent phonemes. Phonemic sequences. Phonologic alternations. Sandhi. Morphology. Nominal inflexions. Pronouns. Adjectives. Numerals. Verbs. Adverbs. Particles or post positions. Word order. Appendix: Authors and verses, Verses and authors. Select Bibliography. Index verborum",
+      "notes": "Entry continues at the top of the next page (from \"Nominal inflexions.\"). The mark after \"Appendix\" is unclear (colon or semicolon); read as a colon."
+    }
+  ]
+}

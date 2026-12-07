@@ -1,0 +1,91 @@
+{
+  "pdf_page": 74,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "65",
+  "entries": [
+    {
+      "index_number": "336",
+      "heading_above": "",
+      "title": "Kuṟiñcikkuk kapilar",
+      "language_marker": "T",
+      "author": "Amirta Das",
+      "degree": "MA",
+      "year": "1969",
+      "university_code": "Mi",
+      "pages": "325",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "337",
+      "heading_above": "",
+      "title": "Kuṟiñci malarkaḷ",
+      "language_marker": "T",
+      "author": "Anusuya, N",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "55",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Malar 3 Poṉṉiṇar vēṅkai 4 Vēṅkaiyum maññaiyum 5 Vēṅkaiyum vēṅkaiyum 6 Puliyōpuli 7 Kāntaḷañ ciṟukuṭi 8 Kuruti oṇpū 9 Kaipōṟ kāntaḷ 10 Kāntaḷum pāntaḷum 11 Kaṭavuṭ kāntaḷ 12 Kuṟiñcippū",
+      "notes": ""
+    },
+    {
+      "index_number": "338",
+      "heading_above": "",
+      "title": "Kuṟiñcip pāṭṭil pānalam",
+      "language_marker": "T",
+      "author": "Radhakrishnan, M",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "51",
+      "abstract": "",
+      "table_of_contents": "1 Kapilar varalāṟu 2 Kuṟiñcip pāṭṭiṉ tuṟai 3 Tamiḻ aṟivui ṟuttal 4 Ilakkiya māntar iyalpukaḷ 5 Iyaṟkai nalaṉ 6 Ilakkiyac cemmai",
+      "notes": "Item 3: the second word is split at a line end and faint; read as 'aṟivui ṟuttal', doubtful."
+    },
+    {
+      "index_number": "339",
+      "heading_above": "",
+      "title": "Kuṟiñcip pāṭṭiṉ māṇpu",
+      "language_marker": "",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "143",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Akapporuḷ viḷakkam 3 Kuṟiñcikkukkapilar 4 Kuṟiñcip pāṭṭil varuṇaṉai, kaṟpaṉai 5 Uvamai 6 Kuṟiñ cik kōmakaḷ 7 Kuṟiñciyil nāṭakam 8 Collāṭcit tiṟaṉ 9 Akkālac ceytikaḷ",
+      "notes": "No language letter is printed after the title although the title and contents are Tamil. 'Kuṟiñ cik' is printed with a space inside the word."
+    },
+    {
+      "index_number": "340",
+      "heading_above": "",
+      "title": "Kuṟiñcip pāṭṭiṉ paṭaippu māṇpu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "158",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Kuṟiñcip pāṭṭiṉ amaippu 3 Mutal, karu uripporuḷkaḷ 4 Pāttirap paṭaippu 5 Uvamai nayam 6 Uvamap pōli 7 Tōḻiyum aṟattoṭu nilaiyum 8 Varuṇaṉait tiṟaṉ 9 Paḻakka vaḻakkam 10 Piṟa pāṭal kaḷuṭaṉ toṭarpu 11 Muṭivurai",
+      "notes": "'pāṭal kaḷuṭaṉ' is printed with a space inside the word."
+    },
+    {
+      "index_number": "341",
+      "heading_above": "",
+      "title": "Kuṟiñcippāṭṭu",
+      "language_marker": "",
+      "author": "Sivaraj, V. R",
+      "degree": "MA",
+      "year": "1967",
+      "university_code": "A",
+      "pages": "144",
+      "abstract": "",
+      "table_of_contents": "Introduction. The origin of the poem. The author of the poem. Justification of the title. The substance of the poem. The Tamil civilization as reflected in the poem. Kuṟiñcippāṭṭu, A study of nature and practices. Similes. Literary beauties. Conclusion. Appendix: Subject index to the poem. Same occurrences",
+      "notes": "Entry starts at the foot of the page; its contents list is printed at the top of the next page. A '5' at the foot of the page is a printer's signature mark, not part of the entry."
+    }
+  ]
+}

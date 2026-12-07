@@ -1,0 +1,91 @@
+{
+  "pdf_page": 170,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "161",
+  "entries": [
+    {
+      "index_number": "839",
+      "heading_above": "",
+      "title": "Nantik kalampakam",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "68",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Kalampakattiṉ tōṟṟamum vaḷarcciyum 3 Kalampaka uṟuppukkaḷum puṉaivum 4 Nantivarmaṉ paṇpu nalaṉ 5 Ilakkiyak kūṟukaḷ 6 Nantivarmaṉ kālātup paḻakka vaḻakkaṅkaḷ",
+      "notes": ""
+    },
+    {
+      "index_number": "840",
+      "heading_above": "",
+      "title": "Nantik kalampakam",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "56",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "841",
+      "heading_above": "",
+      "title": "Nantik kalampaka ārāycci",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "72",
+      "abstract": "",
+      "table_of_contents": "1 Tōṟṟuvāy 2 Kalampakam 3 Aṟam pāṭiya āciriyar 4 Pāṭṭuṭaittalaivaṉ 5 Ilakkiya nayam 6 Camutāya nilai 7 Iṟuvāy",
+      "notes": ""
+    },
+    {
+      "index_number": "842",
+      "heading_above": "",
+      "title": "Neñcuviṭu tūtu",
+      "language_marker": "T",
+      "author": "Bhaskaran, S",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "99+3",
+      "abstract": "",
+      "table_of_contents": "Tōṟṟuvāy. Tūtiṉ toṉmaiyum ilakkaṇamum, Āciriyar varalāṟu. Poruṭ pākupāṭu. Civa ñaṉa ṉāṉa kuru. Ilakkiya nōkku. Pulamai naṭai. Aṇi. Yāppamaivu. Oppumai āyvu. Muṭivurai. Piṟcērkkai",
+      "notes": "'Civa ñaṉa ṉāṉa kuru' and the comma after 'ilakkaṇamum' are as printed."
+    },
+    {
+      "index_number": "843",
+      "heading_above": "",
+      "title": "Nūṟṟeṭṭut tiruppati antāti",
+      "language_marker": "T",
+      "author": "Nagarajan, K",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "102",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Āciriyar varalāṟu. Nūṟṟeṭṭut tiruppatikaḷ. Ilakkiyac ciṟappu, Tattuvak karuttukkaḷ. Paḻaṅkatai viḷakkam. Camutāya amaippu",
+      "notes": "The comma after 'ciṟappu' is as printed. The mark under l in 'Paḻaṅkatai' is a short stroke rather than a round dot; read as ḻ, but it is not crisp."
+    },
+    {
+      "index_number": "844",
+      "heading_above": "",
+      "title": "Paḻamalai antāti",
+      "language_marker": "T",
+      "author": "Sikamani, M",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "75",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Āciriyar varalāṟu. Talac ciṟappu. Civaṉaip paṟṟiya ceytikaḷ. Piṟa teyvaṅkaḷ. Pulavarkaḷ aṭiyārkaḷ varalāṟu. Purāṇac ceytikaḷ. Camayak karuttukkaḷ. Uvamaikaḷ. Uruvakaṅkaḷ. Iyaṟkai varuṇaṉaikaḷ. Ilakkiyac ciṟappu. Moḻiyiyal karuttukkaḷ. Eṭuttāḷappaṭṭa nūlkaḷ",
+      "notes": "Contents list is printed at the top of the next page (printed page 162); merged here. The first one or two letters of the author's name are smudged/overprinted; 'Sikamani' is the best reading. 'Ilak-kiyac' is hyphenated across a line break and joined."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "pdf_page": 245,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "236",
+  "entries": [
+    {
+      "index_number": "1236",
+      "heading_above": "",
+      "title": "Tuluva vellala dialect of south Arcot district",
+      "language_marker": "",
+      "author": "Jayaraman, M",
+      "degree": "MA",
+      "year": "1976",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed."
+    },
+    {
+      "index_number": "1237",
+      "heading_above": "",
+      "title": "Uvamai kavitaikku uyir",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "76",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No author printed."
+    },
+    {
+      "index_number": "1238",
+      "heading_above": "",
+      "title": "Vellala dialect of Tamil (Nagapattinam)",
+      "language_marker": "",
+      "author": "Meenakshisundaram, T",
+      "degree": "MA",
+      "year": "1976",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed. Last thesis entry in the book; the rest of the page is blank and the next page (PDF 246) begins the TITLE INDEX."
+    }
+  ]
+}

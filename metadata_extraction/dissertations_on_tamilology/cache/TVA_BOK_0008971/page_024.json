@@ -1,0 +1,77 @@
+{
+  "pdf_page": 24,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "15",
+  "entries": [
+    {
+      "index_number": "71",
+      "heading_above": "",
+      "title": "Avalac cuvai āyvu",
+      "language_marker": "T",
+      "author": "Mankayark karaci, P",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "55",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Avalac cuvai 3 Caṇka ilakkiyaṅkaḷil 4 Cilampil pulampu muttu 5 Maṇimēkalaiyiṉ maṉakkavalai 6 Cintāmaṇi cintum kaṇṇīr 7 Kampaṉ kāṭṭum avalam 8 Muṭivurai",
+      "notes": "In item 3 the print appears to be \"Caṇka\" (dot under the n) rather than the usual Caṅka; kept as seen. The two lines at the top of this page continue entry 70 from the previous page and are recorded there."
+    },
+    {
+      "index_number": "72",
+      "heading_above": "",
+      "title": "Collaṇi",
+      "language_marker": "T",
+      "author": "Lalitha kumari",
+      "degree": "MA",
+      "year": "1965",
+      "university_code": "K",
+      "pages": "2 + 169 + 1",
+      "abstract": "",
+      "table_of_contents": "1 Collaṇi 2 Maṭakku 3 Iṭaiyiṭṭa maṭakku 4 Iṭaiyiṭāta maṭakku 5 Aṭimaṭakku 6 Cittirakavi 7 Collaṇiyum poruḷaṇiyum 8 Ilakkiya eṭuttukkāṭṭukaḷ. Tuṇai nūlkal",
+      "notes": "The ṇ of Collaṇi is damaged in items 1 and 7 of the contents; read from the title. \"nūlkal\" is printed without a mark under the final l."
+    },
+    {
+      "index_number": "73",
+      "heading_above": "",
+      "title": "Genitive in Tamil",
+      "language_marker": "",
+      "author": "Radha krishnan, S",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "In this study, genitive phrases are analysed and classified on the basis of their semantic and syntactic differences as possessives and non-possessives. A section of this thesis also refers to certain unsolved problems",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "74",
+      "heading_above": "",
+      "title": "History of grammatical theories in Tamil and their relation to the grammatical literature in Sanskrit",
+      "language_marker": "",
+      "author": "Subramanya Sastri, P.S",
+      "degree": "PhD",
+      "year": "1930",
+      "university_code": "M",
+      "pages": "vii + viii + 231 + 18",
+      "abstract": "Published. 1934 Madras",
+      "table_of_contents": "Introduction 1 speech sounds 2 Sandhi 3 Col or parts of speech: Peyar, Viṉai, Iṭai, Uri 4 Word formation and compounds 5 Syntax. Conclusion. Index",
+      "notes": "The last digit of the year is damaged (only the right-hand curve is printed, like \"193)\"); read as 1930. The university code is printed as \"M\" (Malaya in the book's key); it may be a misprint for Ms but is recorded as printed."
+    },
+    {
+      "index_number": "75",
+      "heading_above": "",
+      "title": "History of Tamil grammar with reference to declension",
+      "language_marker": "",
+      "author": "Rajalakshmi, N",
+      "degree": "MLitt",
+      "year": "1961",
+      "university_code": "A",
+      "pages": "8 + 454",
+      "abstract": "",
+      "table_of_contents": "Introduction 1 The first case: Tolkāppiyam and its commentators, Naṉṉūl and its commentators, Vīracōḻiyam, etc 2 The second case 3 The third case 4 The fourth case 5 The fifth case 6 The sixth case 7 The seventh case 8 The eighth case 9 An interpolation ? 10 Vēṟṟumai mayakkam 11 Modern developments. Bibliography",
+      "notes": "Entry continues at the top of the next page (from \"etc 2 The second case\"). The last digit of the page count is damaged; read as 4 (454). In Vīracōḻiyam the ō is broken and the mark under the l is small (ḻ or ḷ)."
+    }
+  ]
+}

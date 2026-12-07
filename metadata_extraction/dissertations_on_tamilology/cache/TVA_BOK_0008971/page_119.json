@@ -1,0 +1,49 @@
+{
+  "pdf_page": 119,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "110",
+  "entries": [
+    {
+      "index_number": "571",
+      "heading_above": "",
+      "title": "A Study of the Tamil country and her people as depicted in Silappathikaram",
+      "language_marker": "",
+      "author": "Jabaratnam, A",
+      "degree": "MLitt",
+      "year": "1962",
+      "university_code": "A",
+      "pages": "188",
+      "abstract": "",
+      "table_of_contents": "Introduction 1 The special significance of Silappathikaram for historical research 2 The date of Silappathikaram 3 Tamil country during the age of Silappathikaram 4 The three kings and their capitals 5 The administration of the Tamils 6 The Tamils and their system of life 7 Religion and festivals 8 Arts. Addendum. Bibliography. Index",
+      "notes": "The l of 'Silappathikaram' in the title has a break in its stem that can look like a dot (ḷ); read as a plain l, matching the spelling in the contents."
+    },
+    {
+      "index_number": "572",
+      "heading_above": "",
+      "title": "Bharathan in Kambaramayanam",
+      "language_marker": "",
+      "author": "Kumaravelu, R",
+      "degree": "MLitt",
+      "year": "1963",
+      "university_code": "Ms",
+      "pages": "vi + 190 + 37 + 10",
+      "abstract": "",
+      "table_of_contents": "Preface Part I 1 The development of epic in Tamil literature 2 Kamparamayanam and its place in Tamil literature 3 Kampan’s genius in characterization 4 Bharathan as depicted by Valmiki 5 Kampan’s indebtedness to Valmiki and the Vaishnavite saints (Alvars) In the characterization of Bharathan Part II 1 The importance of Bharathan in Kamparamayanam 2 Bharathan as a dutiful son and an affectionate brother 3 Bharathan as regarded by the hero of the epic 4 Bharathan as estimated by the other characters 5 Bharathan as compared with his own brothers and the brothers of other families depicted in the epic 6 Kampan’s unique treatment of Bharathan. Appendices. Bibliography. Editions and abridgements of Kambaramayanam. Studies in Kambaramayanam",
+      "notes": "'In the characterization' is printed with a capital-looking I (could be read as 'ln'). 'Part I' and 'Part II' are printed in italics. The title spells 'Kambaramayanam'; the contents use both 'Kamparamayanam' and 'Kambaramayanam', as printed."
+    },
+    {
+      "index_number": "573",
+      "heading_above": "",
+      "title": "Buddhism as expounded in manimekalai",
+      "language_marker": "",
+      "author": "Kandaswamy, S. N.",
+      "degree": "PhD",
+      "year": "1970",
+      "university_code": "A",
+      "pages": "424",
+      "abstract": "",
+      "table_of_contents": "Introduction 1 The age of Manimekalai 2 Buddhist religion 3 Buddhist cosmology 4 Buddhist ethics 5 Buddhist logic 6 Buddhist philosophy. Conclusion. Bibliography",
+      "notes": ""
+    }
+  ]
+}

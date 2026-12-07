@@ -1,0 +1,91 @@
+{
+  "pdf_page": 205,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "196",
+  "entries": [
+    {
+      "index_number": "1025",
+      "heading_above": "",
+      "title": "Pāratitācan nāṭakaṅkaḷ tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "Uma, P",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "K",
+      "pages": "2+217",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Nāṭakam oru muṉṉurai 3 Pāratitācaṉ nāṭakaṅkaḷil kāṭci amaippu 4 Pāratitācaṉiṉ camutāya nāṭakaṅkaḷ 5 Pāratitācaṉ nāṭakattil pāttirap paṇpu 6 Pāraṭitācaṉ nāṭaka nayam 7 Camutāyak karuttukkaḷ 8 Muṭivurai. Tuṇai nūṟkaḷ",
+      "notes": "In the title 'Pāratitācan' is printed with a plain final n (no underline), as transcribed; elsewhere it is 'Pāratitācaṉ'. In item 6 'Pāraṭitācaṉ' is printed with a dot under the first t, as transcribed. Page count printed as '2+217'."
+    },
+    {
+      "index_number": "1026",
+      "heading_above": "",
+      "title": "Pāratitācaṉ oru puraṭcik kaviñar",
+      "language_marker": "T",
+      "author": "Thomas, P",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "58",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Tamiḻ moḻip puraṭci 3 Camutāyattil peṇṇiṉ iṭam 4 Kātal kaviñariṉ puraṭcik karuttu 5 Uḻaippavarkkē ivvulaku 6 Aḻakup puraṭci 7 Piṟapuraṭcik karuttukkaḷ 8 Muṭivurai",
+      "notes": "'Uḻai / ppavarkkē' is split across a line break without a hyphen; joined as one word. Marks under l in Tamiḻ, moḻip, Uḻai-, Aḻakup read as short bars (ḻ)."
+    },
+    {
+      "index_number": "1027",
+      "heading_above": "",
+      "title": "Pāratitācaṉ pānalam",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "63",
+      "abstract": "",
+      "table_of_contents": "Tōṟṟuvāy 2 Kaṟpaṉait tiṟam 3 Uvamai nalam 4 Puraṭcik karuttukkaḷ 5 Iḷaiñar ilakkiyam",
+      "notes": "No item number '1' is printed before 'Tōṟṟuvāy'. 'Pura-ṭcik' is hyphenated across a line break and joined. 'pānalam' is printed with a plain n (no underline), as transcribed."
+    },
+    {
+      "index_number": "1028",
+      "heading_above": "",
+      "title": "Pāratitācaṉ paṭaipputtiṟaṉ",
+      "language_marker": "T",
+      "author": "Govindan, R",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "50",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "1029",
+      "heading_above": "",
+      "title": "Pāratitācaṉum iyaṟkaiyum",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Ilakkiyattil iyaṟkai 3 Iyaṟkaiyum kaṟpaṉaiyum 4 Iyaṟkaiyil uvamaikaḷ 5 Iyaṟkaiyil vāḻkkai 6 Moḻinaṭai 7 Muṭivurai",
+      "notes": ""
+    },
+    {
+      "index_number": "1030",
+      "heading_above": "",
+      "title": "Pāratitācaṉ uvamaikaḷ",
+      "language_marker": "T",
+      "author": "Balasubramaniyan, V",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "57",
+      "abstract": "",
+      "table_of_contents": "1 Orucol kēḷir 2 Uvamai yurai 3 Ūvamai nilai 4 Tācaṉiṉ nayamiku uvamaikaḷ 5 Pāvēntar āṇṭa uvamaip poruḷ 6 Tulākkōl",
+      "notes": "Contents list is printed at the top of the next page (printed page 197); merged here. No year printed. 'Ūvamai' in item 3 is printed with a macron on U, as transcribed. 'uva-maip' is hyphenated across a line break and joined."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "pdf_page": 232,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "223",
+  "entries": [
+    {
+      "index_number": "1166",
+      "heading_above": "",
+      "title": "Study of Chidambaram, its shrine as recorded in Sanskrit literature",
+      "language_marker": "",
+      "author": "Ramalingam, T",
+      "degree": "MLitt",
+      "year": "1966",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed."
+    },
+    {
+      "index_number": "1167",
+      "heading_above": "",
+      "title": "The Early history of the Madras region up to 1650 A D",
+      "language_marker": "",
+      "author": "Raman, K.V",
+      "degree": "MLitt",
+      "year": "1956",
+      "university_code": "Ms",
+      "pages": "v+302+9+xv+vi",
+      "abstract": "",
+      "table_of_contents": "Preface, etc. Introduction 1 Antiquity of Madras region 2 Political history of the Madras region 3 Administration, Economic and social life in the region 4 The growth of religion and literature in the Madras region 5 Architecture. Appendices: 1 The Nilagangaraiyans in the vicinity of Madras 2 Index of inscriptions 3 Bibliography",
+      "notes": "In 'Introduction' the final n is broken in print."
+    },
+    {
+      "index_number": "1168",
+      "heading_above": "",
+      "title": "The Eclipse of the company's rule in Madras (governorship of lord Horris)",
+      "language_marker": "",
+      "author": "Singarajan, S",
+      "degree": "MLitt",
+      "year": "1960",
+      "university_code": "Ms",
+      "pages": "ii+286+iv",
+      "abstract": "",
+      "table_of_contents": "Preface 1 Introduction 2 The birth of modern education 3 Torture commission, etc 4 Reorganization of the district administration and the police force 5 Reformation of revenue administration 6 Progress of general administration 7 Social and economic condition 8 Relation with native states 9 Madras and the revolt of 1857 10 An estimate of Lord Harris. Bibliography",
+      "notes": "Title prints 'Horris' (contents list has 'Lord Harris'); transcribed as printed. 'gover-norship', 'administra-tion' and 'esti-mate' are hyphenated across line breaks and joined."
+    },
+    {
+      "index_number": "1169",
+      "heading_above": "",
+      "title": "The Governorship of Lord Pigot 1755 to 63 and 1775 to 76",
+      "language_marker": "",
+      "author": "Jayadev Rajkumar Gnanamuthu",
+      "degree": "MLitt",
+      "year": "1961",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "Title is at the foot of the page; the author line is at the top of the next page (printed page 224), completed from there. No page count printed."
+    }
+  ]
+}

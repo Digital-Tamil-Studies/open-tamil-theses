@@ -1,0 +1,91 @@
+{
+  "pdf_page": 199,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "190",
+  "entries": [
+    {
+      "index_number": "991",
+      "heading_above": "",
+      "title": "Maṉōṉmaṇīyattil putumaiyum paḻamaiyum",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "61",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Kataiyamaippu 3 Pāttirap paṭaippu 4 Karuttu viḷakkam 5 Iyaṟkaiyiṉ eḻil nalaṉ 6 Uvamai 7 Muṉṉōr moḻiporuḷ 8 Vaṭivam",
+      "notes": "No author printed. Marks under l in 'paḻamaiyum', 'eḻil' and 'moḻiporuḷ' are bars (ḻ)."
+    },
+    {
+      "index_number": "992",
+      "heading_above": "",
+      "title": "Maṉōṉmaṇiyattil taṉimoḻi",
+      "language_marker": "T",
+      "author": "Ragavan",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "'Maṉōṉmaṇiyattil' is printed with short i (no macron), as transcribed. The mark under l in 'taṉimoḻi' is a bar (ḻ). Author printed without initial or comma. No page count printed."
+    },
+    {
+      "index_number": "993",
+      "heading_above": "",
+      "title": "Maṉōṉmaṇīyam vāṇiyum",
+      "language_marker": "T",
+      "author": "Loha Nayahi",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "Author printed without initial or comma. No page count printed."
+    },
+    {
+      "index_number": "994",
+      "heading_above": "",
+      "title": "Maṟaimalai aṭikaḷ",
+      "language_marker": "",
+      "author": "Arunachalam, P",
+      "degree": "MLitt",
+      "year": "1960",
+      "university_code": "A",
+      "pages": "325",
+      "abstract": "",
+      "table_of_contents": "Introduction Part I Literature 1 The history of literature 2 Literary criticism 3, 4 Atikal's own literary contribution I. II. Part II Religion 1 Saivism 2 Vedas, Agamas, etc. 3 Race and caste. Conclusion. Bibliography and abbreviations",
+      "notes": "No language letter is printed after the title, though the title is Tamil; the contents are in English. 'Part I' and 'Part II' are printed in italics."
+    },
+    {
+      "index_number": "995",
+      "heading_above": "",
+      "title": "Maṟaimalaiyaṭikaḷiṉ kōkilāmpāḷ kaṭitaṅkaḷ, Nāka nāṭṭaraci kumutavalli",
+      "language_marker": "T",
+      "author": "Kumara krishnan, S",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "83+4",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Āciriyar varalāṟu. Kataic curukkam. Karu. Nilaik kaḷaṉ. Pāttirap paṭaippu. Amaippum uttikaḷum. Āciriyariṉ moḻi naṭai. Camutāya nōkku. Tamiḻp paṟṟum caivap paṟṟum. muṭivurai. Piṉṉiṇaippu",
+      "notes": "Title wraps onto a second line. 'Kumara krishnan' is printed as two words with lower-case k. 'Kataic' is printed with plain t; 'muṭivurai' begins lower-case, as printed. In 'Nilaik' the second i is printed without a dot. Marks under l in 'moḻi' and 'Tamiḻp' are bars (ḻ)."
+    },
+    {
+      "index_number": "996",
+      "heading_above": "",
+      "title": "Mauṉiyiṉ kataikaḷ tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "Gandhi, K",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "K",
+      "pages": "2+123+3",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Tamiḻc ciṟukataiyiṉ tōṟṟamum vaḷarcciyum 3 Tamiḻc ciṟukatait tuṟaiyil mauṉiyiṉ paṅku 4 mauṉiyiṉ kataikaḷil iyaṟkaiyiṉ paṅku 5 Paṟavaikaḷ oru ciṟappup pārvai 6 Kaṟpaṉaikaḷ 7 Tattuvap pōkku 8 Naṉavōṭṭa utti 9 muṭivurai. Payaṉpaṭṭa nuṟkaḷ",
+      "notes": "Contents list is printed at the top of the next page (printed page 191); merged here. The first digit of the year is broken (printed like ':972'); read as 1972. 'vaḷarcci-yum' is hyphenated across a line break and joined. 'mauṉiyiṉ' (item 4) and 'muṭivurai' begin lower-case, and 'nuṟkaḷ' has short u, as printed. The mark under l in the first 'Tamiḻc' is faint and could be a dot or a short bar; read as ḻ. The mark in the second 'Tamiḻc' is a bar."
+    }
+  ]
+}

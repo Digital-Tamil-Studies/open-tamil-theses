@@ -1,0 +1,77 @@
+{
+  "pdf_page": 113,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "104",
+  "entries": [
+    {
+      "index_number": "540",
+      "heading_above": "",
+      "title": "Paḻamoḻi nāṉūṟu (mutal 200)",
+      "language_marker": "T",
+      "author": "Rajeswari, M",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "70 + 19",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Nūlciṟappu. Poruṭ pākupāṭu. Tirukkuṟaḷōṭu otta nītikaḷ. Piṟa nītinūl ilakkiyaṅkaḷōṭu oppumai. Yāppum aṇiyum. Varalāṟṟuk kuṟippum purāṇak kuṟippum. Muṭivurai. Piṟcērkkai",
+      "notes": ""
+    },
+    {
+      "index_number": "541",
+      "heading_above": "",
+      "title": "Paḻamoḻi nāṉūṟu (Iṟuti 200)",
+      "language_marker": "T",
+      "author": "Nagarathnam, T. S.",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "70 + 23",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Nūlāciriyar varalāṟum kālamum. Poruṭpākupāṭu. Tirukkuṟaḷoṭu oppumai nītikaḷ. Ilakkiya nayam. Yāppum aṇikaḷum. Piṟa nītinūlkaḷ ilakkiyaṉkaḷōṭu oppumai. Purāṇakkuṟippum varaḻāṟṟuk kuṟippum Camutāyap pōkku. Muṭivurai. Piṟcērkkai",
+      "notes": "Copied as printed: 'Tirukkuṟaḷoṭu' (short o), 'ilakkiyaṉkaḷōṭu' (underlined n) and no full stop after the second 'kuṟippum'. In 'varaḻāṟṟuk' the l carries a mark read as ḻ (underline); doubtful, could be ḷ. A stray mark follows 'Purāṇakkuṟippum'."
+    },
+    {
+      "index_number": "542",
+      "heading_above": "",
+      "title": "Paḻamoḻi nāṉūṟu ārāycci",
+      "language_marker": "T",
+      "author": "Ramalingam, G",
+      "degree": "MOL",
+      "year": "1962",
+      "university_code": "A",
+      "pages": "67",
+      "abstract": "",
+      "table_of_contents": "Tōṟṟuvāy. Patiṉeṇkīḻkkaṇakku nūlkaḷ. Paḻāmoḻi. Poruḷ nayamum āyvuk kuṟippum. Nūlil kāṇum pala ceytikaḷ, Muṭivurai",
+      "notes": "Copied as printed: 'Paḻāmoḻi' (with ā) and the comma after 'ceytikaḷ'."
+    },
+    {
+      "index_number": "543",
+      "heading_above": "",
+      "title": "Paḻamoḻi viḷakkam eṉṉum Taṇṭalaiyār cātakam",
+      "language_marker": "T",
+      "author": "Saradhambal, R",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "94 + 5 + 65",
+      "abstract": "",
+      "table_of_contents": "Taṇṭalaiyār catakamā paḻamoḻi viḷakkamā. Nūlum nūlāciriyarum. Poruṭpākupāṭu. Paḻamoḻi viḷakkam tiṟukkuṟal oppumai. Paḻamoḻi viḷakkam tirukkuṟaḷ uṟaḻcci. Putiyanītikaḷ. Paḻamoḻi viḷakkamum piṟa nītikaḷum. Ilakkiya nōkku. Camutāya nōkku. Mēṟkōḷ. Niṟaivurai. Piṉṉiṇaippu",
+      "notes": "The title prints 'cātakam' (with ā) while the contents print 'catakamā'; both copied as read. Copied as printed: 'tiṟukkuṟal' (underlined first r, l without dot). 'uṟaḻcci' is doubtful: the mark under the l is faint and was read as ḻ."
+    },
+    {
+      "index_number": "544",
+      "heading_above": "",
+      "title": "Tiri kaṭukam",
+      "language_marker": "T",
+      "author": "Kulandhai Velan, K",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "2 + 76 + 12",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Nūlum nūḻāciriyarum. Nūl nuval poruḷ. Kuṟaḷum kaṭukamum. Kaṭukak kālac camutāya niḷai. Kaṭukamum caṅka ilakkiyamum. Piṉṉiṇaippu",
+      "notes": "The whole contents list is printed at the top of the next page; merged here. Doubtful marks: 'nūḻāciriyarum' (mark under the l read as ḻ) and 'niḷai' (dot under the l) are copied as read; the macron of 'kālac', the ḷ of 'Kuṟaḷum' and the ṅ of 'caṅka' are broken in print."
+    }
+  ]
+}

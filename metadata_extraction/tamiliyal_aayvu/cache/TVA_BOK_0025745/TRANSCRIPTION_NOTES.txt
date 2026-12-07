@@ -1,0 +1,88 @@
+Working notes for transcribing "தமிழியல் ஆய்வு" (read after TRANSCRIPTION_INSTRUCTIONS.txt).
+
+Files
+- Page images: images/page_NNN_250dpi.jpg in this folder. Read them with the Read tool.
+- Output: page_NNN.json in this folder. page_093.json is a finished M.Phil. example.
+- "model" must be exactly: "claude-opus-5-5 (read in a Claude Code session, not via the API)".
+
+Method
+- Read the images yourself. Do not use the PDF text layer or any OCR tool. Do not call any API.
+- The print is small and often smudged. Where a letter, an initial, a digit of a year
+  or a university abbreviation is not certain at normal size, crop and enlarge that
+  region with ImageMagick (convert in.jpg -crop WxH+X+Y -resize 300% out.png) and
+  read the crop. Keep crops only in your own folder (named in your task), with the
+  page and entry number in each filename.
+- Watch for easily confused Tamil letters (ள/ன/ண, ர/ந, ழ/ம, short/long vowel signs)
+  and read initials with care.
+
+Layout points learned so far
+- Subject headings are centred lines. Most are followed by a centred degree line
+  ("எம்.பில்.", "எம்.ஃபில்.", "பிஎச்.டி."), which is not a heading to record.
+- Text at the top of a page that continues an entry begun on the previous page is
+  not transcribed on this page.
+- Entry numbers can carry a suffix ("4அ", "22அ", "76அ"). A number that is printed
+  out of sequence (page 107 prints "439" where 429 belongs) is copied as printed
+  and explained in notes.
+- Some entries print no university abbreviation, or no initials. Leave the field
+  empty or copy the name as it stands.
+- An abbreviation that is plainly a known one with a dot dropped or spaced is
+  written in the standard form, with a note. One that differs in its letters
+  ("பா.த.ப.", "தி.வே.ப.", "ம.கா.பா.") is copied as printed, with a note.
+- A year that is plainly misprinted ("1886") is copied as printed, with a note.
+
+Punctuation conventions
+- Where the print has a full stop or semicolon in the place of the comma after the
+  surname, write a comma and say so in notes.
+- Drop a stray full stop after a title.
+- Copy initials as printed, including a missing final dot.
+- Misspellings in the print are copied as printed and mentioned in notes.
+
+Ph.D. pages (PDF 132-224)
+- An entry reads: number, researcher, title, university abbreviation, then
+  optionally a year and optionally the supervisor's name. The supervisor follows
+  the abbreviation (and the year, if any) and is printed either as
+  "பாலசுப்பிரமணியன், சி." or as "மெ.சுந்தரம்". Put it in supervisor, as printed.
+- "த.ப." (தமிழ்ப் பல்கலைக்கழகம்) is a university abbreviation, not part of a name.
+- An indented paragraph under the entry, with topics separated by dashes, is the
+  contents. Put it in table_of_contents with each dash written as " - ". Join
+  words broken across lines. It often runs onto the next page; complete it from
+  there.
+- Drop the full stop that closes the contents paragraph, and a trailing comma
+  after the supervisor's name.
+- An entry can name two or three supervisors. Put them all in supervisor, as
+  printed, separated by commas.
+- The contents are not always a separate indented paragraph. They can run on in
+  the same block after the supervisor's name; judge the boundary from the sense.
+  A paragraph can also open with the supervisor's name (entry 945); that name
+  goes in supervisor, not in the contents.
+- Contents can be in English. A dash at a line end or line start that separates
+  topics is written " - "; a hyphen that only breaks a word across lines is
+  removed and the word joined.
+- Some entries print only a number, a researcher and an (often English) title.
+- A supervisor is often printed without initials. Copy as printed.
+- The old split form of the vowel sign ௌ (printed like கெள) is written ௌ.
+- University abbreviations on these pages are usually printed with spaces
+  ("ம. கா. ப."); write the standard form. That alone needs no note.
+- A supervisor's name can be printed in English; copy as printed.
+- The year can stand before the university abbreviation; it still goes in year.
+- Several supervisors printed without commas between them are separated with
+  commas, with a note.
+- A year that is part of a title ("upto 1950") stays in the title.
+- Underbar transliteration marks in romanised titles are not reproduced; say so
+  in notes.
+- An abbreviation can be split across two lines; join it.
+- PDF page 132 opens with a list title and two paragraphs of prose, which are not
+  entries. Entries start under the heading "சங்க இலக்கியம்" with number 870.
+
+After writing
+- Validate each file: it loads with python3, "pdf_page" is right, every entry has
+  exactly the ten fields in order, all values are strings, no zero-width characters.
+
+Report (brief)
+- For each page: printed page, first and last entry number, count.
+- Any number missing, repeated or out of sequence.
+- Subject headings found, with the entry they stand above.
+- Every entry where the reading itself is doubtful: entry number and the doubt.
+- Any university abbreviation not in the known list.
+- Possible duplicate entries you happen to notice.
+- Do not list routine punctuation normalisations; they belong in notes only.

@@ -1,0 +1,77 @@
+{
+  "pdf_page": 146,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "137",
+  "entries": [
+    {
+      "index_number": "709",
+      "heading_above": "",
+      "title": "Kukaṉ",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "55",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Kukaṉ pāttirap paṭaippiṉ iṉṟiyamai yāmai 3 Kukaṉum irāmaṉum 4 Kukaṉum parataṉum 5 Muṭivurai",
+      "notes": "'iṉṟiyamai' ends a line and 'yāmai' begins the next with no hyphen; joined with a space as printed."
+    },
+    {
+      "index_number": "710",
+      "heading_above": "",
+      "title": "Mālai varuṇaṉai (Iḷaṅkōvum kampaṉum)",
+      "language_marker": "T",
+      "author": "Tirumal Indra Singh, A",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "K",
+      "pages": "3+110+5",
+      "abstract": "",
+      "table_of_contents": "1 Mālai oru muṉṉurai 2 Varuṇaṉai 2 Caṅka ilakkiyattil mālai 4 Cilampil mālai 5 Kampaṉil mālai 6 oppi yalāyvu. Karuvinūlkaḷ",
+      "notes": "The number 2 is printed twice (no 3), as transcribed. 'ilakkiya-ttil' is hyphenated across a line break and joined. 'oppi' ends a line and 'yalāyvu' begins the next with no hyphen; joined with a space as printed. 'Karuvinūlkaḷ' printed with plain n."
+    },
+    {
+      "index_number": "711",
+      "heading_above": "",
+      "title": "Manimekalai as an epic",
+      "language_marker": "",
+      "author": "Natarajan, R",
+      "degree": "MLitt",
+      "year": "1959",
+      "university_code": "A",
+      "pages": "194+440",
+      "abstract": "",
+      "table_of_contents": "1 The epic 2 Cittirapati 3 Kovalan and kannaki 4 Matavi 5 Aravana atikal 6 Cutamati 7 Aputtiran 8 Atirai and catuvan 9 Kancanan and kayacantikai 10 The king and the queen of the chola country 11 Utayakumaran 12 Goddess manimekala 13 Tivatilakai 14 Kantirpavai 15 Manimekalai. Bibliography. Part II Akarati",
+      "notes": "Contents printed without diacritics, as transcribed. 'Utaya-kumaran' is hyphenated across a line break and joined. A small stray tick above/before 'catuvan' is ignored. 'Part II' is in italics."
+    },
+    {
+      "index_number": "712",
+      "heading_above": "",
+      "title": "Maṇimēkalaik kāviya uṟuppiṉarkaḷiṉ paṇpiyal tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "Kaliyappan, S",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "55",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Maṇimēkalai 3 Utaya kumāraṉ 4 Cittirā pati 6 Cutamati 6 Mātavi 7 Kāyā caṇṭikai 8 Ātirai 9 Aṟavaṇa aṭikaḷ 10 Muṭivurai",
+      "notes": "'tiṟa-ṉāyvu' in the title is hyphenated across a line break and joined. The number 6 is printed twice (no 5), as transcribed. 'Cittirā' ends a line and 'pati' begins the next with no hyphen; joined with a space."
+    },
+    {
+      "index_number": "713",
+      "heading_above": "",
+      "title": "Maṇimēkalai kūṟum aṟak karuttukkaḷ",
+      "language_marker": "T",
+      "author": "Helen, C",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "K",
+      "pages": "4+103+4",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai 1 Aṟam 2 Maṇimēkalaiyil aṟam 3 Tavattōr oḻukkam 4 Maṇimēkalai vaṟpuṟuttum piṟa oḻukkaṅkaḷ 5 Maṇimēkalaiyil aṟak karuttukkaḷ kūṟum nilai 6 Muṭivurai. Tuṇai nūlkaḷ",
+      "notes": "'Tav-attōr' is hyphenated across a line break and joined."
+    }
+  ]
+}

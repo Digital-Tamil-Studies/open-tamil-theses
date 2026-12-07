@@ -1,0 +1,77 @@
+{
+  "pdf_page": 156,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "147",
+  "entries": [
+    {
+      "index_number": "764",
+      "heading_above": "",
+      "title": "History of Tamil Literature",
+      "language_marker": "",
+      "author": "Srinivasan, N.K",
+      "degree": "MLitt",
+      "year": "1933",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed."
+    },
+    {
+      "index_number": "765",
+      "heading_above": "",
+      "title": "Kampar kālam",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "59",
+      "abstract": "",
+      "table_of_contents": "1 Tōṟṟuvāy 2 Paṉṉiraṇṭām nūṟṟāṇṭuk koḷkai 3 Oṉpatām nūṟṟāṇṭuk koḷkai 4 Uṇmai yātu 5 Muṭivurai",
+      "notes": "The ṇ in 'Uṇmai' is partly broken in print (dot under it visible)."
+    },
+    {
+      "index_number": "766",
+      "heading_above": "",
+      "title": "Muslim contribution to Tamil literature",
+      "language_marker": "",
+      "author": "Mohamed Mohamed Uwise",
+      "degree": "",
+      "year": "1951",
+      "university_code": "CL",
+      "pages": "131",
+      "abstract": "",
+      "table_of_contents": "Preface 1 Introduction 2 Political history 3 Epic ciṟāppurāṇam 4 Minor classical literary forms (Pirapantam) 5 Muslim literary forms: Paṭaipōr, Munajat, Kissa, Macata, Nāmā, 6 Popular literary forms: Mālai, Ēcal, Tiruppukaḻ, Kīrttaṉai, Cintu, Kummi, Tālāṭṭu, Āṉantak kaḷippu 7 Prose literature 8 Muslim Tamil mystics I 9 Muslim Tamil mystics II 10 Theology and ethics 11 Conclusion script. Bibliography",
+      "notes": "Published. No degree printed. University code is printed as 'CL', which is not in the book's list of abbreviations; recorded as printed. 'ciṟāp-purāṇam' and 'Con-clusion' are hyphenated across line breaks and joined. 'Āṉantak' read with ṉ (underlined n). The mark under l in 'kaḷippu' is a clear round dot (ḷ), as printed."
+    },
+    {
+      "index_number": "767",
+      "heading_above": "",
+      "title": "Muttoḷḷāyirap patippu",
+      "language_marker": "T",
+      "author": "Velumayil, S",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed. 'patippu' is printed with plain t."
+    },
+    {
+      "index_number": "768",
+      "heading_above": "",
+      "title": "Patiṉaintām nūṟṟāṇṭiṉ tamiḻ ilakkiyaṅkaḷ",
+      "language_marker": "T",
+      "author": "Paramasivam, P",
+      "degree": "MA",
+      "year": "1969",
+      "university_code": "K",
+      "pages": "3+155+11",
+      "abstract": "",
+      "table_of_contents": "Kaṭṭuraiyaip paṟṟi 1 Pulavarum nūlum 2 Etu ilakkiyam? 3 Ivvilakkiya varalāṟu evvāṟu amaintatu 4 Itu tāṉ kipi patiṉaintām nūṟṟāṇṭu 5 Īṇṭu iṭam peṟṟa nūlkaḷ innūṟṟāṇṭiṉatām eṉpatarkuc cāṉṟukaḷ 6 Āciriyar varalāṟum nūliṉ eḻuccikkāṉa aṭippaṭaiyum 7 Puṟavamaippum ciṟappum 8 Cāram 9 Ilakkiyap pōkku 10 Varaṉmuṟai allatu evarkkup piṉ evar? Tamiḻ ilakkiya varalāṟṟu nūṟpaṭṭiyal. Tuṇai nūlkaḷ",
+      "notes": "'innūṟ-ṟāṇṭiṉatām' and 'nūṟ-paṭṭiyal' are hyphenated across line breaks and joined. 'kipi' is printed as one word. The vowel in 'varalāṟṟu' is broken in print (looks like ī); read as ā. The macron in 'Cāram' is faint and slanted. The marks under l in 'eḻuccikkāṉa' and 'Tamiḻ' are short bars (ḻ)."
+    }
+  ]
+}

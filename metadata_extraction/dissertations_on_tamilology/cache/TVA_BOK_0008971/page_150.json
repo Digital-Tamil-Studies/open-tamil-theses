@@ -1,0 +1,91 @@
+{
+  "pdf_page": 150,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "141",
+  "entries": [
+    {
+      "index_number": "733",
+      "heading_above": "",
+      "title": "Prosody in Silappathikaram",
+      "language_marker": "T",
+      "author": "Jayaraman, N.V",
+      "degree": "PhD",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "418",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "In press"
+    },
+    {
+      "index_number": "734",
+      "heading_above": "",
+      "title": "Pukaḻēnti and his work Naḷaveṇpā",
+      "language_marker": "T",
+      "author": "Palaniappan, V",
+      "degree": "MLitt",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "375",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "In press"
+    },
+    {
+      "index_number": "735",
+      "heading_above": "",
+      "title": "Pukaḻēnti kaṇṭa tamayanti",
+      "language_marker": "T",
+      "author": "Michel Fernando",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "52",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "The title prints a small gap inside 'Puka ḻēnti'; treated as a spacing fault and joined."
+    },
+    {
+      "index_number": "736",
+      "heading_above": "",
+      "title": "Pulavar pōṟṟum pūmpukārp poṟṟoṭi",
+      "language_marker": "T",
+      "author": "Lakshmanan, C",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "115",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Pulavar pōṟṟum pūmpukārp poṟṟoṭi 3 Mātavi niṟaiyum kaṇṇaki poṟaiyum 4 Mātavi kuṟṟavāḷiyā? 5 Mātēvi 6 Kāṉalvari 7 Mātaviyiṉ iyaṟkai aḻakai mikaip paṭuttiya aṇikalaṉkaḷ 8 Muṭivurai",
+      "notes": "'kuṟṟa-vāḷiyā?' is hyphenated across a line break and joined. 'vāḷiyā' is printed with a dot under l (ḷ), as transcribed."
+    },
+    {
+      "index_number": "737",
+      "heading_above": "",
+      "title": "Similes and metaphors in cilappatikaram",
+      "language_marker": "",
+      "author": "Jesudas, D",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "K",
+      "pages": "4+2+67+1",
+      "abstract": "",
+      "table_of_contents": "Preface. Introduction 1 The similitude: Rules of Tholkappiyam, Definition of similitude, Division of similitude, Factors of identification of similitude 2 Classification of similitude: Similitude of action similitude of result, similitude of form, Similitude of colour 3 Hookers 4 The similes: The sky. the earth, Flora, Fauna, materials, Norms 5 Conclusion. Bibliography",
+      "notes": "'Tholkap-piyam' is hyphenated across a line break and joined. 'Hookers' and 'The sky. the earth' are as printed."
+    },
+    {
+      "index_number": "738",
+      "heading_above": "",
+      "title": "Social philosophy of Kampan",
+      "language_marker": "",
+      "author": "Gopal, N",
+      "degree": "PhD",
+      "year": "",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No year or page count printed. Entry ends at the foot of the page; the next page begins with 739."
+    }
+  ]
+}

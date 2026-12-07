@@ -1,0 +1,77 @@
+{
+  "pdf_page": 200,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "191",
+  "entries": [
+    {
+      "index_number": "997",
+      "heading_above": "",
+      "title": "Mi Pa cōmuviṉ Entaiyum tāyum kaṭal kaṇṭa kaṉavu",
+      "language_marker": "T",
+      "author": "Chitra Devi, L",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "78+5",
+      "abstract": "Mutalurai. Āciriyar varalāṟu. Kataic curukkam. Pāttirap paṭaippu. Uvamaikaḷum varuṇaṉaikaḷum. Putiṉattiṉ nilaikkaḷaṉ. Amaippum uttikaḷum. Pāttira ārāycci. moḻinaṭai. Muṭivurai. Piṉṉiṇaippu",
+      "table_of_contents": "",
+      "notes": "'Pātti-rap' and 'Puti-ṉattiṉ' are hyphenated across line breaks and joined. The mark under l in 'moḻinaṭai' is a short bar (read as ḻ). 'Mutalurai' is printed with plain l."
+    },
+    {
+      "index_number": "998",
+      "heading_above": "",
+      "title": "Mōkamuḷ",
+      "language_marker": "T",
+      "author": "Philip",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed. Author printed as 'Philip' with no initial."
+    },
+    {
+      "index_number": "999",
+      "heading_above": "",
+      "title": "Muṭiyaracaṉ paṭaippukkaḷ oru tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "Carlose, S",
+      "degree": "MA",
+      "year": "1968",
+      "university_code": "K",
+      "pages": "15+86+2",
+      "abstract": "",
+      "table_of_contents": "1 Iyaṟkai varuṇaṉai 2 Avalac cuvai 3 Muraṇpaṇpu 4 Munnuṇartal. Tēciyak kāppiyam. Tuṇai nūlkaḷ",
+      "notes": "'Muraṇpaṇpu' (plain r, ṇ) and 'Munnuṇartal' (plain n n, no underlines) are as printed."
+    },
+    {
+      "index_number": "1000",
+      "heading_above": "",
+      "title": "Mu Varatarācaṉāriṉ maṇkuṭicai kayamai",
+      "language_marker": "T",
+      "author": "Benjamin, S",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "113+1",
+      "abstract": "Putiṉam oru viḷakkam. Putiṉa ulakil mu va. Mu va viṉ vāḻkkaiyōṭu kataic curukkam. Pāttirap paṭaippu. kataik karu. Putiṉa amaippu. Aṟak karuttukkaḷ. Camutāya nōkku. Naṭai. Uttikaḷ Oppāyvu. Piṉṉiṇaippu",
+      "table_of_contents": "",
+      "notes": "The mark under l in 'vāḻkkaiyōṭu' is a short bar (read as ḻ). 'maṇkuṭicai' (with ṇ) is as printed. No full stop is printed after 'Uttikaḷ'."
+    },
+    {
+      "index_number": "1001",
+      "heading_above": "",
+      "title": "Mu va vin putiṉaṅkaḷ karittuṇṭu malarviḻi",
+      "language_marker": "T",
+      "author": "Padmini, T",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "61",
+      "abstract": "Muṉṉurai. Putiṉa amaippum ilakkaṇamum. Āciriyar varalāṟu. Kataic curukkam. Nilaik kaḷaṉ. Pāttiraṅkaḷ Putiṉaṅkaḷiṉ amaippum uttikaḷum. Naṭai. pāttiraṅkaḷiṉ oppiṭu. Pārvai nūlkaḷ",
+      "table_of_contents": "",
+      "notes": "'vin' in the title is printed with plain n (no underline). The mark under l in 'malarviḻi' is read as a short bar (ḻ). 'ilakkaṇamum' and 'oppiṭu' (short i) are as printed."
+    }
+  ]
+}

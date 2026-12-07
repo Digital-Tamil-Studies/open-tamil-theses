@@ -1,0 +1,63 @@
+{
+  "pdf_page": 184,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "175",
+  "entries": [
+    {
+      "index_number": "908",
+      "heading_above": "",
+      "title": "Akal viḷakku ōr āyvu",
+      "language_marker": "T",
+      "author": "Rathna mani",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed."
+    },
+    {
+      "index_number": "909",
+      "heading_above": "",
+      "title": "Akal viḷakku oru tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "Sheik Abdul Kadar",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "Mi",
+      "pages": "97",
+      "abstract": "",
+      "table_of_contents": "1 Putiṉam eṉṟāl eṉṉa 2 Akal viḷakkil puṟa nōkku 3 Kataic curukkam 4 Kataik kūṟṟu 5 Akalviḷakku oru uḷaviyal putiṉam 6 Kataikkaru 7 Pāttirap paṭaippu 8 Uraiyāṭal tiṟaṉ 9 Akal viḷakkil varuṇaṉaittiṟaṉ 10 Uvamaikaḷ 11 Eṇvakaic cuvaikaḷ 12 Akalviḷakkil aka nōkku 13 Akal viḷakkil uḷaviyal karuttu 14 Vāḻkkait tattuvam 15 Vañcakap pukaḻcci 16 Kātal 17 Mu va viṉ putiṉa naṭai 18 Kuṟaikaḷ 19 Muṭivurai",
+      "notes": "'Uva-maikaḷ' is hyphenated across a line break and joined. The marks under l in 'Vāḻkkait' and 'pukaḻcci' are short bars (ḻ); those in 'viḷakkil', 'uḷaviyal' and the -kaḷ endings are dots (ḷ). A stray dot is printed before '17'."
+    },
+    {
+      "index_number": "910",
+      "heading_above": "",
+      "title": "Akilaṉ eḻutiya kayalviḻi",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "64",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Varalāṟum kaṟpaṉaiyum 3 Utti 4 Pāttirap paṭaippu 5 Kayalviḻi Civakāmiyiṉ capatam oppu nōkku 6 Akilaṉiṉ naṭai",
+      "notes": "No author printed. The marks under l in 'eḻutiya' and both 'kayalviḻi' are short bars (ḻ)."
+    },
+    {
+      "index_number": "911",
+      "heading_above": "",
+      "title": "Akilaṉiṉ Ciṟukataikaḷ oru tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "Venkatraman, S",
+      "degree": "PhD",
+      "year": "1976",
+      "university_code": "Mi",
+      "pages": "250+84",
+      "abstract": "",
+      "table_of_contents": "1 Nuḻaivāyil 2 Ciṟukataik kalai vaḷarcci 3 Camutāyam 4 Maṉitaṉ 5 Kātal 6 Vāḻkkai nōkku 7 Amaippu 8 Kalait tiṟaṉkaḷ 9 Muṭivurai. Piṉṉiṇaippukkaḷ",
+      "notes": "In press. The mark under l in 'Nuḻaivāyil' is a short bar (ḻ). In 'Vāḻkkai' the l is broken and the mark beneath it is faint; read as ḻ, uncertain. 'tiṟaṉkaḷ' is printed with ṉ before k, as transcribed."
+    }
+  ]
+}

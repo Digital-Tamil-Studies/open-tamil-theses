@@ -1,0 +1,77 @@
+{
+  "pdf_page": 16,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "7",
+  "entries": [
+    {
+      "index_number": "32",
+      "heading_above": "",
+      "title": "A Study of Muslim Dialect of Tanjavur (Sirkali) Tamil",
+      "language_marker": "",
+      "author": "Rajendran, S.M",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "201",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology. Morphophonemics. Noun morphology. Verb morphology. Adjectives. Adverbs. Post position. Clitics. Lexicon",
+      "notes": ""
+    },
+    {
+      "index_number": "33",
+      "heading_above": "",
+      "title": "Bhasa Malaysia in Tamil speakers, a linguistic analysis",
+      "language_marker": "",
+      "author": "Thilagavathi Kanagaratnam",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "M",
+      "pages": "x + 208",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "34",
+      "heading_above": "",
+      "title": "Chidambaram Brahmin Dialect",
+      "language_marker": "",
+      "author": "Palani, N",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "Brahmins occupy a high position in the social hierarchy. This descriptive work describes the special features of Brahmin speech and also shows how far it has deviated from the other caste dialects of Chidambaram in the Phonological Morphological and Lexical levels",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "35",
+      "heading_above": "",
+      "title": "Descriptive Grammar of the Dialect of the Kollimalai Tribes",
+      "language_marker": "",
+      "author": "Karunakaran, K",
+      "degree": "PhD",
+      "year": "1969",
+      "university_code": "A",
+      "pages": "592",
+      "abstract": "Published 1971. Annamalai University 'The Kollimalai Tamil Dialect'",
+      "table_of_contents": "Introduction 1 Phonemics 2 Sandhi 3 Nouns 4 Verbs 5 Appellative verbs 6 Clitics 7 Particles 8 External sandhi 9 Syntax. Appendix: Lexical items. Bibliography",
+      "notes": "The annotation has a contents list followed by a publication note; the publication note is in abstract_description."
+    },
+    {
+      "index_number": "36",
+      "heading_above": "",
+      "title": "Descriptive study of a Tamil Dialect (Tanjore Brahmin)",
+      "language_marker": "",
+      "author": "Vaidyanathan, S",
+      "degree": "MA",
+      "year": "1969",
+      "university_code": "A",
+      "pages": "173",
+      "abstract": "",
+      "table_of_contents": "1 Phonemics 2 Sandhi 3 Verbs 4 Nouns 5 Special features",
+      "notes": ""
+    }
+  ]
+}

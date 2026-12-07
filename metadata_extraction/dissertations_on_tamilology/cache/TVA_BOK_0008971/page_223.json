@@ -1,0 +1,77 @@
+{
+  "pdf_page": 223,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "214",
+  "entries": [
+    {
+      "index_number": "1121",
+      "heading_above": "",
+      "title": "The Tamil pada composers and their contribution to South Indian music",
+      "language_marker": "",
+      "author": "Madhavi, K. R",
+      "degree": "MLitt",
+      "year": "1960",
+      "university_code": "Ms",
+      "pages": "ii + 193 + 55 + 2",
+      "abstract": "",
+      "table_of_contents": "1 Origin and development of the musical from 'pada' 2 Pada and its characteristic features 3 The madhura bhava bhakti found in the works of Alvars and other ancient Tamil works 4 Pada as a dance form 5 The traditional handling of the nayaka nayaki bhava in other literature 6 The madhuna bhava found in the operas 7 Padas, Sahitya value and suggestive bhava 8 Raga tala and other technical beauties figuring in the padas 9 The Tamil pada composers, their life and contribution 10 The growth and popularization of Tamil padas Appendix: Notations for a few rare and unpublished padas. Index of padas of various composers",
+      "notes": "The quotation marks around 'pada' are printed as curly single quotes; rendered as straight quotes. 'madhuna' in item 6 is spelled so in print (cf. 'madhura' in item 3)."
+    },
+    {
+      "index_number": "1122",
+      "heading_above": "",
+      "title": "Tirukkaḻuk kuṉṟam and its temples",
+      "language_marker": "",
+      "author": "Gopalakrishnan, K. V",
+      "degree": "MLitt",
+      "year": "1961",
+      "university_code": "Ms",
+      "pages": "168 + 5 + 4",
+      "abstract": "",
+      "table_of_contents": "Preface, etc 1 Geographical basis 2 Historical background 3 Traditions about Tirukkalukkuṉṟam 4 Origin and growth of the temple 5 Religion and festivals 6 Administration, social and econamic life of the people and the role of temples 7 Architecture and sculpture. Appendix: List of inscriptions. Bibliography",
+      "notes": "No language letter is printed after the title. The mark under l in the title 'Tirukkaḻuk' is a short bar (read as ḻ); in item 3 'Tirukkalukkuṉṟam' is printed with plain l, as transcribed. 'back-ground' is hyphenated across a line break and joined. 'econamic' is spelled so in print."
+    },
+    {
+      "index_number": "1123",
+      "heading_above": "",
+      "title": "Tiruvorriyur temple, a study",
+      "language_marker": "",
+      "author": "Krishnamurthy, C",
+      "degree": "PhD",
+      "year": "1967",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed."
+    },
+    {
+      "index_number": "1124",
+      "heading_above": "",
+      "title": "Untouchability in Tamilagam",
+      "language_marker": "",
+      "author": "Hanumanthan, K. R",
+      "degree": "PhD",
+      "year": "1974",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed."
+    },
+    {
+      "index_number": "1125",
+      "heading_above": "",
+      "title": "Women in Sangam age",
+      "language_marker": "",
+      "author": "Rajarajeswari, P. B",
+      "degree": "MLitt",
+      "year": "1969",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed."
+    }
+  ]
+}

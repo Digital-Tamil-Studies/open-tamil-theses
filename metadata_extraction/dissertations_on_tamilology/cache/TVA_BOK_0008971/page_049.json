@@ -1,0 +1,77 @@
+{
+  "pdf_page": 49,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "40",
+  "entries": [
+    {
+      "index_number": "213",
+      "heading_above": "",
+      "title": "Vocabulary measures of Āṇṭāḷ tiruppāvai and nācciyār tirumoḻi",
+      "language_marker": "",
+      "author": "Nalini, A",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "260",
+      "abstract": "A study of the various units of vocabulary of Āṇṭāḷ tiruppāvai and nācciyār tirumoḻi and the frequency distribution of words, syllables, phonemes and grammatical categories according to their number of occurrences is made in this work",
+      "table_of_contents": "",
+      "notes": "In the abstract the under-mark on the l of 'tirumoḻi' is faint."
+    },
+    {
+      "index_number": "214",
+      "heading_above": "",
+      "title": "Vocabulary measures of Iraṇṭām tiruvantāti",
+      "language_marker": "",
+      "author": "Maithili, V",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "This statistical analysis is an attempt to make a statistical measurement of the text Iraṇṭām tiruvantāti",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "215",
+      "heading_above": "",
+      "title": "Vocabulary measures of Mūṉṟām tiruvantāti",
+      "language_marker": "",
+      "author": "Suseela, M",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "This analysis is an attempt to make a statistical measurement of the text Mūṉṟām tiruvantāti",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "216",
+      "heading_above": "",
+      "title": "Vocabulary measures of Tiruccantaviruttam",
+      "language_marker": "",
+      "author": "Pandi, A.R",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "1 + 199",
+      "abstract": "This thesis is a study of the distribution of various units of the vocabulary of Tiruccanta viruttam. It frames the frequency distribution of words, syllables, phonemes and grammatical categories, according to their number of occurrences. This work clearly picturizes various important quantitative characters of vocabulary",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "217",
+      "heading_above": "",
+      "title": "Yārukkāka aḻutāṉ, Ilakkaṇam",
+      "language_marker": "T",
+      "author": "Lynda Christy, W",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "K",
+      "pages": "31 + 205 + 3 + 235",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai 1 Oliyaṉiyal 2 Puṇarcci nilai 3 Poruḷaṉiyal: Viṉaiccol, Peyarccol, Iṭaiccol, Uriccol 4 Puṟanāṉūṟum yārukkāka aḻutāṉum moḻinilai 5 Collaṭaivu",
+      "notes": ""
+    }
+  ]
+}

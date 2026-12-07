@@ -1,0 +1,77 @@
+{
+  "pdf_page": 212,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "203",
+  "entries": [
+    {
+      "index_number": "1067",
+      "heading_above": "",
+      "title": "Tamiḻc ciṟu kataiyiṉ ilakkiya varalāṟu",
+      "language_marker": "T",
+      "author": "Kanthasami, A",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "1 Ilakkaṇam 2 Tōṟṟamum vaḷarcciyum 3 Vakaikal 4 Etirkālam",
+      "notes": "The mark under l in 'Tamiḻc' (title) is a blot, slightly wider than a dot; read as ḻ, but uncertain. In 'Vakaikal' the final l is a displaced, raised type with no diacritic visible beneath it; transcribed as printed (plain l), though ḷ may have been intended."
+    },
+    {
+      "index_number": "1068",
+      "heading_above": "",
+      "title": "Tamiḻk kavitaiyiṉ varalāṟum ikkālak kavitaiyum",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "53",
+      "abstract": "",
+      "table_of_contents": "1 Akkāla nilai 2 Taṟkāla nilai 3 Ikkālak kavitaiyiṉ taṉmaikaḷ 4 Vaḷarccikkuḷḷa iṟṟaic cūḻnilai 5 Etir kālam",
+      "notes": "No author printed."
+    },
+    {
+      "index_number": "1069",
+      "heading_above": "",
+      "title": "Tamil novels of ceylon",
+      "language_marker": "T",
+      "author": "Nagarajah Iyer subramanian",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "SL",
+      "pages": "181",
+      "abstract": "",
+      "table_of_contents": "Introduction 1 Threshold 2 Religious trends 3 Social trends 4 Critical evaluation. Conclusion. Appendices. An upto date list of Novels published in Sri Lanka",
+      "notes": "The English title is followed by a printed 'T' language marker. The first 'trends' is damaged in print (the 'd' is broken)."
+    },
+    {
+      "index_number": "1070",
+      "heading_above": "",
+      "title": "Tamil poetry of the Nineteenth century",
+      "language_marker": "",
+      "author": "Sathasivam, V",
+      "degree": "MLitt",
+      "year": "1948",
+      "university_code": "A",
+      "pages": "150",
+      "abstract": "",
+      "table_of_contents": "Introduction 1 Mahavidvan Meenakshisundaram Pillai 2 The Christian poets 3 The poet of the new school 4 Ramalinga Swamigal 5 Minor poets 6 The popular songs. Conclusion. Bibliography",
+      "notes": ""
+    },
+    {
+      "index_number": "1071",
+      "heading_above": "",
+      "title": "Tamiḻp pattirikaikaḷ",
+      "language_marker": "T",
+      "author": "Kulathuran, K",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "K",
+      "pages": "10+172+1",
+      "abstract": "",
+      "table_of_contents": "1 Tōṟṟamum vaḷarcciyum 2 Nāḷitaḻkaḷum Cañcikaikaḷum 3 Nāḷitaḻkaḷ, ciṟappāyvu 4 Ilakkiyap pattirikaikaḷ 5 Tipam kāṇaiyāḻi cataṅkai, oppāyvu 6 Pattirikaikaḷiṉ moḻinaṭai 7 Nōkkamum poruḷaṭakkamum. Payaṉpaṭṭa nūṟpaṭṭiyal",
+      "notes": "Contents continue at the top of the next page (printed page 204), from item 5; merged here. Published. 1975 Jayakumari Stores, Nagercoil. The marks under the l in 'itaḻ' (items 2 and 3) and in 'moḻinaṭai' are faint short bars (read as ḻ); 'kāṇaiyāḻi' also shows a short bar. 'Tipam' is printed with a plain i, and 'cataṅkai' as transcribed."
+    }
+  ]
+}

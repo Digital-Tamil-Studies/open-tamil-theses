@@ -1,0 +1,91 @@
+{
+  "pdf_page": 26,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "17",
+  "entries": [
+    {
+      "index_number": "82",
+      "heading_above": "",
+      "title": "Makaṭ pōkkiya tāy",
+      "language_marker": "T",
+      "author": "Mohan, R",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "1 Tuṟai ārāycci 2 Makaṭpōkkiyatāy tuṟai āyvu 3 Makaṭpōkkiyatāy ōr āyvu 4 Aṭikkaruttiṉ amaippu muṟaiyil āyvu 5 ōr uḷaviyal nōkku 6 Pāṭiya pulavar iruvar āyvu 7 Vaḷaṅkum camutāyac ceytikaḷ 8 Āyviṉ piḻivu",
+      "notes": "The marks under l are small; ḷ in uḷaviyal and Vaḷaṅkum and ḻ in piḻivu are best readings and could be confused with each other."
+    },
+    {
+      "index_number": "83",
+      "heading_above": "",
+      "title": "Maruṭkai meyppāṭu",
+      "language_marker": "T",
+      "author": "Arumugam, S",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "63",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Maruṭkai ilakkaṇam 3 Kātal maruṭkai 4 Koṭai maruṭkai 5 Kaviñaṉ maruṭkai 6 Ulakiyal maruṭkai 7 Muṭivurai",
+      "notes": ""
+    },
+    {
+      "index_number": "84",
+      "heading_above": "",
+      "title": "Nacciṉārkkiṉiyar's conception of Phonology",
+      "language_marker": "",
+      "author": "Shanmugam, S.V",
+      "degree": "MLitt",
+      "year": "1960",
+      "university_code": "A",
+      "pages": "456",
+      "abstract": "Published. 1967 Annamalai University",
+      "table_of_contents": "Introduction. The aproach. The change in meaning of some technical terms Nūṉmarapu. The phonological word. Piṟappiyal. Cārpu eḻuttu. Puṇariyal. Tokai marapu. Uyir mayaṅkiyal. Puḷḷimayaṅkiyal. The alphabetical arrangement. The phonological views of Nacciṉārkkiṉiyar. Conclusion. Bibliography",
+      "notes": "\"aproach\" is printed so. No full stop is printed after \"technical terms\". In the contents \"Nacciṉārk / kiṉiyar\" is split across two lines without a hyphen; joined here. The mark under the l of eḻuttu is small (ḻ or ḷ)."
+    },
+    {
+      "index_number": "85",
+      "heading_above": "",
+      "title": "Naṉṉūlum Nēminātamum (Col) ōr oppu nōkku",
+      "language_marker": "T",
+      "author": "Siva Shanmugam",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "86",
+      "heading_above": "",
+      "title": "Naṉṉūlum Nēminātamum (Eḻuttu)",
+      "language_marker": "T",
+      "author": "Vativel,",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "The author is printed as \"Vativel,\" with a comma but no initial after it. The mark under the l of Eḻuttu is small (ḻ or ḷ)."
+    },
+    {
+      "index_number": "87",
+      "heading_above": "",
+      "title": "Nominal Composition in Tamil",
+      "language_marker": "",
+      "author": "Vijaya Venugopal, G",
+      "degree": "PhD",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "274",
+      "abstract": "",
+      "table_of_contents": "Introduction. Types of nominal compounds. Grammatical index of the nominal compounds. Appendix. Bibliography",
+      "notes": "A stray \"2\" at the foot of the page is the printer's signature mark, not part of the entry."
+    }
+  ]
+}

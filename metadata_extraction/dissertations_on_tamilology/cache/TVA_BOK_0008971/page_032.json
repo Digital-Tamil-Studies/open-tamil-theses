@@ -1,0 +1,63 @@
+{
+  "pdf_page": 32,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "23",
+  "entries": [
+    {
+      "index_number": "112",
+      "heading_above": "",
+      "title": "Verbal roots in Tamil (2 Volumes)",
+      "language_marker": "",
+      "author": "Rajam, V",
+      "degree": "MLitt",
+      "year": "1959",
+      "university_code": "Ms",
+      "pages": "vi + 2 + 296 + xvi + 45; cxli + cccxviii + lxvii",
+      "abstract": "",
+      "table_of_contents": "Introduction, etc. 1 Arrangement of roots according to their endings 2 Towards historical dictionary of roots 3 Verbal roots found in Tolkāppiyam and Sangam poetry and the general pattern of the roots 4 Compound roots 5 Foreign roots 6 Taṉviṉai and piṟaviṉai 7 Conjugation. Conclusion Vol II Appendix: List of verbal roots, List of compounds, List of compound words grouped according to their final words",
+      "notes": "The page count wraps onto a second line. \"(2 Volumes)\" is in lighter type than the rest of the title. \"Vol II\" is in italics. The ā of Tolkāppiyam is broken in the contents, and \"Conclusion\" looks like \"Concluslon\" (damaged i). The four lines at the top of this page continue entry 111 from the previous page and are recorded there."
+    },
+    {
+      "index_number": "113",
+      "heading_above": "LANGUAGE",
+      "title": "A Grammatical study of Kambaramayanam",
+      "language_marker": "",
+      "author": "Govindan Kutty, A",
+      "degree": "PhD",
+      "year": "1972",
+      "university_code": "K",
+      "pages": "xviii + 526 + 2398",
+      "abstract": "",
+      "table_of_contents": "Part I 1 Introduction 2 Phonology 3 Suffix sandhi 4 Noun 5 Verb 6 Adjective 7 Clitics 8 Onomatopoeic words Part II Index",
+      "notes": "\"Part I\" and \"Part II\" are in italics."
+    },
+    {
+      "index_number": "114",
+      "heading_above": "",
+      "title": "Aintiṇai aimpatu, an index verborum",
+      "language_marker": "",
+      "author": "Balasubramanian, S",
+      "degree": "MA",
+      "year": "1961",
+      "university_code": "A",
+      "pages": "53",
+      "abstract": "",
+      "table_of_contents": "Introduction. Classification of nouns. Certain customs, games, pastimes. Dramatic monologues. Some other nouns. Similes. Nouns. Verbs. An index verborum. Bibliography",
+      "notes": ""
+    },
+    {
+      "index_number": "115",
+      "heading_above": "",
+      "title": "A Linguistic study of Āṇṭāḷ's Works (2 Volumes)",
+      "language_marker": "",
+      "author": "Murugarathanam, T",
+      "degree": "MLitt",
+      "year": "1963",
+      "university_code": "Ms",
+      "pages": "316 + 63 + 4 ; 3 + 245",
+      "abstract": "",
+      "table_of_contents": "Introduction. Part I Phonology : 1 Inventory of phonemes 2 Phonemic arrangement 3 Foreign words and their Tamilization. Part II Morphology : 4 Nouns 5 Cases 6 Finite verbs 7 Viṉaiyeccam 8 Peyareccam 9 Classification of stems 10 Other forms. Appendices. Bibliography. Index verborum in Tamil",
+      "notes": "The contents list is printed at the top of the next page and merged here. In the title the name Āṇṭāḷ is crowded and partly damaged (the ā and the final ḷ are small); read as Āṇṭāḷ. \"Part I\" and \"Part II\" are in italics."
+    }
+  ]
+}

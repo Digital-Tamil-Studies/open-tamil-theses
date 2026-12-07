@@ -1,0 +1,49 @@
+{
+  "pdf_page": 55,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "46",
+  "entries": [
+    {
+      "index_number": "240",
+      "heading_above": "",
+      "title": "A Critical study of Palaittinai",
+      "language_marker": "",
+      "author": "Nagu, R.K",
+      "degree": "PhD",
+      "year": "1966",
+      "university_code": "Ms",
+      "pages": "iv + v + 333 + 18",
+      "abstract": "",
+      "table_of_contents": "Bibliography, Introduction 1 Palaittiṇai 2 Part played by the Hero 3 Part played by the Lady love 4 Part played by the lady companion 5 Part played by the mother 6 Part played by the foster mother 7 The treatment of flora in Palai verses 8 The treatment of birds in Palai verses 9 The treatment of beasts in Palai verses. Appendix",
+      "notes": "R.K are the author's initials; the university code is Ms. The title has 'Palaittinai' without diacritics while item 1 of the contents has 'Palaittiṇai' with a dotted ṇ."
+    },
+    {
+      "index_number": "241",
+      "heading_above": "",
+      "title": "A Critical study of Paripatal",
+      "language_marker": "",
+      "author": "Sarangapani, R",
+      "degree": "MLitt",
+      "year": "1961",
+      "university_code": "Ms",
+      "pages": "ix + 235",
+      "abstract": "Published. 1972 Manivasagar Nulagam 'Paripāṭal tiṟaṉ'",
+      "table_of_contents": "Bibliography. Part I 1 Introduction 2 The age of Paripatal 3 Study of Paripatal as a verse 4 The place of Paripatal in the setting of Sangam anthologies 5 Poets and musicians Part II 6 Tirumal 7 Oevvel 8 Vaiyai 9 Culture and civilization 10 Linguistic features in Paripatal 11 Conclusion",
+      "notes": "The annotation is a contents list followed by a publication note; the publication note is in abstract. 'Oevvel' (item 7) is printed so, an apparent misprint (probably for Cevvel)."
+    },
+    {
+      "index_number": "242",
+      "heading_above": "",
+      "title": "A Critical study of Patirruppattu",
+      "language_marker": "",
+      "author": "Parimanam, A.M",
+      "degree": "MLitt",
+      "year": "1964",
+      "university_code": "Ms",
+      "pages": "334",
+      "abstract": "",
+      "table_of_contents": "Bibliography Part I 1 Introduction 2 Age of Patirruppattu 3 The place of Patiruppattu in the setting of the Sangam anthologies 4 Poets of patirruppattu 5 Linguistic features of the work. Part II 6 The geneology of the Cera kings 7 The lives and achievements of the Cera kings 8 Religion and rituals 9 Treatment of nature in Patirruppattu 10 Culture of the Cera country 11 Conclusion 12 Appendix",
+      "notes": "A.M are the author's initials; the university code is Ms. In item 2 'Patirruppattu' is split across a line break ('Patirrup / pattu') with no hyphen and joined here. 'Patiruppattu' (item 3, single r) and 'geneology' are printed so."
+    }
+  ]
+}

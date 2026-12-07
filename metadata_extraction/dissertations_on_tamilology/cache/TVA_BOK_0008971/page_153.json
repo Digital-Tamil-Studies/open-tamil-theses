@@ -1,0 +1,77 @@
+{
+  "pdf_page": 153,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "144",
+  "entries": [
+    {
+      "index_number": "749",
+      "heading_above": "",
+      "title": "Woman characters in Periyapuranam",
+      "language_marker": "",
+      "author": "Saraswathy, M. E",
+      "degree": "MLitt",
+      "year": "1963",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed."
+    },
+    {
+      "index_number": "750",
+      "heading_above": "FOLK LITERATURE",
+      "title": "A Critical study of folksongs in Tamil in Tamilnad",
+      "language_marker": "",
+      "author": "Alagappan, Ar",
+      "degree": "MLitt",
+      "year": "1965",
+      "university_code": "A",
+      "pages": "266",
+      "abstract": "",
+      "table_of_contents": "1 Introduction 2 Folk songs, various definitions 3 Folk songs, their types and classification: Children's songs, Devotional songs, Labour's songs, Festival songs, Emotional songs, Miscellaneous songs 4 Who sings the folksongs 5 Time and place of folksongs 6 Pattern 7 Folksongs, an aid to history 8 The place of folk songs in Tamil literature 9 Appreciation of the folk songs 10 Clarification of the doubts that have arisen 11 Conclusion. Bibliography",
+      "notes": "'Ar' after the author's name is part of the name (initials), not the university code; the code is 'A'. 'Biblio-graphy' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "751",
+      "heading_above": "",
+      "title": "Folklore of South India (Tamilnad)",
+      "language_marker": "",
+      "author": "Subramaniyam, P. R",
+      "degree": "PhD",
+      "year": "1969",
+      "university_code": "K",
+      "pages": "427",
+      "abstract": "",
+      "table_of_contents": "Introduction 1 History of folkloristics 2 Tamil folk song collections, a review 3 Field work 4 Description of dirges. Appendices 5 Description of lullabies Appendices 6 Conclusion. Bibliography",
+      "notes": ""
+    },
+    {
+      "index_number": "752",
+      "heading_above": "",
+      "title": "Folklore of Tamilnad (Nāñcilnad)",
+      "language_marker": "",
+      "author": "Hameed, K. P. S",
+      "degree": "MLitt",
+      "year": "1961",
+      "university_code": "K",
+      "pages": "23+192+18",
+      "abstract": "",
+      "table_of_contents": "Introduction. Chapters 1 to 5 Group A-1 Song text A to E. Chapters 6 to 10 Group B- Song text F to J. Conclusion",
+      "notes": "'Group B-' is printed with a hyphen followed by a space, mid-line, as transcribed."
+    },
+    {
+      "index_number": "753",
+      "heading_above": "",
+      "title": "Tālāṭṭup pāṭalkaḷ (Nāñcil nāṭu)",
+      "language_marker": "T",
+      "author": "Sarojini Ammal, K",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "K",
+      "pages": "6+231",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai 1 Tāl, tālāṭṭu col viḷakkam 2 Tālāṭṭu 3 Pāṭarporuḷai vakai ceytal 4 Nāṭōṭip pāṭalkaḷum tālāṭṭum 5 Īlakkiyattil tālāṭṭu 6 Piḷḷait tamiḻil tālāṭṭu 7 Piṟa moḻikaḷil tālāṭṭu 8 Uvamaiyum ōcaiyum 9 Pēccu vaḻakkuc coṟkaḷ 10 Kaḷappaṇi- Tuṟai nūlkaḷ",
+      "notes": "'Pāṭarporuḷai' is printed with a plain r (odd glyph, no line under it), as transcribed. 'Īlakkiyattil' is printed with a macron over the I, as transcribed. Item 10 is printed mid-line as 'Kaḷappaṇi- Tuṟai nūlkaḷ' (hyphen, then space), as transcribed; 'nūlkaḷ' has plain l. The mark under r in 'Tuṟai' is small and broken, read as ṟ. The mark under l in 'pāṭalkaḷum' is faint, read as a dot (ḷ)."
+    }
+  ]
+}

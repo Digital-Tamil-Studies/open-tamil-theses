@@ -1,0 +1,77 @@
+{
+  "pdf_page": 185,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "176",
+  "entries": [
+    {
+      "index_number": "912",
+      "heading_above": "",
+      "title": "Akilaṉiṉ Cittirappāvai Putuveḷḷam",
+      "language_marker": "T",
+      "author": "Viruthambal, S",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "101+4",
+      "abstract": "Muṉṉurai. Āciriyar varalāṟu. Kataic curukkam. Pāttirap paṭaippu. Uvamaikaḷ. Varuṇaṉaikaḷ. Nilaikkaḷaṉ. Amaippum uttiyum. Pāttira ārāycci. Moḻi naṭai. Piṉṉurai. Piṟcērkkai",
+      "table_of_contents": "",
+      "notes": "'Pātti-rap' and 'Piṉ-ṉurai' are hyphenated across line breaks and joined. The mark under l in 'Moḻi' is a short bar (ḻ)."
+    },
+    {
+      "index_number": "913",
+      "heading_above": "",
+      "title": "Akilaṉiṉ pāvai viḷakku oru tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "Shanmuga sundaram V.P",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "Mi",
+      "pages": "62",
+      "abstract": "",
+      "table_of_contents": "1 Nuḻaivāyil 2 Putiṉam-oru potut tiṟaṉāyvu 3 Akilaṉē maṇakkum akilaṉaip paṟṟi 4 Peyarp poruttamum uruvāṉa karuviṉ tiruvum 5 Pāvai viḷakkil pāttirap paṭaippukkaḷ 6 Pāvai viḷakkil piṟa oḷic citaṟalkaḷ 7 Etirolikaḷum eṉ eṇṇaṅkaḷum 8 Muṭivurai. Tēṉ tuḷikaḷ",
+      "notes": "Author printed without a comma before the initials ('Shanmuga sundaram V.P'). The t of 'tiruvum' (item 4) carries a stray mark above it, apparently a print blemish. 'Etirolikaḷum' is printed with plain l in 'oli'."
+    },
+    {
+      "index_number": "914",
+      "heading_above": "",
+      "title": "Akilaṉiṉ Pāvai viḷakku tuṇaivi",
+      "language_marker": "T",
+      "author": "Sobhana, R",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "99+9",
+      "abstract": "Muṉṉurai. Āciriyar varalāṟu. Kataic curukkam- Pāttirap paṭaippu. Pāttira ārāycci. Varuṇaṉaikaḷum Uvamaikaḷum. Nilaik kaḷaṉ. Amaippum uttiyum. Moḻi naṭai. Piṉṉurai. Piṉṉiṇaippu",
+      "table_of_contents": "",
+      "notes": "'curukkam-' ends a line with a hyphen-like mark where a full stop is expected; the next word is capitalised, so it is kept as printed rather than joined. 'Nilaik kaḷaṉ' is printed as two words. No full stop after 'Varuṇaṉaikaḷum'."
+    },
+    {
+      "index_number": "915",
+      "heading_above": "",
+      "title": "Akilaṉiṉ Vēṅkaiyiṉ maintaṉ kayal viḻi",
+      "language_marker": "T",
+      "author": "Shanmuga sundaram, S",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "86+2",
+      "abstract": "Muṉṉurai. Āciriyar varalāṟu. Kataic curukkam. Pāttirap paṭaippu. Putiṉattiṉ nilaikkaḷam. Piṉṉaṇi. Kataik karu. Amaippu. Moḻinaṭai. Akilaṉiṉ pulamai aṟivu. Muṭivurai. Piṉṉiṇaippu",
+      "table_of_contents": "",
+      "notes": "The marks under l in 'viḻi' (title) and 'Moḻinaṭai' are short bars (ḻ)."
+    },
+    {
+      "index_number": "916",
+      "heading_above": "",
+      "title": "Alaiyōcai",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "57",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Kataic curukkamum piṉṉaṇiyum 3 Karuttum kuṟikkōḷum 4 Pāttirap paṭaippu 5 Ilakkiyap paṇpukaḷ 6 Muṭivurai",
+      "notes": "No author printed. 'Karu-ttum' and 'paṇ-pukaḷ' are hyphenated across line breaks and joined."
+    }
+  ]
+}

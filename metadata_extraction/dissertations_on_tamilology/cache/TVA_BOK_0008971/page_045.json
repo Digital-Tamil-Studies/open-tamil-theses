@@ -1,0 +1,91 @@
+{
+  "pdf_page": 45,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "36",
+  "entries": [
+    {
+      "index_number": "189",
+      "heading_above": "",
+      "title": "Statistics and style in Pattuppāṭṭu",
+      "language_marker": "",
+      "author": "Karthikeyini",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "Introduction. Style as a statistical concept. Word count mathematics. Stability of linguistic distribution",
+      "notes": ""
+    },
+    {
+      "index_number": "190",
+      "heading_above": "",
+      "title": "Tagmemic grammar of Tirukkuṟaḷ with text translation and index",
+      "language_marker": "",
+      "author": "Damodaran, A",
+      "degree": "PhD",
+      "year": "1966",
+      "university_code": "K",
+      "pages": "28 + 310 + 532 + 279",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology. Morphology. Syntax (Tagmemic approach). Index",
+      "notes": ""
+    },
+    {
+      "index_number": "191",
+      "heading_above": "",
+      "title": "Tamil inscriptions of seventh, eighth, ninth centuries A.D",
+      "language_marker": "",
+      "author": "Pannir Selvam, R",
+      "degree": "PhD",
+      "year": "1964",
+      "university_code": "K",
+      "pages": "xvii + 254 + 789 + 9",
+      "abstract": "",
+      "table_of_contents": "Introduction Part I 1 Phonemics 2 Sandhi 3 Morphemics 4 Syntax Part II Index. Supplementary index. Addenta. Appendix. List of inscriptions. Bibliography",
+      "notes": "'Addenta' is as printed."
+    },
+    {
+      "index_number": "192",
+      "heading_above": "",
+      "title": "The Descriptive analysis of Villipāratam (with index)",
+      "language_marker": "",
+      "author": "Kuttalam Pillai, K",
+      "degree": "PhD",
+      "year": "1974",
+      "university_code": "K",
+      "pages": "10 + 429 + 1165",
+      "abstract": "",
+      "table_of_contents": "Preface, etc. Bibliography 1 Introduction 2 Phonology 3 Suffix sandhi 4 Noun 5 Verb 6 Adjectives and adverbs 7 Clitics 8 Onomatopoeic words. Index",
+      "notes": ""
+    },
+    {
+      "index_number": "193",
+      "heading_above": "",
+      "title": "The Language of Āṇṭāl tiruppāvai and nācciyār tirumoḻi",
+      "language_marker": "",
+      "author": "Saratha mani",
+      "degree": "MA",
+      "year": "1963",
+      "university_code": "A",
+      "pages": "260",
+      "abstract": "",
+      "table_of_contents": "Part I Subject index and similes Part II Grammar: Phonology: Nouns, Verbs. Part III Index verborum",
+      "notes": "The final l of 'Āṇṭāl' appears to be printed plain (no under-dot); the under-mark on the l of 'tirumoḻi' is small."
+    },
+    {
+      "index_number": "194",
+      "heading_above": "",
+      "title": "The Language of ēlāti",
+      "language_marker": "",
+      "author": "Lalitha David, D",
+      "degree": "MA",
+      "year": "1962",
+      "university_code": "A",
+      "pages": "168",
+      "abstract": "",
+      "table_of_contents": "General introduction. Subject index. Similes. Phonology. On nouns. On verbs. Index verborum",
+      "notes": "Contents list is printed at the top of the next page (printed page 37). 'ēlāti' is printed with a lower-case initial."
+    }
+  ]
+}

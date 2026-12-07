@@ -1,0 +1,91 @@
+{
+  "pdf_page": 41,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "32",
+  "entries": [
+    {
+      "index_number": "165",
+      "heading_above": "",
+      "title": "Language of Tirumāḷikait tēvar tiruvicaippā, Cēntaṉar tiruvicaippā and tiruppallāṇṭu (Based on their Index verborum)",
+      "language_marker": "",
+      "author": "Thirunavukkarasu, V",
+      "degree": "MA",
+      "year": "1966",
+      "university_code": "A",
+      "pages": "402",
+      "abstract": "",
+      "table_of_contents": "Introduction. Subject index. Phonology. Morphology. Verbs. Index verborum",
+      "notes": ""
+    },
+    {
+      "index_number": "166",
+      "heading_above": "",
+      "title": "Language of Tiru viruttam",
+      "language_marker": "",
+      "author": "Anantha natarajan, N",
+      "degree": "MA",
+      "year": "1964",
+      "university_code": "A",
+      "pages": "246",
+      "abstract": "",
+      "table_of_contents": "Terms denoting various subjects. Similes. Phonology. Morphology: Nouns. Verbs. An introduction to the index. Index",
+      "notes": ""
+    },
+    {
+      "index_number": "167",
+      "heading_above": "",
+      "title": "Language of Veḷḷivītiyār",
+      "language_marker": "",
+      "author": "Manian, T",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "118",
+      "abstract": "In this work the language of Veḷḷivītiyār is undertaken for linguistic analysis and description. Veḷḷivītiyār was one of the poetesses of the Sangam period. Some special features are found in the Phonology and Morphology. For instance, Tolkāppiyar says that ‘y’ occurs initially only with ā. This feature is retained by Veḷḷivītiyār in her poems.",
+      "table_of_contents": "",
+      "notes": "The macron on the ī of 'Veḷḷivītiyār' is indistinct in some of the four occurrences in the abstract (the first looks like plain i); transcribed uniformly as in the title."
+    },
+    {
+      "index_number": "168",
+      "heading_above": "",
+      "title": "Maṉōṉmaṇīyam Tirukkuṟaḷ Moḻiyāyvu",
+      "language_marker": "T",
+      "author": "Nirmala, T",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "K",
+      "pages": "12 + 265",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Oliyaṉiyal. Poruḷaṉiyal. Poruḷaṉiyal oppīṭu. Tuṇai nūlkaḷ",
+      "notes": ""
+    },
+    {
+      "index_number": "169",
+      "heading_above": "",
+      "title": "Maturaic cokkanātar tamiḻ viṭu tūtū viḷakkaviyal ilakkaṇamum Collaṭaivum",
+      "language_marker": "T",
+      "author": "Chidampara Tanu Pillai, P",
+      "degree": "MA",
+      "year": "1963",
+      "university_code": "K",
+      "pages": "16 + 95 + 80",
+      "abstract": "",
+      "table_of_contents": "Mukavurai. Tuṇai nūlkaḷ-Pakuti I Oliyaṉiyal. Poruḷaṉiyal. Viṉaiccol. Kuṟippu viṉaiccol. Iṭaiccol. Uriccol. Pakuti II Collaṭaivu",
+      "notes": "'tūtū' is printed with a macron on both vowels (apparent misprint for 'tūtu'); kept as printed."
+    },
+    {
+      "index_number": "170",
+      "heading_above": "",
+      "title": "Morphology of Aṟputattiruvantati with Index",
+      "language_marker": "",
+      "author": "Ramalingam, N",
+      "degree": "MA",
+      "year": "1964",
+      "university_code": "K",
+      "pages": "11 + 60",
+      "abstract": "",
+      "table_of_contents": "Preface. Introduction. 1 Verbs 2 Appellative verbs 3 Nouns 4 Clitics 5 Sandhi. Bibliography. Index",
+      "notes": ""
+    }
+  ]
+}

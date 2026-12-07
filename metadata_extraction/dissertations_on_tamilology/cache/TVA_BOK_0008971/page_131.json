@@ -1,0 +1,77 @@
+{
+  "pdf_page": 131,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "122",
+  "entries": [
+    {
+      "index_number": "639",
+      "heading_above": "",
+      "title": "Iraṭṭaik kāppiyaṅkaḷ",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "54",
+      "abstract": "",
+      "table_of_contents": "1 Tōṟṟuvāy 2 Kāppiyat tōṟṟam 3 Peyarp poruttam 4 Talaimakkaḷ 5 Ciṟappiyalpukaḷ 6 Camayam 7 Caṅka maruviya kāppiyam 8 Varalāṟṟuk kāppiyam 9 Muṭivurai",
+      "notes": "'Muṭi-vurai' is hyphenated across a line break and joined. The macron in 'Tōṟṟuvāy' is faint."
+    },
+    {
+      "index_number": "640",
+      "heading_above": "",
+      "title": "Irāvaṇaṉ",
+      "language_marker": "T",
+      "author": "Usha rani",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "641",
+      "heading_above": "",
+      "title": "Kaikēyi",
+      "language_marker": "T",
+      "author": "Lokambal",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "642",
+      "heading_above": "",
+      "title": "Kampaṉil cītaiyiṉ pāttirap paṭaippu",
+      "language_marker": "T",
+      "author": "Krishnaveni, K",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "K",
+      "pages": "119",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Kampaṉum avaṉ kāviyamum 3 Kāviyattiṉ pāttirap paṭaippu 4 Cītai eṉṟa pāttiram 5 Pāttirap paṭaippil cītaiyiṉ puṟa aḻaku 6 Citaiyiṉ paṇpu nalaṉ 7 Cītai eṉṟa pāttirattiṉ vaḷarcci, Kamparāmāyaṇattil Cītaikkuḷḷa iṭam. Nūṟpaṭṭiyal",
+      "notes": "In 'Cītaikkuḷḷa' the first ḷ is not inked (only its under-dot shows); read as ḷḷ. 'Citaiyiṉ' in item 6 shows no macron on the i."
+    },
+    {
+      "index_number": "643",
+      "heading_above": "",
+      "title": "Kampaṉil naṭpu",
+      "language_marker": "T",
+      "author": "Jasmin Asir",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "K",
+      "pages": "2 + 147 + 7",
+      "abstract": "",
+      "table_of_contents": "1 Tōṟṟuvāy 2 Caṅkakāla naṭpu: Auvaiyār atiyamāṉ naṭpu, Pāri kapilar naṭpu Picirantaiyar. Kōpperuñcōḻaṉ naṭpu, Pattuppāṭṭu nūlkaḷil naṭpu 3 Aṟa nūṟkaḷil naṭpu: Mēṉmakkaḷ naṭpu, kīḻmakkaḷ naṭpu, Naṭpukkoḷḷat takkār Naṭpukkoḷḷat takātār 4 Kāppiyattil naṭpu: Pōratam. Maṇimēkalai, Peruṅkatai, Cīvaka cintāmaṇi 5 Kampaṉ perumai 6 Yātiṉum iṉiya naṇpaṉ 7 Iravikulac cemmalum kavikkulac cemmalum 8 Cēṟṟil piṟanta centāmarai 9 Niṟaikuṇattavaṉum tāyiṉum nallāṉum 10 Tantaikku naṇpaṉ 11 Tāyiṉum iṉiyaḷ 12 Vāli iṟavaṇaṉ naṭpu 13 Iṟuvāy. Tuṇai nūlkaḷ",
+      "notes": "A further line after the contents reads 'Published. 1970 Jayakumari Stores, Nagercoil'. 'Pōratam.', 'Picirantaiyar.' and 'Iṟuvāy.' are copied as printed. The ṇ in 'iṟavaṇaṉ' is partly broken."
+    }
+  ]
+}

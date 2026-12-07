@@ -1,0 +1,91 @@
+{
+  "pdf_page": 180,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "171",
+  "entries": [
+    {
+      "index_number": "886",
+      "heading_above": "",
+      "title": "Tiruppūvaṇa nātar ulā",
+      "language_marker": "",
+      "author": "Savithri, R",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "A",
+      "pages": "143",
+      "abstract": "",
+      "table_of_contents": "Introduction. The author. Substance. Reference. Parallel passages. Customs and manners. Similes and metaphors. Prosody. Literary beauties. Conclusion. Subject index. Hard words Bibliography",
+      "notes": "No language letter is printed after the title. 'Hard words Bibliography' is printed without a full stop between them."
+    },
+    {
+      "index_number": "887",
+      "heading_above": "",
+      "title": "Tiruttoṇṭar tiruvantāti",
+      "language_marker": "",
+      "author": "Madhivanan, K",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "65+23",
+      "abstract": "",
+      "table_of_contents": "Introduction. Tiruttoṇṭar tiruvantāti. The author. The lives of saints as portrayed in Tiruttoṇṭar tiruvantāti. A comparison of the three works. Other bits of information. Conclusion. Appendix",
+      "notes": "No language letter is printed after the title. 'infor-mation' is hyphenated across a line break and joined. The r of the first 'author.' is a damaged letter with a spurious mark below; read as 'author'."
+    },
+    {
+      "index_number": "888",
+      "heading_above": "",
+      "title": "Tiruvaḷḷuva mālai",
+      "language_marker": "T",
+      "author": "Chellappan pillai",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed. 'pillai' is printed in lower case."
+    },
+    {
+      "index_number": "889",
+      "heading_above": "",
+      "title": "Tiruvaraṅkak kalampakam",
+      "language_marker": "T",
+      "author": "Thyagarajan, T",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "134+23",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Āciriyar varalāṟu. Kalampakattiṉ amaipput tiṟaṉ. poruṭ pākupāṭu. Oppumai yāyvu. Purāṇak karuttukkaḷ. Yāppamaivu. Āciriyar pulamai nalaṉ. Muṭivurai. Piṉṉiṇaippu",
+      "notes": "'karuttu-kkaḷ' is hyphenated across a line break (no hyphen printed) and joined. 'poruṭ' is printed with a dot under t and a lower-case p; 'yāyvu' is as printed."
+    },
+    {
+      "index_number": "890",
+      "heading_above": "",
+      "title": "Tiruvaraṅkat tantāti",
+      "language_marker": "",
+      "author": "Muthuvelan, A",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "72+14",
+      "abstract": "",
+      "table_of_contents": "Introduction. The author. The holiness of Tiruvaraṅkam. Religious references. Social references: Puranic references. Poetic genius. Literary merits. Similes and metaphors. Conclusion. Appendix",
+      "notes": "No language letter is printed after the title. 'refer-ences' and 'meta-phors' are hyphenated across line breaks and joined."
+    },
+    {
+      "index_number": "891",
+      "heading_above": "",
+      "title": "Tiruvaruṇaik kalampakam",
+      "language_marker": "T",
+      "author": "Ramalingam, M",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "122+18",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Āciriyar varalāṟu. Aruṇaik kalampakattiṉ amaippaḻakum poruṭ pākupāṭum. Oppumai āyvu. Purāṇak karuttukkaḷ. Yāppiyal amaippu. Pulamait tiṟaṉ. Muṭivurai. Piṉṉiṇaippu",
+      "notes": "Contents list continues at the top of the next page (printed page 172); merged here, joining 'Purā-ṇak'. The mark under l in 'amaippaḻakum' is a short bar (read as ḻ). 'poruṭ' is printed with a dot under t."
+    }
+  ]
+}

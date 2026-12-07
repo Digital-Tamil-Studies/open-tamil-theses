@@ -1,0 +1,77 @@
+{
+  "pdf_page": 110,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "101",
+  "entries": [
+    {
+      "index_number": "524",
+      "heading_above": "",
+      "title": "Kāmattuppāl āyvu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "58",
+      "abstract": "",
+      "table_of_contents": "1 Tōṟṟuvāy 2 Illaṟamē iyaṟkaiyaṟam 3 Kāmattup pālā iṉpattup pālā 4 Aintiṅaip pākupāṭu poruntumā 5 Peṇṇiṉ nīrmaiyum āṭavar tiṇmaiyum. 6 Uvamamum collāṭciyum 7 Caṅka ilakkiyattōṭu oppu nōkku 8 Viṭṭiṉpam, Iṟuvāy",
+      "notes": "'Aintiṅaip' is printed with a dot above the n (ṅ), not ṇ; copied as read. The full stop after 'tiṇmaiyum' is as printed."
+    },
+    {
+      "index_number": "525",
+      "heading_above": "",
+      "title": "Koṉṟai vēntaṉ nalvaḻi vākkuṇṭām",
+      "language_marker": "T",
+      "author": "Manoharan, V",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "1 + 78 + 16",
+      "abstract": "",
+      "table_of_contents": "Nuḻaivāyil. Nūlāciriyar. Nūlkaḷ. Poruṭpākupāṭu. Ilakkiya nalam. Aṇi nalaṉ. Auvaiyiṉ aṟa nūlkaḷum tirukkuṟaḷum. Tirukkuṟaḷum auvaiyiṉ vēṟṟumaik karuttukkaḷum",
+      "notes": "The middle page figure '78' is damaged (the 8 is broken). The mark under the l of 'nalvaḻi' in the bold title is small; read as ḻ (underline)."
+    },
+    {
+      "index_number": "526",
+      "heading_above": "",
+      "title": "Kumarēca catakam",
+      "language_marker": "T",
+      "author": "Pennapati, P",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "4 + 73 + 12",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Nūlum nūlāciriyar varalīṟum. Poruṭ pākupaṭu. Tirukkuṟaḷōṭu otta nītikaḷ. Tirukkuṟaḷukku vēṟāṉā nītikal. Piṟa nīti ilakkiyaṅkaḷōṭu oppumai, Ilakkiya nalam. Aṇi nalaṉkaḷ",
+      "notes": "Copied as printed: 'varalīṟum' (ī, not ā), 'pākupaṭu' (second a without macron), 'nītikal' (l without dot) and the comma after 'oppumai'. The ḷ in 'Tirukkuṟaḷukku' is faint."
+    },
+    {
+      "index_number": "527",
+      "heading_above": "",
+      "title": "Kuṟaḷil araciyal",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1969",
+      "university_code": "Mi",
+      "pages": "70",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Aracuk koḷkaikaḷ 3 Maṉṉaṉ iyalpukaḷ 4 Amaicciṉ tiṟaṉkaḷ 5 Aracum makkaḷum 6 Araciyalil aṟamum maṟamum 7 Muṭivurai",
+      "notes": ""
+    },
+    {
+      "index_number": "528",
+      "heading_above": "",
+      "title": "Kuṟaḷil aṟam",
+      "language_marker": "T",
+      "author": "Vathsala Devi",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "K",
+      "pages": "140",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Aṟam 3 Varalāṟṟuk kaṇṇōṭṭattil aṟaviyal 4 Ilakkiyak kaṇṇōṭṭattil aṟaviyal 5 Vaḷḷuvar varalāṟu 6 Vaḷḷuvar kaṇṭa vāḻkkai neṟi 7 Kuṟaḷil aṟa amaippu 8 Vaḷḷuvar kaṇṭa aṟam 9 Nallolakkam 10 Uḷḷuṇarvutarum neṟi 11 Iṉpam eṉṉum neṟimuṟai 12 Taṉi maṉi taṉum camutāyamum. Tuṇai nūlkaḷ",
+      "notes": "Contents continue at the top of the next page (from 'tarum neṟi'); merged here. 'Uḷḷuṇarvu-' is hyphenated at the line break and joined to 'tarum'. 'maṉi' ends a line without a hyphen and 'taṉum' begins the next, so they are joined with a space as printed. The ṇ in 'kaṇṭa' (chapter 6) is faint."
+    }
+  ]
+}

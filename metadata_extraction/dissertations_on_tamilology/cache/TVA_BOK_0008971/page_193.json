@@ -1,0 +1,91 @@
+{
+  "pdf_page": 193,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "184",
+  "entries": [
+    {
+      "index_number": "957",
+      "heading_above": "",
+      "title": "Kalkiyiṉ kaḷvaṉiṉ kātali Tiyāka Pūmi",
+      "language_marker": "T",
+      "author": "Malini, P",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "84+7",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Āciriyar varalāṟu. Putiṉaṅkaḷiṉ kataic curukkam. Putiṉaṅkaḷiṉ piṉṉaṇi. Pāttirap paṭaippu. Putiṉa neṟikaḷ. Kalkiyiṉ naṭai. Putiṉaṅkaḷiṉ aṇikaḷ. Muṭivurai. Piṉṉiṇaippu",
+      "notes": "'curuk' ends a line and 'kam' begins the next with no hyphen printed; joined as 'curukkam'. 'Muṭi.' ends a line followed by 'vurai.'; the full stop after 'Muṭi' appears to be a misprint for a hyphen; joined as 'Muṭivurai'."
+    },
+    {
+      "index_number": "958",
+      "heading_above": "",
+      "title": "Kaṇṇaṉ pāṭṭu",
+      "language_marker": "T",
+      "author": "Sri Rangaraj",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed."
+    },
+    {
+      "index_number": "959",
+      "heading_above": "",
+      "title": "Kaṇṇatācan kavitaikaḷ",
+      "language_marker": "T",
+      "author": "Manikanda Raman",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "98",
+      "abstract": "",
+      "table_of_contents": "1 Irupatām nūṟṟāṇṭuk kavitai ulaku 2 Mutal kavitai 3 Pirivum parivum 4 Tattuvak kavitaikaḷ 5 Palcuvai 6 Rōjaviṉ rājā 7 Cīṉa etirppuk kavitaikaḷ 8 Kaviyaraṅkak kavitai 9 Vāḻkkaiyum vaṉappum 10 Tirai icaip pāṭalkaḷ 11 Taippāvai 12 Kaviñar uḷḷam 13 Muṭivurai",
+      "notes": "'Kaṇṇatācan' in the title is printed with plain final n (no underline), as transcribed. 'Piri-vum' and 'Taip-pāvai' are hyphenated across line breaks and joined. A stray dot is printed before '6' ('Palcuvai . 6'); omitted."
+    },
+    {
+      "index_number": "960",
+      "heading_above": "",
+      "title": "Kaṇṇatācaṉ kavitaikaḷ ōr tiṟaṉāyvu (mutal aintu tokuti)",
+      "language_marker": "T",
+      "author": "Karuppasamy",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed."
+    },
+    {
+      "index_number": "961",
+      "heading_above": "",
+      "title": "Kaṇṇatācaṉ kavitaikaḷ tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "Rangasami, S",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "K",
+      "pages": "3+121",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Avalac cuvai 3 Taippāvai 4 Tiraip pāṭalil tattuvam 5 Tiraip pāṭalil kātal 6 Piṉṉurai",
+      "notes": "The first digit of the year is broken (prints like 'i972'); read as 1972. In item 5 'pāṭalil' the dot under t is not visible (prints like 'pātalil'); read as ṭ, but uncertain."
+    },
+    {
+      "index_number": "962",
+      "heading_above": "",
+      "title": "Kāppiyap pulavar pārati pāratitācaṉ",
+      "language_marker": "T",
+      "author": "Alagarsami, R",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "56",
+      "abstract": "",
+      "table_of_contents": "1 Kāviyam potu nōkku 2 Marapum putumaik kaviñarkaḷum 3 Neṭuṅ kāviyaṅkaḷ 4 Kāppiyac cuvaikaḷ 5 Paḻamaip paṇpukaḷ 6 Pāṭaltiṟaṉ",
+      "notes": "'kaviñar-kaḷum' and 'Paḻa-maip' are hyphenated across line breaks and joined. 'Pāṭaltiṟaṉ' is printed as one word."
+    }
+  ]
+}

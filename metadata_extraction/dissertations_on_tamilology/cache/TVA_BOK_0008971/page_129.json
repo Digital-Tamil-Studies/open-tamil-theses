@@ -1,0 +1,91 @@
+{
+  "pdf_page": 129,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "120",
+  "entries": [
+    {
+      "index_number": "628",
+      "heading_above": "",
+      "title": "Iḷaṅkō aṭikaḷiṉ camayam",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1969",
+      "university_code": "Mi",
+      "pages": "138",
+      "abstract": "",
+      "table_of_contents": "1 Tōṟṟuvāy 2 Aṭikaḷiṉ varalāṟum kālamum 3 Kālac cūḻal 4 Camayaṅkaḷ 5 Aṭikaḷiṉ camayam 6 Pattiṉik kaṭavuḷ vaḻipāṭu 7 Pattiṉikkōyilkaḷ 8 Iṟuvāy",
+      "notes": ""
+    },
+    {
+      "index_number": "629",
+      "heading_above": "",
+      "title": "Iḷaṅkō kaṇṭa camutāyam",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "53",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Āracar camutāyam 3 Antaṇar camutāyam 4 Vaṇikar camutāyam 5 Parattaiyar camutāyam 6 Nāṉilap paḻakka vaḻakkaṅkaḷ 7 Potuviyal",
+      "notes": "'Āracar' is printed with a long Ā, as transcribed. 'camutā-yam' in item 3 is hyphenated across a line break and joined. Specks under the r of 'Parattaiyar' and under 'camutāyam' in item 5 are ignored."
+    },
+    {
+      "index_number": "630",
+      "heading_above": "",
+      "title": "Iḷaṅkō kaṇṭa kaṇṇaki",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "62",
+      "abstract": "",
+      "table_of_contents": "1 Mukavurai 2 Kataic curukkam 3 Iḷaṅkō kaṇṭa kaṇṇaki 4 Muṭivurai",
+      "notes": ""
+    },
+    {
+      "index_number": "631",
+      "heading_above": "",
+      "title": "Iḷaṅkō kaṇṭa nāṉilak kaṭavuḷar",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Māyōṉ 3 Cēyōṉ 4 Vēntaṉ 5 Varuṇaṉ 6 Muṭivurai",
+      "notes": "'Varu-ṇaṉ' is hyphenated across a line break and joined; its V is a damaged, blotted glyph."
+    },
+    {
+      "index_number": "632",
+      "heading_above": "",
+      "title": "Ilaṅkō kaṇṭa paṇpāṭu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "57",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Iḷaṅkō kāṇṭatu makkaḷ ceyalkaḷē 3 Aṭikaḷ kaṇṭa perumai miku peṇṭir 4 Aṭikaḷ kaṇṭa aṟac celvaṉ 5 Māṉaṅkātta maṅkai 6 Kaṭamai tavaṟāk kaṇṇiyamāṉa kāvalarkaḷ 7 Muṭiyāṭciyil kuṭiyāṭci 8 Camaya orumaippāṭu 9 Kalaiyiṉ mēmpāṭu 10 Vaḷantanta vaṇikac ciṟappu 11 Toḻil valam kaṇṭa Tamiḻakam 10 Iṟai vaḻi kāṭṭiya maṟaiyōr 13 Muṭivurai",
+      "notes": "The title prints 'Ilaṅkō' with no dot under the l (unlike the neighbouring entries and item 2). 'kāṇṭatu' in item 2 and 'Māṉaṅkātta' in item 5 are as printed. The item after 11 is numbered '10' (for 12), as printed."
+    },
+    {
+      "index_number": "633",
+      "heading_above": "",
+      "title": "Iḷaṅkō uvamaikaḷ",
+      "language_marker": "T",
+      "author": "Danalakshmi, E",
+      "degree": "MA",
+      "year": "1671",
+      "university_code": "Mi",
+      "pages": "53",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Araciyal uvamaikaḷ 3 Teyva uvamaikaḷ 4 Iyaṟkai uvamaikaḷ 5 Kāppiya uvamaikaḷ 6 Piṟa uvamaikaḷ 7 Piṉṉurai",
+      "notes": "Year is clearly printed '1671' (apparently a misprint for 1971); recorded as printed. Contents list is printed at the top of the next page (printed page 121); merged here."
+    }
+  ]
+}

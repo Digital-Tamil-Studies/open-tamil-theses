@@ -1,0 +1,91 @@
+{
+  "pdf_page": 70,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "61",
+  "entries": [
+    {
+      "index_number": "315",
+      "heading_above": "",
+      "title": "Kaṇimētāviyār",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "Mi",
+      "pages": "61",
+      "abstract": "",
+      "table_of_contents": "Mukavurai 2 Kātal 3 Iyaṟkai 4 Uvamai 5 Nīti 6 Muṭivurai",
+      "notes": "The author line is printed '1972 MA Mi 61', with the year before the degree. The first contents item has no number printed."
+    },
+    {
+      "index_number": "316",
+      "heading_above": "",
+      "title": "Kapilar",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "Varalāṟu 2 Kapilarum pāriyum 3 Kapilarum viccikkōvum 4 Kapilarum iruṅkō vēḷum 5 Pārikkup piṉ kapilar tuyar 6 Kapilarum cēraṉum 7 Pāri makaḷiriṉ maṉṟal 8 Kapilar maṟaivu 9 Kalviyiṟ periyār kapilar",
+      "notes": "The first contents item has no number printed."
+    },
+    {
+      "index_number": "317",
+      "heading_above": "",
+      "title": "Kapilar's critical study of his poems (in Akananuru)",
+      "language_marker": "",
+      "author": "Ravindran, T",
+      "degree": "MA",
+      "year": "1969",
+      "university_code": "A",
+      "pages": "159",
+      "abstract": "",
+      "table_of_contents": "Introduction. The author of the poems. Substances of the poems. The concept of Kurinci. Literary beauties. Similes and metaphors. Internal and external references. Prosody. Culture and civilization as revealed in the poems. Conclusion. Appendix: Subject index. Bibliography",
+      "notes": ""
+    },
+    {
+      "index_number": "318",
+      "heading_above": "",
+      "title": "Kapilaratu kuṟiñcit tiṇai",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1969",
+      "university_code": "Mi",
+      "pages": "118",
+      "abstract": "",
+      "table_of_contents": "1 Varalāṟu, pāṭalkaḷiṉ pākupāṭu 2 Kuṟiñcit tiṇaiyum kapilarum 3 Māntar paṇpu nalaṉ 4 Ilakkiya nayam 5 Iyaṟkai varuṇaṉai 6 Paḻakka vaḻakkaṅkaḷ 7 Muṭivurai",
+      "notes": ""
+    },
+    {
+      "index_number": "319",
+      "heading_above": "",
+      "title": "Kapilariṉ akattiṇaiyiyal",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "96",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Vāḻvum varalāṟum 3 Akapporuḷ viḷak kam 4 Kapilariṉ kuṟiñcit tiṟaṉ 5 Talaivaṉ talaivi 6 Tōḻi 7 Kaikkiḷai 8 Peruntiṇai 9 Iṟuvāy",
+      "notes": "'viḷak kam' is printed with a space inside the word."
+    },
+    {
+      "index_number": "320",
+      "heading_above": "",
+      "title": "Kapilar kaṇṭa kali",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "68",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Kuṟiñcik kaliyum kapilarum 3 ōviyaṅkal 4 Pāttirap paṭaippu 5 Uvamaiyum uḷḷuṟaiyum 6 Ariya ceytikaḷ",
+      "notes": "Item 3 is printed 'ōviyaṅkal' with a lower-case initial and a plain final l; kept as printed."
+    }
+  ]
+}

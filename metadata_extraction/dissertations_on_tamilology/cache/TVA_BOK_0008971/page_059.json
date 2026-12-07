@@ -1,0 +1,91 @@
+{
+  "pdf_page": 59,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "50",
+  "entries": [
+    {
+      "index_number": "259",
+      "heading_above": "",
+      "title": "Annotated index of Ainkurunuru and a critical study there on",
+      "language_marker": "",
+      "author": "Sadasivam, R",
+      "degree": "MLitt",
+      "year": "1961",
+      "university_code": "Ms",
+      "pages": "314 + 2 + 234",
+      "abstract": "",
+      "table_of_contents": "Part I 1 Introduction 2 The fauna 3 The flora 4 Geography 5 Society 6 Society (continued) 7 Conception of beauty Part II The language of ainkurunuru 1 Pronouns 2 Verbs general 3 Verbs conjugation 4 The verbal nouns 5 Conclusion. Bibliography. Annotated index. Appendix",
+      "notes": ""
+    },
+    {
+      "index_number": "260",
+      "heading_above": "",
+      "title": "Antuvaṉ pāṭiya cantukeḻu neṭuvarai",
+      "language_marker": "T",
+      "author": "Shanmugam, R",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "56",
+      "abstract": "",
+      "table_of_contents": "1 Paripāṭal paṟṟi 2 Āciriyar nallantuvaṉār 3 Antuvaṉ pāṭiya cantukeḻu neṭuvarai 4 Pāṭṭiṉ poruḷamaiti 5 Uvamai nayamum varuṇaṉaic ciṟappum 6 Collāṭcit tiṟaṉ 7 Pāṭalal aṟiyavarum paṇṭaik kālac ceytikaḷ 8 Muṭivurai",
+      "notes": "'Pāṭalal' in item 7: no macron is visible on the third a (possibly Pāṭalāl with a lost macron)."
+    },
+    {
+      "index_number": "261",
+      "heading_above": "",
+      "title": "Aricil kiḻār",
+      "language_marker": "",
+      "author": "Pappa, S",
+      "degree": "MA",
+      "year": "1969",
+      "university_code": "A",
+      "pages": "129",
+      "abstract": "",
+      "table_of_contents": "Introduction. The author. Substance of the poems. A note on Patiṟṟuppattu. Customs, manners and practices. References. Parallel references. Similes and metaphors. Prosody. Conclusion. Appendix: Fauna and flora. Hard words. Bibliography",
+      "notes": ""
+    },
+    {
+      "index_number": "262",
+      "heading_above": "",
+      "title": "Aricil kiḻār",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "56",
+      "abstract": "",
+      "table_of_contents": "1 Aricilkiḻār 2 Aricilārāl pāṭap peṟṟōr 3 Aricilār pā nalaṉum ārāycciyum",
+      "notes": "No author printed. Same title as entry 261, but this one carries the T marker."
+    },
+    {
+      "index_number": "263",
+      "heading_above": "",
+      "title": "Āṟṟuppaṭai ilakkiyam",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "71",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No author and no year printed (line reads 'MA Mi 71')."
+    },
+    {
+      "index_number": "264",
+      "heading_above": "",
+      "title": "Āṟṟuppaṭai kāṭṭum camutāyam",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "61",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Āṟṟuppaṭai vaḷarcci 3 Tirumurukāṟṟuppaṭai 4 Maṟṟaiya āṟṟuppaṭaikaḷ 5 Pāṭṭuṭait talaivarkaḷ 6 Āṟṟuppaṭai kāṭṭum camutāyam 7 Muṭivurai",
+      "notes": "No author and no year printed (line reads 'MA Mi 61'). The contents list is printed at the top of the next page."
+    }
+  ]
+}

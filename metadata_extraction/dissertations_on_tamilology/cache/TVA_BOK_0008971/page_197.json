@@ -1,0 +1,63 @@
+{
+  "pdf_page": 197,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "188",
+  "entries": [
+    {
+      "index_number": "980",
+      "heading_above": "",
+      "title": "Makākavi Pāratiyār kavitaikaḷ",
+      "language_marker": "T",
+      "author": "Ponnusamy, M",
+      "degree": "MOL",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "75+1",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Kaviñar varalāṟu. Mupperum pāṭalkaḷ. Tēciyap pāṭalkaḷ. Viṭutalaip Pāṭalkaḷ. Nītip pāṭalkaḷ. Tōttirap pāṭalkaḷ. Pāratiyiṉ vacaṉak kavitaikaḷ. Pāratiyum mēlaināttuk kaviñārkaḷum. Muṭippurai. Piṟcērkkai",
+      "notes": "'Pārati-yum' and 'Piṟ-cērkkai' are hyphenated across line breaks and joined. 'Viṭutalaip Pāṭalkaḷ' has a capital P and 'kaviñārkaḷum' a long ā, as printed."
+    },
+    {
+      "index_number": "981",
+      "heading_above": "",
+      "title": "Malarum mālaiyum pāṭal pāṅku",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1969",
+      "university_code": "Mi",
+      "pages": "160",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Kavimaṇi tēcika vināyakam piḷḷai 3 Kavimaṇiyum kuḻantaip pāṭalkaḷum 4 Kuḻantai ilakkiyam 5 Paktip pāṭalkal 6 Eḷimai iṉimai 7 Kaṟpaṉai 8 Varuṇaṉai 9 Uvamaikaḷ 10 Collāṭcic ciṟappu 11 Moḻipeyarppup pāṭalkaḷ 12 Kaiyaṟu nilaip pāṭalkaḷ 13 Iyaṟkai īṭupāṭu 14 Tēciyap pāṭalkaḷ 13 Camūkap pāṭalkaḷ",
+      "notes": "No author printed. The last item is numbered 13 (not 15), as printed. 'Kaṟ-paṉai' is hyphenated across a line break and joined. A stray bracket-like mark is printed after 'vināyakam', omitted. 'pāṭalkal' in item 5 has no mark under the final l, as printed. In 'Iyaṟkai' (item 13) the r is missing and only its underline is printed. The mark under l in 'Moḻipeyarppup' is small and broken, read as a bar (ḻ); marks in 'kuḻantaip' and 'Kuḻantai' are bars; 'Eḷimai' has a dot, as transcribed. The final 'pāṭalkaḷ' is broken at the end. The l in 'mālaiyum' in the title shows no mark."
+    },
+    {
+      "index_number": "982",
+      "heading_above": "",
+      "title": "Maṉōṉmaṇiyam",
+      "language_marker": "T",
+      "author": "Rangaraj",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "58",
+      "abstract": "",
+      "table_of_contents": "1 Tamiḻ maṟumalarcci vittu 2 Nāṭakak kāppiyam 3 Pōrāṭṭam 4 Pāttiraṅkaḷ 5 Civakāmi caritam 6 Tattuvam 7 Tamiḻp paṟṟu 8 Ilakkiya āram",
+      "notes": "Author printed without initial or comma. 'Tattu vam' is split across a line break without a hyphen and joined. Marks under l in both 'Tamiḻ' are bars (ḻ)."
+    },
+    {
+      "index_number": "983",
+      "heading_above": "",
+      "title": "Maṉōṉmaṇiyam cuntaraṉār oru tattuvak kaviñar",
+      "language_marker": "T",
+      "author": "Sundaralingam, C",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "46",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Maṉōṉmaṇīyattil amaintuḷḷa aṭippaṭait tattuvaṅkaḷ 3 Kātal tattuvam 4 Camayat tattuvam 5 Vāḻkkait tattuvam",
+      "notes": "'Maṉōṉmaṇīyattil' is printed with ī, as transcribed. In 'Vāḻkkait' the l is broken (short) but the mark beneath is a bar (ḻ)."
+    }
+  ]
+}

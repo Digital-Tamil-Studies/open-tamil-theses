@@ -1,0 +1,91 @@
+{
+  "pdf_page": 47,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "38",
+  "entries": [
+    {
+      "index_number": "202",
+      "heading_above": "",
+      "title": "The Language of Periya tiruvantāti and tiruveḻukūṟṟirukkai",
+      "language_marker": "",
+      "author": "Arangasami",
+      "degree": "MA",
+      "year": "1964",
+      "university_code": "A",
+      "pages": "171",
+      "abstract": "",
+      "table_of_contents": "General introduction. Subject index. Phonology. Morphology: On nouns, On verbs. The dictionary of words",
+      "notes": ""
+    },
+    {
+      "index_number": "203",
+      "heading_above": "",
+      "title": "The Language of Perumāḷ tirumoḻi",
+      "language_marker": "",
+      "author": "Pannir Selvam, R",
+      "degree": "MA",
+      "year": "1963",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "204",
+      "heading_above": "",
+      "title": "The Language of Sangam literature and Tolkāppiyam",
+      "language_marker": "",
+      "author": "Natarajan, T",
+      "degree": "PhD",
+      "year": "1975",
+      "university_code": "Mi",
+      "pages": "330",
+      "abstract": "In press",
+      "table_of_contents": "1 Phonology 2 Nouns 3 Verbs 4 Iṭaiccols 5 Uriccols 6 Conclusion",
+      "notes": "Contents list is followed by a separate line 'In press', placed in abstract."
+    },
+    {
+      "index_number": "205",
+      "heading_above": "",
+      "title": "The Language of Tamil inscriptions",
+      "language_marker": "",
+      "author": "Shanmugam, S.V",
+      "degree": "PhD",
+      "year": "1969",
+      "university_code": "A",
+      "pages": "478",
+      "abstract": "Published. 1970 Annamali University ‘The Language of Tamil Inscriptions 1250—1350 A.D’",
+      "table_of_contents": "Bibliography, etc. Introduction. 1 Phonemics 2 Sandhi 3 Noun 4 Verbs 5 Appellative verbs 6 Clitics 7 External sandhi 8 Syntax. Appendix: List of inscriptions taken for the study",
+      "notes": "The last two digits of the year 1969 are broken type (read as 69). 'Annamali' is as printed. Contents list is followed by a publication note, placed in abstract."
+    },
+    {
+      "index_number": "206",
+      "heading_above": "",
+      "title": "The Language of the Tamil inscriptions (1050-1250 A.D)",
+      "language_marker": "",
+      "author": "Baghirathi, S",
+      "degree": "MLitt",
+      "year": "1961",
+      "university_code": "A",
+      "pages": "442 + 289",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology: Phonemics, Phonetic peculiarities. Morphology: Cases, Pronouns, Numerals, Animals and ornaments, Verbs. Appendix: Tax names, Personal names, Place names, Technical terms Part II Appendix",
+      "notes": "Contents list has a 'Part II' but no 'Part I' label."
+    },
+    {
+      "index_number": "207",
+      "heading_above": "",
+      "title": "The Language of Tirumālai",
+      "language_marker": "",
+      "author": "Ramasami",
+      "degree": "MA",
+      "year": "1964",
+      "university_code": "A",
+      "pages": "161 + 64 + 49 + 59",
+      "abstract": "",
+      "table_of_contents": "Subject index. Phonology. Morphology: On nouns, On verbs. Appendix: Abbreviations, Index verborum. Amalaṉātippirāṉ. Kaṇṇiṉuṭ ciṟuttāmpu. Tiruvāciriyam",
+      "notes": ""
+    }
+  ]
+}

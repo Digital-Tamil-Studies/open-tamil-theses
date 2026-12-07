@@ -1,0 +1,77 @@
+{
+  "pdf_page": 63,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "54",
+  "entries": [
+    {
+      "index_number": "279",
+      "heading_above": "",
+      "title": "Caṅka ilakkiyattil malarkaḷ",
+      "language_marker": "T",
+      "author": "Tanammal, L",
+      "degree": "MA",
+      "year": "1967",
+      "university_code": "K",
+      "pages": "13 + 182 + 34",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai 1 Caṅka ilakkiyattil malarkaḷ: Pūkkaḷiṉ viḷakkam, Viḷakkam aṟiya iyalāta pūkkaḷ 2 Caṅka ilakkiya malarkaḷum makkaḷ vāḻvum: Makkaḷ vāḻvil, Aka vāḻvil, Araciyalil, Camaya nilaiyil, Uṇavāka malarkaḷ 3 Uvamai yāṭciyil malarkaḷ: Uvamaiyum ataṉ vakaiyum, Iyaṟkaikkāṭcikaḷil malarkaḷ, Teyvak kāṭcikaḷ, Makkaḷ varuṇaṉaikaḷ Akṟiṇai varuṇaṉaikaḷ 4 Ilakkiyac ciṟappukku malarkaḷ 5 Piṟcērkkai 6 Malarkaḷiṉ tiṟam 7 Malarkaḷil kālam 8 Paṭṭiyal 9 Tuṇai nūlkaḷ",
+      "notes": "In the author line 'Tanammal, L MA 1967 K' the L is the author's initial and K the university code. 'viḷakkam' in item 1 is split across a line break as 'viḷa / kkam' with no hyphen; joined here."
+    },
+    {
+      "index_number": "280",
+      "heading_above": "",
+      "title": "Caṅka ilakkiyattil Paraṇar",
+      "language_marker": "T",
+      "author": "Kasirajan, R",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "123",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Paraṇar yār 3 Paraṇariṉ kaivaṇṇam 4 Paraṇar kāṭṭum paṇṭait tamiḻar vāḻviyal 5 Paraṇar kāṭṭum paṇṭait tamiḻaka varalāṟu 6 Tuṇai niṉṟa nūlkaḷ",
+      "notes": ""
+    },
+    {
+      "index_number": "281",
+      "heading_above": "",
+      "title": "Caṅka ilakkiyattil pāṭāṇ tiṇai",
+      "language_marker": "T",
+      "author": "Jeyaraman, N",
+      "degree": "PhD",
+      "year": "1972",
+      "university_code": "Mi",
+      "pages": "265",
+      "abstract": "Published. 1975 Meenatchi puthaka nilayam, Madurai",
+      "table_of_contents": "1 Pāṭāṇ tiṇai 2 Ilakkaṇattuḷ pāṭāṇ 3 Caṅka ilakkiyattuḷ pāṭāṇ 4 Piṟa molikaḷil pāṭaṇ 5 Pāṭāṇ tuṟaikaḷ 6 Akattiṇaip pāṭāṇ 7 Pōrttiṇaip pāṭāṇ 8 Tēvapāṭāṉ 9 Pāṭāṇum vīranilaik kālamum 10 Piṟcērkkai",
+      "notes": "The annotation is a contents list followed by a publication note; the publication note is in abstract. Macrons in this entry are worn. In item 4 'molikaḷil' shows no underline on the l and 'pāṭaṇ' no macron on the second a; item 8 is printed 'Tēvapāṭāṉ' with an underlined n (ṉ) where the other items have ṇ. 'Pōrttiṇaip' is damaged (the r is faint)."
+    },
+    {
+      "index_number": "282",
+      "heading_above": "",
+      "title": "Caṅka ilakkiyattil poruḷātāram",
+      "language_marker": "T",
+      "author": "Leah Gracelin Paulina, K",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "K",
+      "pages": "1 + 189",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai 1 Caṅka ilakkiyattil uṟpatti 2 Vāṇipam 3 Caṅka ilakkiyam kūṟum nukarvum atu kāṭṭum vāḻkkait tiṟamum. Tuṇai nūlkaḷ",
+      "notes": "In the author line 'Leah Gracelin Paulina, K MA 1974 K 1+189' the first K is the author's initial and the second the university code. The first figure of the page count ('1') is faint."
+    },
+    {
+      "index_number": "283",
+      "heading_above": "",
+      "title": "Caṅka ilakkiyattil tāy",
+      "language_marker": "T",
+      "author": "Kandasamy, S",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "59",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Akattiṇaiyil nāṭakap paṇpu 3 Akattiṇaiyil tāy 4 Naṟṟāyum cevilit tāyum 5 Tāyuḷḷam 6 Tāy peṟum paṅku 7 Puṟap pāṭalkaḷil tāy 8 Muṭivurai",
+      "notes": "The contents list is printed at the top of the next page. In item 3 'Akattiṇaiyil' is split across a line break as 'Akatti / ṇaiyil' with no hyphen; joined here."
+    }
+  ]
+}

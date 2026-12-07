@@ -1,0 +1,63 @@
+{
+  "pdf_page": 21,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "12",
+  "entries": [
+    {
+      "index_number": "58",
+      "heading_above": "GRAMMAR",
+      "title": "Accac cuvai ōr āyvu",
+      "language_marker": "T",
+      "author": "Manickam, V",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "61",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Caṅka ilakkiyaṅkaḷil accac cuvai 3 Iraṭṭaik kāppiyaṅkaḷil accac cuvai 4 Paktip paṉuvaḷil accac cuvai 5 Piṟa ilakkiyaṅkaḷil accac cuvai 6 Paraṇiyil accac cuvai 7 Piṟkālak kavitaiyil accac cuvai 8 Putiṉac ciṟukataikaḷil accac cuvai 9 Muṭivurai",
+      "notes": "In item 2 the word is printed with a gap (\"ilakki yaṅkaḷil\"); joined here. In item 3 the print looks like \"kāppiyanikaḷil\" (damaged ṅ); read as kāppiyaṅkaḷil. Diacritics in this list are faint in places."
+    },
+    {
+      "index_number": "59",
+      "heading_above": "",
+      "title": "A Comparative study of Tolkāppiyam uvamaviyal and Taṇṭiyalaṅkāram uvamai aṇi",
+      "language_marker": "",
+      "author": "Nataraja Sarma",
+      "degree": "MA",
+      "year": "1963",
+      "university_code": "K",
+      "pages": "3 + 55 + 8",
+      "abstract": "Published. Jayakumari stores, Nagercoil",
+      "table_of_contents": "1 Introduction 2 Simile or uvamai in general 3 Simile according to Tolkāppiyar 4 Is Taṇṭiyalaṅkāram a translation 5 Simile according to Taṇṭiyalaṅkāram 6 Comparison 7 Observation 8 Conclusion. Charts. Bibliograpy",
+      "notes": "The last figure of the page count (8) is faintly printed. \"Bibliograpy\" is printed so. In the contents the ṇ of Taṇṭiyalaṅkāram is damaged in both occurrences; read from the title."
+    },
+    {
+      "index_number": "60",
+      "heading_above": "",
+      "title": "A Critical study of Tolkāppiyam (Eḻuttu and Col) and Naṉṉūl with linguistic perspective (2Volumes)",
+      "language_marker": "",
+      "author": "Subramanian, S",
+      "degree": "PhD",
+      "year": "1957",
+      "university_code": "Ms",
+      "pages": "21 + 31 + 31 + 620; 580",
+      "abstract": "",
+      "table_of_contents": "Preface, Bibliography, etc. 1 Introduction 2 Division and distribution 3 Phonemics 4 Secondary phonemes 5 Accent 6 Morphophonemics 7 Pataviyal of Naṉṉūl 8 Phonetics 9 Assimilation, morphophonemic changes 10 syntax 11Compounds 12 Morphology: Noun, Verb, Clitics 13 Word and semantics. Index: Tolkāppiyam eḻuthu and col and naṉṉūl",
+      "notes": "Third digit of the year is broken; read as 1957, could be 1967. The mark under the l of Eḻuttu / eḻuthu is small and could be a dot (ḷ) rather than an underline (ḻ). \"(2Volumes)\" and \"11Compounds\" are printed without a space."
+    },
+    {
+      "index_number": "61",
+      "heading_above": "",
+      "title": "A Descriptive study of Tamil",
+      "language_marker": "",
+      "author": "Shanmugam pillai, M",
+      "degree": "PhD",
+      "year": "1967",
+      "university_code": "A",
+      "pages": "277",
+      "abstract": "",
+      "table_of_contents": "1 Phonology 2 Morphophonemics 3 Categories 4 Nouns 5 Verbs 6 Adjectives 7 Adverbs 8 Enclitics 9 Syntax Appendix. Tamil dialect studies bibliograpy. A text book of spoken Tamil",
+      "notes": "Entry continues at the top of the next page (from \"Appendix.\"). \"bibliograpy\" is printed so."
+    }
+  ]
+}

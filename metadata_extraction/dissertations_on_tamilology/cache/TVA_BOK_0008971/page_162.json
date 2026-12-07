@@ -1,0 +1,63 @@
+{
+  "pdf_page": 162,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "153",
+  "entries": [
+    {
+      "index_number": "798",
+      "heading_above": "",
+      "title": "Iḷacai Patiṟṟuppattantāti",
+      "language_marker": "",
+      "author": "Thangammal, C",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "74",
+      "abstract": "Introduction. Author. The holy place Iḷacai. References. Parallels. Customs and manners, Similes and metaphors. Prosody. Literary beauties. Bibliography",
+      "table_of_contents": "",
+      "notes": "No language letter is printed after the title, though the title is Tamil. The comma after 'manners' is as printed."
+    },
+    {
+      "index_number": "799",
+      "heading_above": "",
+      "title": "Irācarāca cōḻaṉ ulā",
+      "language_marker": "",
+      "author": "Sathakathulla, S",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "A",
+      "pages": "184",
+      "abstract": "Introduction. Origin and development of ulā literature. The author. Substance. The family of cola and Racaraca. Colan, the second. Historical references. Culture and civilization of the Tamils as found in the ulā. Mythological references. Simile. Meṭaphor. Literary and religious references. Prosody. Poetic beauties. Internal and external references. Conclusion. Subject index. Bibliography",
+      "table_of_contents": "",
+      "notes": "No language letter is printed after the title, though the title is Tamil. The mark under l in 'cōḻaṉ' is faint but flat (bar), read as ḻ. 'Meṭaphor' is printed with a dot under the t; 'cola', 'Racaraca' and 'Colan' are printed without diacritics. 'Biblio-graphy' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "800",
+      "heading_above": "",
+      "title": "Iraṇṭām tiruvantāti",
+      "language_marker": "",
+      "author": "Venkataraman, K",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "78+5",
+      "abstract": "Introduction. The author of iraṇtām tiruvantāti. The tenets of Vainavam. Puranic legends, Mythological references. Literary beauties. Bibliography. Appendix",
+      "table_of_contents": "",
+      "notes": "No language letter is printed after the title, though the title is Tamil. In the abstract 'iraṇtām' is printed with a plain t (the title has ṭ). 'refe-rences' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "801",
+      "heading_above": "",
+      "title": "Iraṭṭaiyar nūlkaḷ oru tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "Boothalingom, S",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "K",
+      "pages": "7+134+11",
+      "abstract": "",
+      "table_of_contents": "Tōṟṟuvāy 1 Iraṭṭaiyar aṟimukam 2 Iraṭṭaiyar kālam 3 Ākkiya nūlkaḷ 4 Kaiyāṇṭa yāppukkaḷ 5 Payaṇam ceyta ūrkaḷ 6 Civaperumāṉ varuṇaṉai 7 Iraṭṭaiyarum caiva camayamum 8 Iraṭṭaiyar pāṭalil aṇikaḷ 9 Iraṭṭaiyarum kāḷamēkamum. Iṟuvāy. Tuṇaipurinta nūlkaḷ",
+      "notes": "'Iraṭṭai-yarum' in item 9 is hyphenated across a line break and joined. 'ūrkaḷ' and 'pāṭalil' are printed with plain r and l."
+    }
+  ]
+}

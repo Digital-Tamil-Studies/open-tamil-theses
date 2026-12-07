@@ -1,0 +1,63 @@
+{
+  "pdf_page": 202,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "193",
+  "entries": [
+    {
+      "index_number": "1008",
+      "heading_above": "",
+      "title": "Nāṭakak kalaiyiṉ tōṟṟamum vaḷarcciyum",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "106",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Nāṭakat tōṟṟam 3 Paḻaṅkālam 4 Iṭaik kālam 5 Piṟkālam 6 Ikkālam 7 Muṭivurai",
+      "notes": "No author and no year printed. The mark under l in 'Paḻaṅkālam' is a short bar (read as ḻ). A handwritten underline and mark under the title are ignored."
+    },
+    {
+      "index_number": "1009",
+      "heading_above": "",
+      "title": "Nāvaliyūr cōmacuntarap pulavariṉ ākkaṅkaḷ paṟṟiya matippīṭu",
+      "language_marker": "T",
+      "author": "Kalaiyarasi Venthanar",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "SL",
+      "pages": "274",
+      "abstract": "",
+      "table_of_contents": "1 Camaya campantamāṉa pāṭalkaḷ: Talaṅkaḷiṉ atippataiyil eḻunta pāṭalkaḷ. Pirāttaṉaip pāṭalkaḷ, Caiva cittāntattai viḷakkum paṭalkaḷ. 2 Oḻukkattaiyum Cukātārattaiyum valiyuṟuttum pāṭalkaḷ. Tantaiyār patiṟṟuppattu, Cukātārak kummi 3 Tēciyap pāṭalkaḷ: Nāṭu paṟṟiya pāṭalkaḷ, moḻipaṟṟiya pāṭalkaḷ, Nāṭṭiṉ poruḷātāra vaḷam vēṇṭm pāṭalkaḷ 4 Kuḻantaip pāṭalkaḷ. Taṉip pāṭalkaḷ, Kataip pātalkaḷ. Muṭivurai. Ivvāyvukkup payaṉ paṭuttap paṭṭa nūlkaḷ",
+      "notes": "'atip-pataiyil' and 'Cukātāra-ttaiyum' are hyphenated across line breaks and joined. The marks under l in 'eḻunta', 'Oḻukkattaiyum' and 'Kuḻantaip' are short bars (read as ḻ); the mark in 'moḻipaṟṟiya' is a small hook, read as ḻ. As printed: 'atippataiyil' (plain t), 'paṭalkaḷ' (short a, after 'viḷakkum'), 'valiyuṟuttum' (plain l), 'vēṇṭm', 'pātalkaḷ' (plain t, after 'Kataip'). Author printed without a comma."
+    },
+    {
+      "index_number": "1010",
+      "heading_above": "",
+      "title": "Neñcil oru muḷ ōr āyvu",
+      "language_marker": "T",
+      "author": "Shajahan, V.M",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "Tiṟaṉāyvu. Putiṉa amaippu. Mīntar paṭaippu- Vāḻkkai aṟanūl. Puraṭcip paṭaippu. Āciriyariṉ taṉit taṉmai. Oru putiya nōkku",
+      "table_of_contents": "",
+      "notes": "'Vāḻk-kai' is hyphenated across a line break and joined; the mark under its l is broken and too faint to tell dot from bar (best reading ḻ). 'paṭaippu-' is printed with a hyphen before capital 'Vāḻkkai'; kept as printed. The vowel in 'Mīntar' is faint and broken (best reading ī, could be i); n is plain."
+    },
+    {
+      "index_number": "1011",
+      "heading_above": "",
+      "title": "Nīla patmanāpaṉiṉ paḷḷikoṇṭa puram Talai muṟaikaḷ",
+      "language_marker": "T",
+      "author": "Lakshmi Narayanan, P",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "89+17",
+      "abstract": "Muṉṉurai, Āciriyar aṟimukam. Kataic curukkam. Kataik karuvum amaippum. Pāttiraṅkaḷiṉ paṇpu nalaṅkaḷ. Pāttirap paṭaippu. Putiṉa uttikaḷ. Piṉṉaṇi. Naṭaic ciṟappu. Camutāya nōkkam. Oppīṭṭāyvu. Muṭivurai. Piṉṉiṇaippu",
+      "table_of_contents": "",
+      "notes": "The i in 'Nīla' has a short flat top mark rather than a round dot; read as ī, but doubtful (could be 'Nila'). 'nalaṅ-kaḷ' and 'Muṭi-vurai' are hyphenated across line breaks and joined. A comma follows 'Muṉṉurai' as printed. The '13' at the foot of the page is a printer's signature mark, ignored."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "pdf_page": 100,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "91",
+  "entries": [
+    {
+      "index_number": "470",
+      "heading_above": "",
+      "title": "A new approach to Tiruvacagam",
+      "language_marker": "",
+      "author": "Ratna R. Chelliah",
+      "degree": "MLitt",
+      "year": "1947",
+      "university_code": "A",
+      "pages": "196",
+      "abstract": "Published. 1951 Annamalai University",
+      "table_of_contents": "1 Great poetry and Tiruvacagam 2 Essence of poetry in Tiruvacagam 3 The poetry of adoration 4 The Poetry of experience 5 Lyrical poetry in Tiruvasagam 6 The poetry of love 7 The mystical element of Thiruvacagam 8 The advaithic experience as poetry",
+      "notes": "The spellings 'Tiruvacagam', 'Tiruvasagam' and 'Thiruvacagam' all occur in print. The annotation has a contents list followed by a publication note; the publication note is in abstract."
+    },
+    {
+      "index_number": "471",
+      "heading_above": "",
+      "title": "Āṇṭāḷ pāṭalkaḷ",
+      "language_marker": "T",
+      "author": "Mukkan, S",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "56",
+      "abstract": "",
+      "table_of_contents": "1 Pakti ilakkiyaṅkaḷ 2 Tiruppāvai 3 Tiruppāvaiyum tiru vempāvaiyum 4 Nācciyār tirumoḻi 5 Kaṟpaṉaic ciṟappu 6 Collōviyaṅkaḷ 7 Iyaṟkai puṉaivu 8 Aṇi nalaṉkaḷ 9 Muṭivurai",
+      "notes": ""
+    },
+    {
+      "index_number": "472",
+      "heading_above": "",
+      "title": "Aṇṭāḷ pāṭal tiṟaṉ",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "63",
+      "abstract": "",
+      "table_of_contents": "1 Kālamum varalāṟum 2 Naṭaiyum collāṭciyum 3 Akattuṟai viḷakkam 4 Uvamai nayam 5 Iyaṟkaip puṉainturai 6 Caṅkat tamiḻ mālai 7 Tattuva viḷakkam",
+      "notes": "The initial A of the title is printed without a macron here (entry 471 has 'Āṇṭāḷ'); copied as printed."
+    },
+    {
+      "index_number": "473",
+      "heading_above": "",
+      "title": "Appar tēvāra āyvu",
+      "language_marker": "T",
+      "author": "Parimanam, A.M",
+      "degree": "PhD",
+      "year": "1974",
+      "university_code": "Mi",
+      "pages": "275",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Appar kālac cūḻal 3 Appar varalāṟṟut tiṟaṉ 4 Appariṉ toṇṭu neṟi 5 Apparum camaṇa camayamum 6 Tayā mūla taṉmam 7 Appar tēvāratṭil caiva cāttirak kūṟukaḷ 8 Camaya vāḻviyal 9 Patikat tamiḻ marapu 10 Akattuṟaip pāṭalkaḷ 11 Appariṉ pulamai 12 Muṭivurai",
+      "notes": "'tēvāratṭil' appears to be printed with an under-dot on the second t (expected tēvārattil); doubtful, copied as read."
+    }
+  ]
+}

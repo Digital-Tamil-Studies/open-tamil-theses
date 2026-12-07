@@ -1,0 +1,77 @@
+{
+  "pdf_page": 53,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "44",
+  "entries": [
+    {
+      "index_number": "231",
+      "heading_above": "",
+      "title": "Information theory and selective variation in the vowel consonant sequence of Tamil and English",
+      "language_marker": "",
+      "author": "Sam Daniel, P",
+      "degree": "MA",
+      "year": "1968",
+      "university_code": "A",
+      "pages": "88",
+      "abstract": "",
+      "table_of_contents": "1 Introduction 2 Selective variation in the vowel consonant sequence of Tamil and English 3 Language and communication 4 Some statistics of Tamil and English. Appendix. Bibliography",
+      "notes": ""
+    },
+    {
+      "index_number": "232",
+      "heading_above": "",
+      "title": "Phonological study of Tamilian English",
+      "language_marker": "",
+      "author": "Subramanian, A",
+      "degree": "MA",
+      "year": "1964",
+      "university_code": "A",
+      "pages": "223",
+      "abstract": "",
+      "table_of_contents": "1 Introduction 2 Phonology 3 Correspondences: Vowels 4 Vowel clusters 5 Consonants 6 Consonant clusters. Appendix",
+      "notes": "The author line reads 'Subramanian, A MA 1964 A 223': the first A is the author's initial, the second the university code."
+    },
+    {
+      "index_number": "233",
+      "heading_above": "",
+      "title": "Some bilingual observations with special reference to Tamil English contact situation",
+      "language_marker": "",
+      "author": "Kothandaraman, R",
+      "degree": "MA",
+      "year": "1968",
+      "university_code": "A",
+      "pages": "77",
+      "abstract": "",
+      "table_of_contents": "1 Introduction 2 Bilingual description 3 Phonic interference 4 Lexical interference. Appendix. Bibliography",
+      "notes": ""
+    },
+    {
+      "index_number": "234",
+      "heading_above": "",
+      "title": "Some typological observations on Tamil Bengali English and Burmese",
+      "language_marker": "",
+      "author": "Balakrishnan, R",
+      "degree": "MA",
+      "year": "1968",
+      "university_code": "A",
+      "pages": "67",
+      "abstract": "",
+      "table_of_contents": "Introduction. Methods of typology. Basis of typology. Uses of typology. Phonology. Morphology. Conclusion. Appendix",
+      "notes": ""
+    },
+    {
+      "index_number": "235",
+      "heading_above": "TEACHING",
+      "title": "Some problems in teaching Tamil",
+      "language_marker": "",
+      "author": "Narayanan, V",
+      "degree": "MA",
+      "year": "1968",
+      "university_code": "A",
+      "pages": "86",
+      "abstract": "",
+      "table_of_contents": "1 The meaning of pōṭu. Appendix. 2 Adverbial participles 3 Infinitives 4 Preparation of food. Appendix",
+      "notes": "The contents list is printed at the top of the next page."
+    }
+  ]
+}

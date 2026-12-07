@@ -1,0 +1,63 @@
+{
+  "pdf_page": 141,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "132",
+  "entries": [
+    {
+      "index_number": "682",
+      "heading_above": "",
+      "title": "Kamparāmāyaṇam—Cuntara kāṇṭam: Akkakumaraṉ vataip paṭalam, Pācap paṭalam, Piṇiviṭṭup paṭalam",
+      "language_marker": "T",
+      "author": "Pattabhiraman, T",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "92 + 12",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Kampaṉ varalāṟu, kālam, perumai. Cuntara kāṇṭattiṉ amaippum ciṟappum. Kataic curukkamum poruṭ pākupāṭum. Pāṭalaṅkaḷiṉ iyaipu. Pāttira ārāycci. Uvamai mutaliya kūṟukaḷ. Yāppamaippu. Muṭivurai. Piṉṉiṇaippu",
+      "notes": "'Akkaku-maraṉ' is hyphenated across a line break and joined ('Akkakumaraṉ'). 'Pāṭalaṅkaḷiṉ' is printed with ā, as transcribed. The P of 'Pattabhiraman' has a stray dot-like speck beneath it, ignored."
+    },
+    {
+      "index_number": "683",
+      "heading_above": "",
+      "title": "Kamparāmāyaṇam—Cuntarakāṇṭam: Ilaṅkai eriyūṭṭup paṭalam, Tiruvaṭi toḻuta paṭalam; Yutta kāṇṭam: Kaṭalkāṇ paṭalam, Irāvaṇaṉ mantirap paṭalam",
+      "language_marker": "T",
+      "author": "Palani, K",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "3 + 77",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Āyvukkuriya kāṇṭap pakuṭikaḷiṉ amaippum ciṟappum. Paṭalaṅkaḷiṉ kataic curukkamum pākupāṭum. Paṭalaṅkaḷiṉ iyaipu. Pāttiraṅkaḷ. Yāppamaiti",
+      "notes": "'eriyū-ṭṭup' is hyphenated across a line break and joined. The mark under the l of 'toḻuta' is a short bar (read as ḻ). 'pakuṭikaḷiṉ' is as printed."
+    },
+    {
+      "index_number": "684",
+      "heading_above": "",
+      "title": "Kamparāmāyaṇam—Yutta kāṇṭam: Iraṇiyaṉ vataip paṭalam",
+      "language_marker": "T",
+      "author": "Amirtalingom, S",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "132 + 14",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Kampar. Kāṇṭamum paṭalamum. Paṭala iyaipu. Iraṇiyaṉ. Tirumāl. Pirakalātaṉ. Aṇinalaṉ. Yāppamaiti. Camayap poruṇmai. Muṭippurai. Piṟcērkkai",
+      "notes": "'Amirtalingom' is as printed. 'Piṟ-cērkkai' is hyphenated across a line break and joined. 'Pirakalātaṉ' (plain r) and 'Aṇinalaṉ' are as printed."
+    },
+    {
+      "index_number": "685",
+      "heading_above": "",
+      "title": "Kamparāmāyaṇam—Yutta kaṇṭam: Viṭaṇaṉ aṭaik kalap paṭalam, Ilaṅkai vēḷvip paṭalam",
+      "language_marker": "T",
+      "author": "Balasundaram",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "91 + 7",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Kampar varalāṟu, kālam, perumai. Yutta kāṇṭattiṉ amaippum ciṟappum. Kataic curukkamum pāku pāṭum, Iyaipu muṟai. Pāttirap paṭaippu. Uvamaikaḷ. Piṟa aṇikaḷ. Col nayam poruḷ nayam. Yāppu amaippu. Piṟa ciṟappukkaḷ Muṭivurai. Piṟcērkkai",
+      "notes": "In the title 'kaṇṭam' is printed without a macron, 'Viṭaṇaṉ' with a short i, and 'kalap' with a plain l, as transcribed. 'aṭaik' ends a line and 'kalap' begins the next with no hyphen; joined with a space. Likewise 'pāku' ends a line and 'pāṭum,' begins the next; joined with a space. No initial is printed after the author's name. No full stop after 'ciṟappukkaḷ', as printed."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "pdf_page": 167,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "158",
+  "entries": [
+    {
+      "index_number": "824",
+      "heading_above": "",
+      "title": "Mārivāyil",
+      "language_marker": "T",
+      "author": "Ramanathan, R",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "110 + 13",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Āciriyariṉ vāḻkkaik kuṟippukkaḷ. Mārivāyiliṉ taṉic ciṟappu. Āciriyariṉ pulamai. Ilakkiya nayaṅkaḷ. Aṇinalaṅkaḷ. Yāppamaivu. Muṭivurai. Piṉṉiṇaippu",
+      "notes": "'Mārivā-yiliṉ' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "825",
+      "heading_above": "",
+      "title": "Marutūr antāti",
+      "language_marker": "T",
+      "author": "Kanakarajan, D",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "57",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Āciriyar varalāṟu. Poruṭ pākupāṭu. Pulamaittiṟaṉ. Ilakkiya nayam. Moḻiyiyaṟ karuttukkaḷ. Piṟa ceytikaḷ. Tiṟaṉāyvup pārvai",
+      "notes": "'Pula-maittiṟaṉ' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "826",
+      "heading_above": "",
+      "title": "Maturaic cokkanātar tamiḻ viṭu tūtu",
+      "language_marker": "T",
+      "author": "Devadasan, K",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "83 + 16",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Nūliṉ toṉmaiyum tūtu ilakkaṇamum. Āciriyar varalāṟum kālamum. Poruṭ pākupāṭu. Purāṇak kaṭaikaḷ. Muṭivurai. Piṉṉiṇaippu",
+      "notes": "In 'kālamum' the ā is broken in print (only its macron and a speck remain between k and l); read as ā."
+    },
+    {
+      "index_number": "827",
+      "heading_above": "",
+      "title": "Maturaic cokkanātar tamiḻ viṭu tūtu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1969",
+      "university_code": "Mi",
+      "pages": "106",
+      "abstract": "",
+      "table_of_contents": "1 Tōṟṟuvāy 2 Ciṟṟilakkiyaṅkaḷum tūtum 3 Nūlāciriyariṉ varalāṟum kālamum 4 Tamiḻ viṭu tūtu. Potu nōkku, tiraṇṭa karuttu 5 Āciriyarum tamiḻum 6 Camayap paṟṟu 7 Ilakkiya nayam 8 Piṟa ilakkiyak kūṟukaḷ 9 Iṟuvāy",
+      "notes": "The mark under l in 'tamiḻum' (item 5) is small and faint; read as a bar (ḻ). 'tiraṇṭa' (plain r) is as printed."
+    },
+    {
+      "index_number": "828",
+      "heading_above": "",
+      "title": "Maturaic cokkanātar ulā",
+      "language_marker": "",
+      "author": "Agoram, T",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "A",
+      "pages": "235",
+      "abstract": "",
+      "table_of_contents": "Introduction. The greatness of maturai and Cokkanītar. Author of the book. Substance of the book References. Mythological, religious, historical and social. Literary beauty. Figures of speech. Poetics. Prosody. Contribution of the author. Parallel references. Conclusion. Appendix: Subject index. Bibliography",
+      "notes": "Contents list continues at the top of the next page (printed page 159); merged here. 'Contri-bution' is hyphenated across a line break and joined. No language letter is printed after the title, though the title is Tamil. 'Cokkanītar' is as it appears in print (the vowel looks like ī, possibly a damaged ā). No full stop is printed after 'book'; lower-case 'maturai' is as printed."
+    }
+  ]
+}

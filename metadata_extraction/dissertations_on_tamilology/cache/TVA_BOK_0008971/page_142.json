@@ -1,0 +1,63 @@
+{
+  "pdf_page": 142,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "133",
+  "entries": [
+    {
+      "index_number": "686",
+      "heading_above": "",
+      "title": "Kamparāmāyaṇam—Yutta kāṇṭam: Varuṇaṉai vali vēṇṭu paṭalam, Cētupantaṉap paṭalam, Oṟṟuk kēḷvip paṭalam",
+      "language_marker": "T",
+      "author": "Rajam, M",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "64",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Kampar varalāṟu, kālam, perumai. Kāṇṭattiṉ amaippum ciṟappum. Paṭalattiṉ kataic curukkamum poruṭ pākupāṭum. Paṭalaṅkaḷiṉ iyaipu. Pāttira oppumai. Aṇikaḷum nayaṅkaḷum. Iyaṟkai varuṇaṉai. Yāppamaiti. Piṟa ciṟappukkaḷ. Muṭivurai. Piṉṉiṇaippu",
+      "notes": "'vali' shows no visible mark under the l at high zoom; transcribed as plain l. 'Kāṇṭa-ttiṉ' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "687",
+      "heading_above": "",
+      "title": "Kamparāmāyaṇam—Yutta kāṇṭam: Ilaṇkai kāṇ paṭalam, Irāvaṇaṉ vāṉarat tāṉaikāṇ paṭalam, Aṇi vakuppup paṭalam",
+      "language_marker": "T",
+      "author": "Thangamani, N",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "80 + 8",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Kampar varalāṟu, kālam, paṇpāṭu. Kāṇṭattiṉ amaippum ciṟappum. Kataic curukkamum pāku pāṭum, Paṭalaṅkaḷiṉ iyaipu muṟai. Pāttira ārāycci. Uvamai mutaliya pulamaic kūṟukaḷ. Yāppamaippu. Piṟa ciṟappukkaḷ. Muṭivurai. Piṟcērkkai",
+      "notes": "'Ilaṇkai' is printed with ṇ (dot under n), not ṅ, as transcribed. 'Kāṇṭa-ttiṉ' is hyphenated across a line break and joined. 'pāku' ends a line and 'pāṭum,' begins the next with no hyphen; joined with a space."
+    },
+    {
+      "index_number": "688",
+      "heading_above": "",
+      "title": "Kamparāmāyaṇam—Yutta kāṇṭam: Mutaṟ pōrpuri paṭalam",
+      "language_marker": "T",
+      "author": "Tirugnana Sambandhan, T",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "3 + 137 + 8",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Kāṇṭattiṉ amaippum ciṟappum. Kataic curukkamum poruṭ pākupāṭum. Muṉpaṭala iyaipu. Pāttira ārāycci. Pāttira oppumai ārāycci. Aṇikaḷ. Yāppu neṟi. Kampaṉ kāṭṭum puṟa neṟi. Piṟa ciṟappukkaḷ. Piṟcērkkai",
+      "notes": "In 'Kāṇṭattiṉ' the ā is faint (looks like ī); read as ā. 'pōrpuri' is printed with plain r, as transcribed."
+    },
+    {
+      "index_number": "689",
+      "heading_above": "",
+      "title": "Kamparāmāyaṇam—Yutta kāṇṭam: Kumpakaruṇaṉ vataip paṭalam",
+      "language_marker": "T",
+      "author": "Arjunan, A",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "75 + 13",
+      "abstract": "",
+      "table_of_contents": "Tōṟṟuvāy. Kampar. Yutta kāṇṭam amaippum ciṟappum. Kumpa karuṇaṉ vataip paṭalam- Pāttira ārāycci. Kavittiṟaṉ. Muṭivurai. Piṟcērkkai",
+      "notes": "'paṭalam-' is followed by a hyphen-like mark instead of a full stop, copied as printed. 'Kumpa karuṇaṉ' is printed as two words in the contents. 'Kavit-tiṟaṉ' is hyphenated across a line break and joined."
+    }
+  ]
+}

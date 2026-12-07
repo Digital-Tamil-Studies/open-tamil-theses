@@ -1,0 +1,63 @@
+{
+  "pdf_page": 72,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "63",
+  "entries": [
+    {
+      "index_number": "326",
+      "heading_above": "",
+      "title": "Kaviñar kallāṭaṉār",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "57",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "327",
+      "heading_above": "",
+      "title": "Kayamaṉār",
+      "language_marker": "",
+      "author": "Pichaippillai.",
+      "degree": "MA",
+      "year": "1968",
+      "university_code": "A",
+      "pages": "151",
+      "abstract": "",
+      "table_of_contents": "Introduction. The author. Substance of the poems. The civilization of the Tamils in the Cankam age. Internal and external references. The chieftains Titiyaṉ and Aṉṉi. Concept of pālai. Similes. Uḷḷuṟai and iṟaicci. Prosody. Literary beauties. Conclusion. Appendix: Subject index. Bibliography. Tamil text of the poems, Variant readings",
+      "notes": "The author is printed 'Pichaippillai.' with a full stop and no initial."
+    },
+    {
+      "index_number": "328",
+      "heading_above": "",
+      "title": "Kayamaṉār",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "52",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Pālaik kāṭci 3 Nuṇmāṇ nuḻaipulam 4 Camutāyam 5 Uḷaviyaṟ kāṭcikaḷ 6 Ilakkiya nalam 7 Muṭivurai",
+      "notes": ""
+    },
+    {
+      "index_number": "329",
+      "heading_above": "",
+      "title": "Kōvūr kiḻār",
+      "language_marker": "",
+      "author": "Meykandan, C",
+      "degree": "MA",
+      "year": "1968",
+      "university_code": "A",
+      "pages": "150",
+      "abstract": "",
+      "table_of_contents": "Introduction. The poet kōvūrkiḻār, a critical study. The substance of the poems. The references in the poems. The culture and civilization of the ancient Tamilans as revealed in the poems. The similes and metaphors. The literary beauties. Tiṇai and turai. Conclusion. Appendix: Internal and external references, Subject index, Text of the poems",
+      "notes": "'Tamilans' is the book's spelling."
+    }
+  ]
+}

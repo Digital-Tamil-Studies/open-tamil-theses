@@ -1,0 +1,77 @@
+{
+  "pdf_page": 154,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "145",
+  "entries": [
+    {
+      "index_number": "754",
+      "heading_above": "",
+      "title": "Tamiḻar nāṭṭup pātalkaḷ oru tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "Subbulakshmi, M",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "57",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Nāṭṭuppāṭaliṉ tōṟṟamum vaḷarcciyum 3 Kātalum kātal uṟavukaḷum 4 Tirumaṇamum caṭaṅkukaḷum 5 Kuṭumpa vāḻvu-ciṟappum cikkalum 6 Uḻavum toḻilum 7 Tālāṭṭu 8 Oppāri 9 Nāṭṭuppāṭal moḻi naṭai amaippu, ilakkiyat tiraṉ 10 Muṭivurai",
+      "notes": "'pātalkaḷ' in the title is printed with a plain t (no dot), as transcribed. 'caṭaṅ-kukaḷum' is hyphenated across a line break and joined. 'vāḻvu-ciṟappum' has a hyphen mid-line, kept. 'tiraṉ' is printed with a plain r, as transcribed. The last digit of '1971' is slightly malformed but reads as 1."
+    },
+    {
+      "index_number": "755",
+      "heading_above": "",
+      "title": "Tamiḻil paḻamoḻikaḷ",
+      "language_marker": "T",
+      "author": "Kumarasamy, M. C",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "50",
+      "abstract": "",
+      "table_of_contents": "1 Tōṟṟuvāy 2 Piṟa nāṭukaḷil paḻamoḻikaḷ 3 Tamiḻil paḻamoḻiyiṉ toṉmai 4 Tamiḻilakkiyaṅkaḷil paḻamoḻikaḷ 5 Paḻamoḻi nūlkaḷ 6 Amaippum pākupāṭum 7 Paḻamoḻiyum paṇpāṭum 8 Paḻamoḻikalum poruḷ vēṟupāṭum 9 Paḻamoḻikaḷ oru ṭiṟaṉāyvu",
+      "notes": "'Paḻa-moḻiyum' is hyphenated across a line break and joined. 'Paḻamoḻikalum' (plain l in -kalum), 'nūlkaḷ' (plain l) and 'ṭiṟaṉāyvu' (dot under the first t) are as printed. The bar under l in 'paḻamoḻiyiṉ' (item 3) is faint and broken."
+    },
+    {
+      "index_number": "756",
+      "heading_above": "",
+      "title": "Tamil proverbs and society",
+      "language_marker": "",
+      "author": "Mahalingam, V. R",
+      "degree": "PhD",
+      "year": "1970",
+      "university_code": "Ms",
+      "pages": "242",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "Published. 1975 Paari Nilayam, Madras 'Camutāya nōkkil paḻamoḻikaḷ'"
+    },
+    {
+      "index_number": "757",
+      "heading_above": "LITERARY HISTORY",
+      "title": "A Critical study of the foreign catholic missionary contributions to Tamil language and literature in the XVI century AD",
+      "language_marker": "",
+      "author": "Maria Rajamani, S",
+      "degree": "PhD",
+      "year": "1972",
+      "university_code": "Mi",
+      "pages": "863+484",
+      "abstract": "",
+      "table_of_contents": "1 Before cartilha 2 Cartilha 3 After cartilha. Dictionary",
+      "notes": "'Dictio-nary' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "758",
+      "heading_above": "",
+      "title": "A Study of the literature of the eēra country (up to eleventh century AD)",
+      "language_marker": "",
+      "author": "Balasubramanian, C",
+      "degree": "PhD",
+      "year": "1970",
+      "university_code": "Ms",
+      "pages": "xv+260+52+21",
+      "abstract": "",
+      "table_of_contents": "Introduction. List of works quoted and authors cited 1 Sangham literature: Patiṟṟuppattu, Eṭṭuttokai, Pattuppāṭṭu 2 Patiṉeṇ kīḻkkaṇakku: Kaḷavaḻi nāṟpatu 3 Epics: Cilappatikāram, Maṇimēkalai 4 Other works: Takaṭūr yāttirai, Muttoḷḷāyiram, Puṟapporuḷ veṇpā mālai 5 Devotional literature. Vaishnavite work-Perumāḷ tirumoḻi, Saivite works-Poṉvaṇṇat tantāti, Tiruvārūr mummaṇikkōvai, Tirukkayilāya ñāṉa ulā, Cuntara mūrtināyaṉār's tēvāram hymns, Tiruvicaippā by vēṇāṭṭaṭikaḷ. References. Appendices",
+      "notes": "The title word is printed 'eēra' (first letter clearly an e at high zoom, apparently a misprint for 'cēra'); kept as printed. Contents list continues at the top of the next page (printed page 146); merged here. 'Pattup-pāṭṭu' (across the page break) and 'mūrti-nāyaṉār's' are hyphenated across line breaks and joined. The first n of 'Introduction' is smudged. The long-i mark in 'kīḻkkaṇakku' is small and flat, read as ī. The '10' at the foot of printed page 145 is a printer's signature mark, ignored."
+    }
+  ]
+}

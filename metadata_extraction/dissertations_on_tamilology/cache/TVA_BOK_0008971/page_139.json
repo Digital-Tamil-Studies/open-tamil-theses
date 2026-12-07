@@ -1,0 +1,63 @@
+{
+  "pdf_page": 139,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "130",
+  "entries": [
+    {
+      "index_number": "674",
+      "heading_above": "",
+      "title": "Kamparāmāyaṇam-Kiṭkintā kāṇṭam: Naṭpukōṭ paṭalam, Marāmarap paṭalam, Tuntūpip paṭalam, Kaḷaṉkāṇ paṭalam, Vāli vataip paṭalam",
+      "language_marker": "T",
+      "author": "Murukesan, N",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "75+8",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Kampar varalāṟu, kālam, perumai. Kāṇṭattiṉ amaippum ciṟappum. Poru .pākupāṭu. Paṭalaṅkaḷiṉ iyaipu neṟi. Pāttira ārāycci. Kampar kavittiṟaṉ. Yāppamaiti. Piṟaciṟappukkaḷ. Muṭivurai. Pīṟcērkkai",
+      "notes": "'Kāṇṭat-tiṉ' and 'Yāp-pamaiti' are hyphenated across line breaks and joined. 'Poru .pākupāṭu' is printed with only a low dot after 'Poru' (the letter ṭ of 'poruṭ' appears to have dropped out, leaving its dot); kept as printed. The second vowel of 'pākupāṭu' is printed as a narrow stem with a macron (looks like ī); read as a broken ā. 'Pīṟcērkkai' is printed with a macron over the i, as transcribed. 'Kaḷaṉkāṇ' has a dot (not bar) under the l."
+    },
+    {
+      "index_number": "675",
+      "heading_above": "",
+      "title": "Kamparāmāyaṇam—Kiṭkintākāṇtam: Tārai pulampuṟu paṭalam, Araciyar paṭalam, Kārkālap paṭalam",
+      "language_marker": "T",
+      "author": "Rajendran, K",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "94+21",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Kampar varalāṟu, kālam, perumai. Kāṇṭattiṉ amaippum ciṟappum. Āyvup pakutiyiṉ karuttuk kōvai. Kappiya moḻinōkkiṉ toṭarpu nayam. Kāppiya uṟuppiṉarkaḷ. Kāppiyar cūṭṭiya aṇikaḷ. Āyvup paṭalaṅkaḷiṉ yāppu. Paṭalaṅkaḷiṉ ciṟappu. Mēṟkōḷ. Piṟcērkkai",
+      "notes": "'pulam-puṟu' in the title and 'uṟuppi-ṉarkaḷ' in the contents are hyphenated across line breaks and joined. 'Kiṭkintākāṇtam' is printed without a dot under the second t, as transcribed. In 'moḻinōkkiṉ' the mark under l is a short bar (ḻ). 'Kappiya' (no macron) is as printed. The macron in 'Piṟcērkkai' is broken."
+    },
+    {
+      "index_number": "676",
+      "heading_above": "",
+      "title": "Kamparāmāyaṇam—Kiṭkintākāṇṭam: Kiṭkintaip paṭalam, Tāṉaikān paṭalam, Nāṭaviṭṭa paṭalam",
+      "language_marker": "T",
+      "author": "Nalankilli, A",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "2+94+8",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Kampar. Kāṇṭattiṉ amaippum ciṟappum. Kataic curukkamum poruṭ pākupāṭum. Paṭala viyaipu muṟai. Kāppiya māntar. Kāppiya nalaṉ. Yāppamaiti. ciṟappuk kūṟukaḷ. Piṟcērkkai",
+      "notes": "'Tāṉaikān' is printed with a plain final n (no dot), as transcribed. 'viyaipu' and lower-case 'ciṟappuk' are as printed."
+    },
+    {
+      "index_number": "677",
+      "heading_above": "",
+      "title": "Kamparāmāyaṇam—Kiṭkintā kānṭam: Pilampukku nīṅku paṭalam, Āṟucel paṭalam, Campātip paṭalam, Makēntirap paṭalam",
+      "language_marker": "T",
+      "author": "Rajavanniyan, T",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "77+114",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Kiṭkintā kāṇṭattiṉ amaippum ciṟappum. poruṭ pākupāṭu. Paṭalaṅkaḷiṉ iyaipu muṟai. Pāttira ārāycci. Pāttira oppumai. Uvamai mutaliya kūṟukaḷ. Muṭivurai. Piṟcērkkai",
+      "notes": "Contents continue at the top of the next page (printed page 131) and are merged here. 'kānṭam' in the title is printed with a plain n (no dot), as transcribed. In 'pākupāṭu' both long vowels are printed as narrow stems with macrons (look like ī: 'pīkupīṭu'); read as broken ā, doubtful. Lower-case 'poruṭ' is as printed. Page count '77+114' is as printed."
+    }
+  ]
+}

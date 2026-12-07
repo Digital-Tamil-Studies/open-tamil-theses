@@ -1,0 +1,77 @@
+{
+  "pdf_page": 158,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "149",
+  "entries": [
+    {
+      "index_number": "777",
+      "heading_above": "",
+      "title": "The Development of urudu language and literature in tamilnad from 1745 to 1960",
+      "language_marker": "",
+      "author": "Syed Nathirkhalander",
+      "degree": "MLitt",
+      "year": "1960",
+      "university_code": "Ms",
+      "pages": "164+5+15",
+      "abstract": "",
+      "table_of_contents": "Introduction 1 1745 AD to 1795 AD 2 1795 to 1845 3 1845 to 1895 4 1895 to 1945 5 1945 to 1960 6 Journalism 7 Conclusion. Bibliography. Index",
+      "notes": "A stray printing mark between 'from' and '1745' is ignored. 'urudu' is as printed. 'Journa-lism' is hyphenated across a line break and joined. Author printed without initial."
+    },
+    {
+      "index_number": "778",
+      "heading_above": "",
+      "title": "Vaiyapurip Piḷḷaiyiṉ kālavārāycci",
+      "language_marker": "T",
+      "author": "Ilangovan, M",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed."
+    },
+    {
+      "index_number": "779",
+      "heading_above": "LITERARY VARITIES",
+      "title": "Aḻakar antāti",
+      "language_marker": "T",
+      "author": "Budhalingom Pillai",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "75",
+      "abstract": "",
+      "table_of_contents": "Nūṉmukam. Āciriyar varalāṟu. Ilakkiya nayam. Akap poruḷ karuttukkaḷ Purāṇac ceytikaḷ. Camayak karuttukkaḷ. Talattaip paṟṟiya ceytikaḷ. Piṟcērkkai",
+      "notes": "Heading is printed 'VARITIES' (sic). 'karut-tukkaḷ' is hyphenated across a line break and joined. No full stop after the first 'karuttukkaḷ', as printed. Author printed without initial."
+    },
+    {
+      "index_number": "780",
+      "heading_above": "",
+      "title": "Aḻakar Kiḷḷai viṭu tūtu",
+      "language_marker": "T",
+      "author": "Alagirisamy, A",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "114+19",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Tūtu ilakkiya amaippu. Āciriyar varalāṟum kālamum. Tirumāliruñcōlai. Poruṭ pākupāṭu. Āciriyariṉ pulamai nalaṉkaḷ Ilakkiya nayam. Aṇi nalaṉkaḷ. Yāppum moḻiyamaippum. Oppumaiyāyvu. Muṭivurai. Piṟcērkkai",
+      "notes": "'nalaṉkaḷ' is printed with ṉ (not ṅ), as transcribed. The mark under l in 'moḻiyamaippum' is a short bar (ḻ)."
+    },
+    {
+      "index_number": "781",
+      "heading_above": "",
+      "title": "Āḷuṭaiya Piḷḷaiyār tiruk kalampakam",
+      "language_marker": "T",
+      "author": "Venkadapathy, C",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "138+2",
+      "abstract": "",
+      "table_of_contents": "Nūṉmukam. Āciriyar varalāṟu. Kalampaka amaiti. Poruṭpākupāṭu. Oppiyalāyvu. Aruṭ ceyalkaḷ. Yāppiyal amaivu. Pulamai māṇpu. Muṭivurai. Iṇaivamaiti",
+      "notes": ""
+    }
+  ]
+}

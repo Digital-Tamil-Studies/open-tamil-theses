@@ -1,0 +1,77 @@
+{
+  "pdf_page": 14,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "5",
+  "entries": [
+    {
+      "index_number": "21",
+      "heading_above": "",
+      "title": "A Descriptive study of Padayachy Dialect of Eastern Thanjavur",
+      "language_marker": "",
+      "author": "Aruna Bharathi, N",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "234",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology. Morphophonemics. Noun morphology. Verb morphology. Clitics. Special feature of the dialect. Bibliography",
+      "notes": ""
+    },
+    {
+      "index_number": "22",
+      "heading_above": "",
+      "title": "A Descriptive study of Servai Dialect of Madurai Tamil",
+      "language_marker": "",
+      "author": "Manoharan, N",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "176",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology. Morphophonomics. Noun morphology. Verb morphology. Bibliography",
+      "notes": "Last digit of the page count is faint; read as 176."
+    },
+    {
+      "index_number": "23",
+      "heading_above": "",
+      "title": "A Descriptive study of Tanjore Karkatha Vellala Dialect of Tamil",
+      "language_marker": "",
+      "author": "Ratnakumar, N",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "This dialect which is being spoken in the Tanjore district of Tamilnadu is considered as a variety of the Central Dialect of Tamil. This work describes the special features of this particular caste dialect in the Phonological and Morphological levels and justifies its position in the Central Dialect",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "24",
+      "heading_above": "",
+      "title": "A Descriptive study of the Brahmin Dialect (Kerala) of Tamil",
+      "language_marker": "",
+      "author": "Sandhi",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "240",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology. Sandhi. Verbs. Nouns. Appellative verbs. Participles. Clitics. A sketch of distributive linguistic features. Lexicon",
+      "notes": "Author is printed as the single word 'Sandhi'; possibly a printing error."
+    },
+    {
+      "index_number": "25",
+      "heading_above": "",
+      "title": "A Descriptive study of the Nakaram Chettiar Dialect of Tamil (Salem District)",
+      "language_marker": "",
+      "author": "Ponnambalam, V",
+      "degree": "MA",
+      "year": "197",
+      "university_code": "A",
+      "pages": "1971",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonemics. Sandhi. Nouns. Verbs. Appellative verbs. Particles. Clitics. Bibliography",
+      "notes": "Line is printed 'MA 197 A 1971'. Year and page count appear garbled in the book; recorded as printed."
+    }
+  ]
+}

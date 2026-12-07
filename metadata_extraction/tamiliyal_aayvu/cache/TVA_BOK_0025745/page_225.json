@@ -1,0 +1,152 @@
+{
+  "pdf_page": 225,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "",
+  "running_head": "",
+  "entries": [
+    {
+      "index_number": "1",
+      "heading_above": "",
+      "author": "அண்ணாமலை, சுப.",
+      "title": "Life and Teachings of Saint Ramalingar",
+      "university_code": "",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "First entry of Appendix I (இணைப்பு-I, அச்சேறிய ஆய்வேடுகள்), under the degree line 'பிஎச்.டி.'. No publication details printed."
+    },
+    {
+      "index_number": "2",
+      "heading_above": "",
+      "author": "அருணாசலம், சபா.",
+      "title": "தமிழ் நாவல்களில் காந்தியத் தாக்கம்",
+      "university_code": "",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "காளத்தி நூலகம், தேவகோட்டை, 1981, பக். 364",
+      "notes": ""
+    },
+    {
+      "index_number": "3",
+      "heading_above": "",
+      "author": "ஆதித்தன், ஏ.",
+      "title": "The Grammar of Tolkappiyam and the language of Patinenkilkkanakku",
+      "university_code": "",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "Madurai Kamaraj Universiity (Under print)",
+      "notes": "'Uni' / 'versiity' joined across the line break; 'Universiity' misspelt in the print, copied. 'Patinenkilkkanakku' printed with a broken n ('Patinenkilkkaaakku' look); read as 'kanakku'."
+    },
+    {
+      "index_number": "4",
+      "heading_above": "",
+      "author": "ஆறுமுகன், க.",
+      "title": "A critical Study of Naccinarkkiniyar",
+      "university_code": "",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "Annamali University",
+      "notes": "'Annamali' (for Annamalai) as printed. No year or pages."
+    },
+    {
+      "index_number": "5",
+      "heading_above": "",
+      "author": "இசரயேல், மோ.",
+      "title": "The Treatment of Morphology in Tolkappiyam",
+      "university_code": "",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "Madurai University Publication, 1973, பக். 399",
+      "notes": ""
+    },
+    {
+      "index_number": "6",
+      "heading_above": "",
+      "author": "இரவீந்திரன், க.",
+      "title": "தி.க. சண்முகம் நாடகங்கள்",
+      "university_code": "",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "எழினி பதிப்பகம், அதங்கோடு, 1986",
+      "notes": ""
+    },
+    {
+      "index_number": "7",
+      "heading_above": "",
+      "author": "இராசமாணிக்கனார், மா",
+      "title": "Development of Saivism in South India",
+      "university_code": "",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "Initial printed 'மா ,' without a dot; copied without the dot. No publication details printed."
+    },
+    {
+      "index_number": "8",
+      "heading_above": "",
+      "author": "இராதா தியாகராஜன்",
+      "title": "Mysticism in Thiruvasagam",
+      "university_code": "",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "Madurai Kamaraj University Publication, 1983",
+      "notes": "Name printed without initials. 'in' printed with a damaged i ('ın')."
+    },
+    {
+      "index_number": "9",
+      "heading_above": "",
+      "author": "இராமசாமி, இ.கி.",
+      "title": "தமிழில் பாயிரங்கள்",
+      "university_code": "",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "மதுரை காமராசர் பல்கலைக்கழக வெளியீடு, 1988",
+      "notes": ""
+    },
+    {
+      "index_number": "10",
+      "heading_above": "",
+      "author": "இராமசாமி, துளசி.",
+      "title": "Tamil yakshaganas",
+      "university_code": "",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "Title ends with a comma but nothing follows; no publication details printed."
+    },
+    {
+      "index_number": "11",
+      "heading_above": "",
+      "author": "இராமசுவாமி",
+      "title": "தோற்பாவை நிழற்கூத்து",
+      "university_code": "",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "மதுரை காமராசர் பல்கலைக்கழக வெளியீடு, 1983",
+      "notes": "Name printed without initials."
+    },
+    {
+      "index_number": "12",
+      "heading_above": "",
+      "author": "இராமநாதன், ஆறு.",
+      "title": "நாட்டுப்புறப் பாடல்கள் காட்டும் தமிழர் வாழ்வியல்",
+      "university_code": "",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "மணிவாசகர் நூலகம், சிதம்பரம், 1982, பக். 456",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "pdf_page": 215,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "206",
+  "entries": [
+    {
+      "index_number": "1082",
+      "heading_above": "",
+      "title": "Vā irāmacāmi Cuntari, kātaittīvu",
+      "language_marker": "T",
+      "author": "Kaliya Perumal, M",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "117+13",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Āciriyar vālkkaik kuṟippukkaḷ. Tamiḻp Putiṉaṅkaḷ oru kaṇṇōṭṭam. Kataic curukkam. Putiṉaṅkaḷiṉ kālam, kaḷam, karu. Putiṉaṅkaḷiṉ nōkku. Putiṉap pāttiraṅkaḷ. Āciriyariṉ naṭait tiṟam. mērkōḻ nūlkaḷ. Piṉṉiṇaippu",
+      "notes": "'Putiṉaṅka-ḷiṉ' is hyphenated across a line break and joined. 'vālkkaik' is printed with a plain l (no mark under it) at high zoom, as transcribed. The l in 'mērkōḻ' carries a short bar (ḻ), against the usual spelling mēṟkōḷ; 'mēr' has plain r and lowercase m, as printed. 'Tamiḻp' bar under l."
+    },
+    {
+      "index_number": "1083",
+      "heading_above": "",
+      "title": "Veḷḷaip paṟavai, karuttum cuvaiyum",
+      "language_marker": "T",
+      "author": "Mankayarkkarasi",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "58",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai 1 Kavitaiyum karuttum 2 Karuttum cuvaiyum",
+      "notes": "'cuvai-yum' is hyphenated across a line break and joined. A stray dot/colon-like mark is printed before 'karuttum' in item 1; omitted."
+    },
+    {
+      "index_number": "1084",
+      "heading_above": "",
+      "title": "Viṭutalaikkuyil Pārati, tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "72",
+      "abstract": "",
+      "table_of_contents": "1 Nāṭṭu viṭutalai 2 moḻi viṭutalai 3 Cāti viṭutalai 4 Camaya viṭutalai 5 Camutāya viṭutalai 6 Peṅviṭu talai 7 Iyaṟkaik kalaiyaraṅkam 8 Nalam pārāṭṭal",
+      "notes": "No author printed. Item 6 is printed 'Peṅviṭu' (n with a dot above, ṅ) at the end of a line and 'talai' on the next line with no hyphen; transcribed as printed with a space. 'moḻi' (lowercase, bar under l) as printed."
+    },
+    {
+      "index_number": "1085",
+      "heading_above": "",
+      "title": "Women in modern Tamil literature",
+      "language_marker": "",
+      "author": "Loganayagy Nannithamby",
+      "degree": "MA",
+      "year": "1967",
+      "university_code": "M",
+      "pages": "x+84",
+      "abstract": "",
+      "table_of_contents": "Introduction 1 Women in renaissance poetry 2 Women and the essayist 3 Woman and the Novelists 4 Woman and the short story 5 Women and the play wrights",
+      "notes": "Published 1969. Department of Indian studies, University of Malaya, Kualalumpur"
+    },
+    {
+      "index_number": "1086",
+      "heading_above": "ART AND CULTURE",
+      "title": "A Critical study of the development of arts and sciences in ancient Tamilnad",
+      "language_marker": "",
+      "author": "Annamalai Sp",
+      "degree": "MLitt",
+      "year": "1961",
+      "university_code": "Mi",
+      "pages": "2+256",
+      "abstract": "",
+      "table_of_contents": "Introduction Part I Arts 1 Minor arts 2 Major arts: Architecture and town planning, Painting, Sculpture, Music (general), Music (Technical), Dance Part II 1 Numbers and systems of measurement 2 Physical sciences: Astronomy and Astrology 3 Bioliogical sciences, etc.",
+      "notes": "Contents list is printed at the top of the next page (printed page 207); merged here. Author printed 'Annamalai Sp' with no comma. 'Part I' and 'Part II' are in italics. 'Bioliogical' as printed."
+    }
+  ]
+}

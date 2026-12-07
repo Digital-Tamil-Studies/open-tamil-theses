@@ -1,0 +1,63 @@
+{
+  "pdf_page": 176,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "167",
+  "entries": [
+    {
+      "index_number": "869",
+      "heading_above": "",
+      "title": "Tiruccentūr Nirōṭṭaka yamaka antāti",
+      "language_marker": "T",
+      "author": "Pakkirisami, N",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "70",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Āciriyar varalāṟu. Antātip potu amaippum tiruccentil antātiyum. Tiruccentūr nirōṭṭaka antātiyil kāṇum tiru murukaṉiṉ ciṟappu. Tiruccentūr ciṟappu. Purāṇak karuttukkaḷ. Kavinayaṅkaḷ. Aruñcoṟkaḷ",
+      "notes": "'tiruccentil' is printed as such (no ū, no final r), as transcribed."
+    },
+    {
+      "index_number": "870",
+      "heading_above": "",
+      "title": "Tiruccentūrp piḷḷait tamiḻ",
+      "language_marker": "T",
+      "author": "Vijayalakshmi, M",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "Mi",
+      "pages": "64",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Ciṟṟilakkiyamum Piḷḷait tamiḻum 3 Pakaḻikkūttar varalāṟum kālamum 4 Tiruccentūrp piḷḷait tamiḻiṉ amaippu 5 Kaṟpaṉai nayam 6 Iyaṟkaip puṉainturai 7 Collāyvu 8 Camayak karuttukkaḷ 9 Puraṇak karuttukkaḷ 10 Varalāṟṟuk kuṟippukkaḷ 11 Aṇinayamum cuvaiyum 12 Tamiḻppaṟṟu 13 Tiruccentūrp piḷḷait tamiḻum piṟa piḷḷait tamiḻkaḷum 14 Niṟaivurai",
+      "notes": "'Paka-ḻikkūttar', 'puṉain-turai' and 'Aṇinaya-mum' are hyphenated across line breaks and joined. 'Puraṇak' in item 9 is printed without a macron on a, as transcribed. Marks under l in every 'tamiḻ' form and in 'Pakaḻi' are short bars (ḻ)."
+    },
+    {
+      "index_number": "871",
+      "heading_above": "",
+      "title": "Tiruccentūrp piḷḷait tamiḻ tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "Subramaniyan Mutaliyar, A",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "K",
+      "pages": "2+103",
+      "abstract": "",
+      "table_of_contents": "Naṉṟiyurai 1 Murukaṉ tōṉṟiya varalāṟu 2 Ciṟṟilakkiya viḷakkam 3 Nūl āciriyar varalāṟu 4 Tiruccīralaivāy talap perumai 5 Cila piḷḷait tamiḻkaḷōṭu ottu nōkkutal 6 Nūl nayamum poruḷ nayamum 7 Āticeṣaṉaip payaṉ paṭuttiyirukkum nayam 8 Pulavariṉ tamiḻp paṟṟu 9 Pulavariṉ vaiṇavap paṟṟu 10 Purāṇaṅkaḷum varalāṟukaḷum 11 Tattuvak karuttukkaḷ 12 Vaṭanūṟ pulamai 13 Uvamaikaḷ, uruvakaṅkaḷ, Cilēṭaikaḷ, muraṇṭoṭai 14 Murukaṉai aḻaikkum cila coṟṟoṭarkaḷ 15 Muṭivurai Payaṉpaṭṭa nūṟkaḷ",
+      "notes": "'varalāṟu-kaḷum' is hyphenated across a line break and joined. A stray vertical printing mark before 'Pulavariṉ' in item 8 is ignored. 'Tiruccīralaivāy' is printed with plain r and l, as transcribed. Marks under l in 'tamiḻ', 'tamiḻkaḷōṭu', 'tamiḻp' and 'aḻaikkum' are bars (ḻ)."
+    },
+    {
+      "index_number": "872",
+      "heading_above": "",
+      "title": "Tiru ilañci murukaṉ ulā",
+      "language_marker": "",
+      "author": "Rangaraj, R",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "A",
+      "pages": "124",
+      "abstract": "",
+      "table_of_contents": "Introduction. Life history of the author. Ula in Tamil literature. Substance of the ula. Some charming aspects of ilanci. Literary beauties. Similes. Culture and civilization. Mythological references. Historical and philosophical references. Parallel references. Internal and external references. Prosody. Subject index",
+      "notes": "Contents list is printed at the top of the next page (printed page 168); merged here. No language letter is printed after the title. 'civili-zation' is hyphenated across a line break and joined. 'Ula', 'ula' and 'ilanci' in the contents are printed without diacritics."
+    }
+  ]
+}

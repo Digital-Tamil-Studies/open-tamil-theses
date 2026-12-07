@@ -1,0 +1,63 @@
+{
+  "pdf_page": 175,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "166",
+  "entries": [
+    {
+      "index_number": "865",
+      "heading_above": "",
+      "title": "Teyvac cilaiyār viṟali viṭu tūtu",
+      "language_marker": "T",
+      "author": "Sabapathy Avutai nayagam, R",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "65 + 20",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Āciriyar varalāṟu. Poruṭ pākupāṭu. Pāṭṭutait talaivaṉ. Katait talaivaṉ. Ilakkiya nayam. Aṇikaḷ. Camutāya nampikkaikaḷum paḻakka vaḻakkaṅkaḷum. Itikāca purāṇa varalāṟṟuc ceytikaḷ. Yāppu nalaṉ. Moḻiyiyaṟ karuttukkaḷ. Oppumai ārāycci. Muṭivurai. Piṉṉi ṇaippu",
+      "notes": "'Pāṭṭu-tait' and 'Moḻi-yiyaṟ' are hyphenated across line breaks and joined. 'Piṉṉi' ends a line without a hyphen and 'ṇaippu' starts the next, so they are kept as two words (entry 866 prints 'Piṉṉiṇaippu' as one word). The O of 'Oppumai' is oddly formed (an O with a mark inside), read as plain O. Marks under l in 'paḻakka', 'vaḻakkaṅkaḷum' (first l) and 'Moḻi' are bars (ḻ); in the -kaḷ endings they are dots."
+    },
+    {
+      "index_number": "866",
+      "heading_above": "",
+      "title": "Tillaik kalampakam",
+      "language_marker": "T",
+      "author": "Ramdas, M",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "112+10",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Āciriyar varalāṟu. Nūlamaivu. Poruṭpākupāṭu. Oppīṭṭāyvu. Purāṇac ceytikaḷ. Nūlāciriyar pulamai. Yāppamaivu. Muṭivurai. Piṉṉiṇaippu",
+      "notes": "'Poruṭpāku-pāṭu' is hyphenated across a line break and joined. 'Oppīṭṭāyvu' is printed with long ī, as transcribed."
+    },
+    {
+      "index_number": "867",
+      "heading_above": "",
+      "title": "Tirikūṭa rācappak kavirāyar",
+      "language_marker": "",
+      "author": "Ramaswamy, A",
+      "degree": "MLitt",
+      "year": "1961",
+      "university_code": "A",
+      "pages": "283",
+      "abstract": "",
+      "table_of_contents": "1 Introduction 2 The author 3 Tirukkuṟṟāla mālai 4 Tirukkuṟṟālap paramporuḷ mālai 5 Tirukkurṟāla yamaka antāti 6 Tirukkuṟṟālak kōvai 7 Tirukkuṟṟālac cilētai veṇpī 8 Tirukkuṟṟāla nātar ulā 9 Tirukkuṟṟāla nātar ūṭal 10 Tirukkuṟṟālat talapurāṇam 11 Tiruk kuṟṟālak kuravañci 12 The metre 13 Conclusion. Bibliography",
+      "notes": "No language letter is printed after the title. In item 5 the first r of 'Tirukkurṟāla' has no underline, as transcribed. 'veṇpī' is printed with a narrow ī-like vowel (possibly a damaged ā); transcribed as printed. 'Tiruk' ends a line without a hyphen and 'kuṟṟālak' starts the next, kept as two words. 'Biblio-graphy' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "868",
+      "heading_above": "",
+      "title": "Tirikūṭa rācappak kavirāyar",
+      "language_marker": "T",
+      "author": "Shahul Hameed, P",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "56",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Āciriyar kālamum varalāṟum 3 Āciriyariṉ nuṟkaḷ 4 Tamiḻilakkiyattil kavirāyariṉ nūṟkaḷ peṟum iṭam 5 Eṭuttāḷum tiṟaṉ 6 Nallicaip pulamai 7 Pakti ilakkiyamē 8 Tirikūṭarācappak kavirāyar oru nāṭaka āciriyar",
+      "notes": "Entry runs over to the top of the next page (printed page 167); the contents from 'iṭam' onwards are merged here. 'nuṟkaḷ' in item 3 is printed with short u (item 4 has 'nūṟkaḷ'). 'Eṭuttāḷum' is printed with a dot under t (ṭ), not ḻ, as transcribed. The mark under l in 'Tamiḻ' is a short bar (ḻ)."
+    }
+  ]
+}

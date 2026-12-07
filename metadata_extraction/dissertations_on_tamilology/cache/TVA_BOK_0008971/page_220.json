@@ -1,0 +1,91 @@
+{
+  "pdf_page": 220,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "211",
+  "entries": [
+    {
+      "index_number": "1106",
+      "heading_above": "",
+      "title": "Social life of the Tamils, the classical period",
+      "language_marker": "",
+      "author": "Sachithanantham Singaravelu",
+      "degree": "MA",
+      "year": "1965",
+      "university_code": "M",
+      "pages": "viii + 214",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "Published. 1966 Dept of Indian studies. University of Malaya, Kualalumpur"
+    },
+    {
+      "index_number": "1107",
+      "heading_above": "",
+      "title": "Some iconographic concepts as gleaned from literature, epigraphy and sculptures in the Tamil country (from 500–1000 AD)",
+      "language_marker": "",
+      "author": "Champakalakshmi, R",
+      "degree": "PhD",
+      "year": "1967",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed. The dash in '500–1000' is printed as a dash between the numbers (rendered as an en dash)."
+    },
+    {
+      "index_number": "1108",
+      "heading_above": "",
+      "title": "Sources which provide material for the construction of a detailed history of Indian music",
+      "language_marker": "",
+      "author": "Premalatha, V",
+      "degree": "PhD",
+      "year": "1973",
+      "university_code": "Ms",
+      "pages": "xvi + 693 + 47 + 13",
+      "abstract": "",
+      "table_of_contents": "Introduction 1 Music of the pre historic period 2 References to music in Sanskrit literature 3 Musical references in Secular works in Tamil literature 4 Musical references in sacred works in Tamil literature 5 Musical references in Telugu literature 6 Music in sculptures and paintings 7 Musical references from epigraphical records and inscriptions. Conclusion. Glossary. Appendix",
+      "notes": "'Refer-ences' is split across a line break (no hyphen visible) and joined; 'inscrip-tions' is hyphenated and joined. 'pre historic' is printed as two words."
+    },
+    {
+      "index_number": "1109",
+      "heading_above": "",
+      "title": "Status of women in Tamilnadu in the ancient period",
+      "language_marker": "",
+      "author": "Vasuki, M",
+      "degree": "PhD",
+      "year": "1972",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed."
+    },
+    {
+      "index_number": "1110",
+      "heading_above": "",
+      "title": "Tamiḻar tirumaṇam",
+      "language_marker": "T",
+      "author": "Subramaniya pillai, Rm. S",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "K",
+      "pages": "4 + 176",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Tirumaṇam 3 Tirumaṇam, col 4 Tirumaṇamum uṟavum 5 Caṅkakālam 6 Caṅkam maruviya kālam 7 Pallavar kālam 8 Pāṇṭiyan kālam 9 Cōḻar kālam 10 Iṭaik kālam 11 Irupatām nūṟṟaṇṭu 12 Nāṭṭup pāṭalkaḷil nal maṇam. Tuṇai nūlkaḷ",
+      "notes": "'Tiru-maṇamum' is hyphenated across a line break and joined. 'Pāṇṭiyan' is printed with plain final n, as transcribed."
+    },
+    {
+      "index_number": "1111",
+      "heading_above": "",
+      "title": "Tamiḻ ilakkiyattil aṇikalaṉkaḷ",
+      "language_marker": "T",
+      "author": "Velammal, R",
+      "degree": "MA",
+      "year": "1968",
+      "university_code": "K",
+      "pages": "3 + 139 + 8 + 29 + 8",
+      "abstract": "",
+      "table_of_contents": "Eḻuvāy I 1 Aṇikaḷiṉ tōṟṟamum māṟṟamum 2 Māntar aṇinta aṇikaḷ. Āṇi ceyyap payaṉpaṭum mūlap poruṭkaḷ II Piṟcērkkai 1 Akara varicaiyil aṇikaḷ 2 Uṟuppu varicaiyil aṇikaḷ 3 Ilakkiyaṅkaḷil aṇikaḷ payilum iṭaṅkaḷ 4 Ilakkiya varicaiyil aṇikaḷ. Tuṇai nūlkaḷ",
+      "notes": "Entry continues at the top of the next page (printed page 212): contents from 'II Piṟcērkkai' onward and the publication line are taken from there. Published. 1968 Jayakumari stores, Nagercoil. 'aṇikalaṉkaḷ' in the title is printed with plain l and underlined ṉ, as transcribed. The final ḷ of 'poruṭkaḷ' is at the page edge and partly cut."
+    }
+  ]
+}

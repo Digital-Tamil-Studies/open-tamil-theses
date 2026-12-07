@@ -1,0 +1,63 @@
+{
+  "pdf_page": 83,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "74",
+  "entries": [
+    {
+      "index_number": "385",
+      "heading_above": "",
+      "title": "Pālaikkali",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "57",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Pālaikkali ceyyuḷiṉ amaippu 3 Pālaikkaliyil mutal karu 4 Uripporuḷ 5 Nāṭaka māntarkaḷ 6 Ulakiyal karuttukkaḷ 7 Pānalaṉ 9 Muṭivurai",
+      "notes": "No author printed. Contents numbering jumps from 7 to 9 as printed (no item 8)."
+    },
+    {
+      "index_number": "386",
+      "heading_above": "",
+      "title": "Pālaikkali ārāycci",
+      "language_marker": "T",
+      "author": "Sakunthala, C.R",
+      "degree": "MOL",
+      "year": "1961",
+      "university_code": "A",
+      "pages": "75",
+      "abstract": "",
+      "table_of_contents": "Tōṟṟuvāy. Pālaik kāṭcikaḷ. Pālaiyil varum pāttiraṅkaḷ Piṟa tokai nūlkaḷiluḷḷa ivar pāṭalkaḷai iṇaittuk kāṇal. Uvamai nayam. Piṟa nayaṅkaḷum ceytikaḷum. Muṭivurai",
+      "notes": "No full stop is printed after 'pāttiraṅkaḷ' (line end)."
+    },
+    {
+      "index_number": "387",
+      "heading_above": "",
+      "title": "Pālaikkali ōr āyvu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MOL",
+      "year": "1968",
+      "university_code": "A",
+      "pages": "97",
+      "abstract": "",
+      "table_of_contents": "1 Tōṟṟuvāy 2 Pālai pāṭiya peruṅkaṭuṅkō 3 Nacciṉārkkiṉiyariṉ uraittiṟaṉ 4 Peruṅkaṭuṅkōvin puṉaivuttiṟaṉ 5 Moḻittiṟaṉ 6 Pāttirap paṭaippum kūṟṟu muṟaiyum 7 Uvamaittiṟaṉ 8 Poruḷ nalam 9 Oppumaip pakutikaḷ 10 Purāṇac ceytikaḷ 11 Pālaikkali kāṭṭum makkaḷ vāḻkkai",
+      "notes": "No author printed."
+    },
+    {
+      "index_number": "388",
+      "heading_above": "",
+      "title": "Pālaik kautamaṉār",
+      "language_marker": "",
+      "author": "Ramachandran, P",
+      "degree": "MA",
+      "year": "1968",
+      "university_code": "A",
+      "pages": "172",
+      "abstract": "",
+      "table_of_contents": "Introduction. Pālaikkautamaṉār. The substance of the poems. Names of the poems and the why of them. References. The hero of mūṉṟām pāttu in patiṟṟup pattu. The father of palyāṉai celkeḻu kuṭṭuvaṉ. Warfare. The social life and conditions. Similes. Mūṉṟām patikam. The treatment of Nature. The literary merits of the poems. Classification based on form and content. Internal and external references. Conclusion. Appendix: Text of poems, Subject index, Bibliography",
+      "notes": "'mūṉṟām pāttu' is printed with a macron on the a of pāttu; kept as printed."
+    }
+  ]
+}

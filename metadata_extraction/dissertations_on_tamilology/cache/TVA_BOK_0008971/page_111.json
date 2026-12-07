@@ -1,0 +1,77 @@
+{
+  "pdf_page": 111,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "102",
+  "entries": [
+    {
+      "index_number": "529",
+      "heading_above": "",
+      "title": "Meyyaṟam meyyaṟivu",
+      "language_marker": "T",
+      "author": "Chandra, M",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Āciriyar vāḻkkai varalāṟu. Poruṭpākupāṭu. Tirukkuṟaḷōṭu. oppumai. Meyyaṟam meyyaṟivu ivaṟṟiṭaiyē oṟṟumai vēṟṟumai. Piṉṉiṇaippu",
+      "notes": "No page count is printed. The full stop after 'Tirukkuṟaḷōṭu' is as printed."
+    },
+    {
+      "index_number": "530",
+      "heading_above": "",
+      "title": "Mutumoḻik kāñci",
+      "language_marker": "T",
+      "author": "Sandhanakrishnan, K",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "86 + 7",
+      "abstract": "",
+      "table_of_contents": "Mutumoḻik kāñciyum āyvu neṟiyum. Nūṟpeyark kāraṇam. Aciriyar varalāṟu. Nūṟ karuttuk kōvai. Tirukkuṟaḷōṭu oppumaip pakuti. Tirukkuṟaḷil payilā mutumoḻik kāñciyiṉ nītik karuttukkaḷ. Camaya nōkku. Mutu moḻik kāñcikku muṉṉum piṉṉum. Yāppamaitiṟam. Aṅinalāmum naṭaiyaḻakum. Piṉṉiṇaippu",
+      "notes": "Copied as printed: 'Aciriyar' without macron; 'Aṅinalāmum' with a dot above the n (ṅ). The mark under the l of 'naṭaiyaḻakum' is faint; read as ḻ."
+    },
+    {
+      "index_number": "531",
+      "heading_above": "",
+      "title": "Mūvarātticūṭi",
+      "language_marker": "T",
+      "author": "Chandran, N",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "98 + 32",
+      "abstract": "",
+      "table_of_contents": "Mūvarātticūṭi. Ātticūṭi karu. Poruṭ pākupāṭu. Ātticuṭikaḷum vaḷḷuvamum. Kālattiṉ kaṭṭuppāṭum pōtumaiyum. Ātticūṭi ciṟuvarkaḷai nōkkiyatā? Camutāyam. Karuttu muraṇkaḷ. Aṇiyiṇpam. Piṉṉiṇaipu",
+      "notes": "Copied as printed: 'Ātticuṭikaḷum' (short u), 'muraṇkaḷ' (r without underline), 'Aṇiyiṇpam' (dot under the second n) and 'Piṉṉiṇaipu' (single p)."
+    },
+    {
+      "index_number": "532",
+      "heading_above": "",
+      "title": "Nālaṭi nāṉūṟu (muṟpakuti)",
+      "language_marker": "T",
+      "author": "Rajeswari, A.V.K.",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "8 + 124 + 45",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Nulum nūlāciriyar varalāṟum. Poruṭ pākupāṭu. Nālaṭiyār tirukkuṟaḷ oppumai. Vēṟṟumai. Nālaṭiyārum paḻamoḻiyum. Nālaṭiyārum piṟa nīti nūlkaḷum. Putiya nītikaḷ. Aṇinalaṉkaḷ. Ilakkiya nalaṉ. Camutāyap pōkku. Piṟcērkkai",
+      "notes": "'Nulum' is printed without a macron. The ḷ of 'nītikaḷ' is broken in print."
+    },
+    {
+      "index_number": "533",
+      "heading_above": "",
+      "title": "Nālaṭiyār (Piṟpakuti)",
+      "language_marker": "T",
+      "author": "Gajalakshmi, R",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "2 + 90 + 14",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Nūṟciṟappu. Poruṭ pākupāṭu. Nālaṭiyārum kuṟaḷum. Piṟa ilakkiya nīti nūlkaḷōṭu oppumai. Aṇi nalaṉ. Yāppum ilakkiya nalamum. Camutāyamum varalāṟum. Piṉṉiṇaippu",
+      "notes": "The whole contents list is printed at the top of the next page; merged here."
+    }
+  ]
+}

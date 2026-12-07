@@ -1,0 +1,77 @@
+{
+  "pdf_page": 48,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "39",
+  "entries": [
+    {
+      "index_number": "208",
+      "heading_above": "",
+      "title": "The Structure of the nouns in Kaḷiṟṟiyāṉai nirai of Akanāṉūṟu",
+      "language_marker": "",
+      "author": "Srinivasan, R",
+      "degree": "MLitt",
+      "year": "1961",
+      "university_code": "Ms",
+      "pages": "132 + 250 + 1",
+      "abstract": "",
+      "table_of_contents": "1 Introduction 2 The structure of root morphemes 3 Derivative nouns 4 Inflexional forms 5 Compound forms 6 Case formation 7 Proper nouns 8 Loan words 9 Conclusion. Word index. Bibliography",
+      "notes": ""
+    },
+    {
+      "index_number": "209",
+      "heading_above": "",
+      "title": "Tiṇai moḻi aimpatu",
+      "language_marker": "",
+      "author": "Meyyappan, S",
+      "degree": "MA",
+      "year": "1961",
+      "university_code": "A",
+      "pages": "93",
+      "abstract": "",
+      "table_of_contents": "Bibliography. Introduction. Five tiṇais. Sanskrit words. Other nouns. Nouns of quality. Similes. Collophones. Nouns. Pronouns. Derived pronouns. Verbal nouns. Cases. Empty morphemes. Verbs. Formation of finite verbs. The formation of relative participle. The negative. Viyaṅkōḷ (operative mood). Ceyyum finite verbs. Ceyyum peyar eccam. Conjugation. Index verborum",
+      "notes": "The punctuation after 'Verbal nouns' and after 'The negative' sits at the damaged right edge of the line and is blotted; read as full stops (the first could be a comma). 'Collophones' is as printed."
+    },
+    {
+      "index_number": "210",
+      "heading_above": "",
+      "title": "Tiruppukaḻ ilakkaṇa viḷakkam (50 Pāṭal)",
+      "language_marker": "T",
+      "author": "Serebel Rosalind, M",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "K",
+      "pages": "13 + 10 + 158",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai 1 Eḻuttatikāram 2 Coḻlatikāram 3 Oliyaṉiyal 4 Poruḷaṉiyal 5 Tuṇai nūṟkaḷ 6 Collaṭaivu",
+      "notes": "In the title the under-mark on the l of 'viḷakkam' is unclear (could be an underline, i.e. 'viḻakkam'). In the contents 'Coḻlatikāram' appears to have an underlined first l (apparent misprint for 'Collatikāram'); the item number 5 is broken type."
+    },
+    {
+      "index_number": "211",
+      "heading_above": "",
+      "title": "Tiruvicaippā tiruppallāṇṭu, viḷakkaviyal ilakkaṇam",
+      "language_marker": "T",
+      "author": "Saratha, L",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "K",
+      "pages": "4 + 126 + 132",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai Pakuti a 1 Eḻuttiyal: Puṇarcci 2 Colliyal: Peyar, Viṉai, Kuṟippu viṉai, Iṭai, Uriccol. Pakuti ā Collaṭaivu, Karuvi nūṟkaḷ",
+      "notes": "The two parts are labelled 'Pakuti a' and 'Pakuti ā' (Tamil vowel letters used as part numbers)."
+    },
+    {
+      "index_number": "212",
+      "heading_above": "",
+      "title": "Toṉṉūl viḷakkām, viḷakkaviyal ilakkaṇamum collaṭaivum",
+      "language_marker": "T",
+      "author": "Godwin, A.J",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "K",
+      "pages": "17 + 78 + 255",
+      "abstract": "",
+      "table_of_contents": "Poruṭ kaṭṭurai amaippu mutaliyaṉa. Pakuti 1 Muṉmoḻi Toṉṉūl viḷakkap patippu Pakuti 2 Oliyaṉiyal. Poruḷaṉiyal Pakuti 3 Collaṭaivu",
+      "notes": "'viḷakkām' in the title is printed with a macron on the last a (apparent misprint for 'viḷakkam'); kept as printed. 'collaṭai/vum' breaks across a line without a hyphen and has been joined."
+    }
+  ]
+}

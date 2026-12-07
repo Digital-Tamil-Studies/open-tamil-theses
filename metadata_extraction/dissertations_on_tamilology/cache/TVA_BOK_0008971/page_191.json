@@ -1,0 +1,77 @@
+{
+  "pdf_page": 191,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "182",
+  "entries": [
+    {
+      "index_number": "946",
+      "heading_above": "",
+      "title": "Itayam pēcukiṟatu oru tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "Krishnasamy, P",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed."
+    },
+    {
+      "index_number": "947",
+      "heading_above": "",
+      "title": "Jekaciṟpiyaṉiṉ Ālavāyaḻakaṉ Nantivarmaṉ kātali",
+      "language_marker": "T",
+      "author": "Padmasani, K",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "86+12",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Eḻuttāḷar aṟimukam. Kataic curukkam. Pāttirap paṭaippu. Pāttiraṅkaḷiṉ oppumaip pakuti. Putiṉattiṉ amaippum uṭtikaḷum. Putiṉattiṉ nilaikkaḷaṉ. Putiṉattiṉ moḻinaṭai. Muṭivurai. Piṉṉiṇaippu.",
+      "notes": "'Ālavāyaḻakaṉ' is printed as one word. 'uṭtikaḷum' is printed with a dot under the first t only, as transcribed."
+    },
+    {
+      "index_number": "948",
+      "heading_above": "",
+      "title": "Jekaciṟpiyaṉiṉ Corkattiṉ niḻal Jīvakītam",
+      "language_marker": "T",
+      "author": "Kumaravelu, V",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "77+5",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Āciriyar varalāṟu. Kataic curukkam. Kataikkaru. Kataiyamaippum uṭtikaḷum. Pāttirap pārvai. Moḻiyamaippu. Muṭivurai. Piṟcērkkai",
+      "notes": "'Corkattiṉ' is printed with plain r (no underline), as transcribed. 'uṭtikaḷum': a very faint dot appears under the first t only; read as ṭ, but it could be plain t."
+    },
+    {
+      "index_number": "949",
+      "heading_above": "",
+      "title": "Jeyakāntaṉ ciṟukataikaḷ",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "62",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Ciṟukatai 3 Vāḻvum paṇiyum 4 Karupporuḷkaḷ 5 Nōkkam 6 Muṭivurai",
+      "notes": ""
+    },
+    {
+      "index_number": "950",
+      "heading_above": "",
+      "title": "Jeyakāntaṉ ciṟukataikaḷ oru tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "Singh, M. P",
+      "degree": "MA",
+      "year": "1968",
+      "university_code": "K",
+      "pages": "4+31+137",
+      "abstract": "",
+      "table_of_contents": "Pirivu I Ciṟukatai varalāṟu. Ciṟukatai vakaikaḷ. Jeyakāntaṉ yār? Pirivu II 1 Kataip poruḷ 2 Kataiyiṉ talaippu 3 Kataiyiṉ toṭakkam 4 Kataiyiṉ amaippu 5 Pāttirap paṭaippu 6 Naṭaic ciṟappu 7 Uraiyāṭal 8 Varuṇaṉai 9 Katai collum kalai 10 Moḻinilai 11 Kataiyiṉ aḷavu 12 Kataiyiṉ muṭivu 13 Nōkkamum nōttamum 14 Kataiyum payaṉum 15 Matippūm tīrppum",
+      "notes": "'Pirivu' (plain r) and 'Matippūm' (long ū) are as printed."
+    }
+  ]
+}

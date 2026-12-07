@@ -1,0 +1,77 @@
+{
+  "pdf_page": 11,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "2",
+  "entries": [
+    {
+      "index_number": "4",
+      "heading_above": "",
+      "title": "A Descriptive analysis of the Saiva Vellalar Dialect of Tamil (Tirunelveli District)",
+      "language_marker": "",
+      "author": "Subramanian, V",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "In this dissertation an attempt is made to analyse descriptively the Phonology and Morphology of Tirunelveli Tamil spoken by the Saiva Vellalar community. Almost all relevant Phonological and Morphological features and categories found in this dialect of Tamil have been studied with detailed illustrations",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "5",
+      "heading_above": "",
+      "title": "A Descriptive outline of Kallar Dialect of Tanjavur Tamil",
+      "language_marker": "",
+      "author": "Natatajan, M",
+      "degree": "MA",
+      "year": "1969",
+      "university_code": "A",
+      "pages": "104",
+      "abstract": "",
+      "table_of_contents": "1 Phonology 2 Morphophonemics 3 Noun morphology 4 Verb morphology 5 Lexicon",
+      "notes": "Author is printed 'Natatajan' (possibly a misprint for Natarajan). Last digit of the page count is damaged; read as 104."
+    },
+    {
+      "index_number": "6",
+      "heading_above": "",
+      "title": "A Descriptive study of Agamudaiyar Dialect of Tamil (Thanjavur Dist)",
+      "language_marker": "",
+      "author": "Meenakshisundaram, K",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "183",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology. Morphophonemics. Noun morphology. Verb morphology. Particles. Index",
+      "notes": ""
+    },
+    {
+      "index_number": "7",
+      "heading_above": "",
+      "title": "A Descriptive study of Asari (Visvakarma) Dialect of South Arcot Tamil",
+      "language_marker": "",
+      "author": "Rajaram, V",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "183",
+      "abstract": "This descriptive work consist of the Phonology and Morphology of the Asari Dialect. The special occupational words which are being used by the carpenters are listed in a separate lexicon",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "8",
+      "heading_above": "",
+      "title": "A Descriptive study of a Tamil Dialect (Brahmin Dialect of Tirunelveli District)",
+      "language_marker": "",
+      "author": "Sankaranarayanan, G",
+      "degree": "MA",
+      "year": "1969",
+      "university_code": "A",
+      "pages": "142",
+      "abstract": "",
+      "table_of_contents": "Introduction. 1 Phonemics 2 Morphophonemic sandhi 3 Verbs 4 Nouns 5 Appellative verbs 6 Adjectives 7 Adverbs 8 Clitics",
+      "notes": ""
+    }
+  ]
+}

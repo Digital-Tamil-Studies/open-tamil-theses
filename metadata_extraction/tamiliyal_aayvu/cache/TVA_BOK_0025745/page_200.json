@@ -1,0 +1,140 @@
+{
+  "pdf_page": 200,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "192",
+  "running_head": "தமிழியல் ஆய்வு",
+  "entries": [
+    {
+      "index_number": "1802",
+      "heading_above": "",
+      "author": "பொன்னம்மாள் சண்முகம், எம்.",
+      "title": "தொல்காப்பியரின் மெய்ப்பாட்டியலும் பரதரின் நாட்டிய சாஸ்திரமும் - ஓர் ஆய்வு",
+      "university_code": "ம.கா.ப.",
+      "year": "",
+      "supervisor": "செயராமன், நா., பிரேமலதா, வி.",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "Final letter of 'சண்முகம்' badly printed. Two supervisors separated by a semicolon in the print; written with a comma."
+    },
+    {
+      "index_number": "1803",
+      "heading_above": "",
+      "author": "மணவாளன், அ.அ.",
+      "title": "ஜான்மில்டனும் கம்பராமாயணமும் ஒப்பிலக்கிய ஆய்வு",
+      "university_code": "செ.ப.",
+      "year": "1981",
+      "supervisor": "வீராசாமி, தா.வே",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "Researcher printed 'மணவாளன்,, அ.அ.,' (double comma). A colon-like speck after 'ஜான்மில்டனும்' ignored. Abbreviation printed 'செ.ப' with no final dot; written in standard form. Year printed '1981,,'. Supervisor's initials printed without a final dot."
+    },
+    {
+      "index_number": "1804",
+      "heading_above": "",
+      "author": "மணிமாறன், ப.",
+      "title": "பாரதிதாசனும் பெருஞ்சித்திரனாரும்-ஓர் ஒப்பாய்வு",
+      "university_code": "பா.ப.",
+      "year": "",
+      "supervisor": "கணேசன், குப.",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "The dash before 'ஓர்' is printed as a raised dot. Supervisor printed 'கணேசன். குப.' with a full stop in place of the comma; initials printed 'குப.' (probably கு.ப.), copied as printed."
+    },
+    {
+      "index_number": "1805",
+      "heading_above": "",
+      "author": "மனோன்மணி, கே.",
+      "title": "கம்பராமாயணத்திலும் கந்தபுராணத்திலும் எதிர்த்தலைவர்கள் - ஓர் ஒப்பாய்வு",
+      "university_code": "செ.ப.",
+      "year": "",
+      "supervisor": "ஞானமூர்த்தி, தா.ஏ.",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "'கந்தபுராணத்தி/லும்' and 'ஞான/மூர்த்தி' joined across line breaks."
+    },
+    {
+      "index_number": "1806",
+      "heading_above": "",
+      "author": "மாலிக் முகம்மது",
+      "title": "Influence of Alwars on Hindi Krishua Bhatta poets",
+      "university_code": "அ.மு.ப.",
+      "year": "1963",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "No initials printed. 'Krishua' (for Krishna) copied as printed. Full stop after the title dropped. Abbreviation printed 'அ.மு ப.' (dot dropped); written in standard form."
+    },
+    {
+      "index_number": "1807",
+      "heading_above": "",
+      "author": "மீனாசக்சேனா.",
+      "title": "மீரா, ஆண்டாள் பாடல்ஒப்பாய்வு) ஆய்வேடு இந்தியில்)",
+      "university_code": "தி.ப.",
+      "year": "1969",
+      "supervisor": "சாலை இளந்திரையன், விமலா குப்தா",
+      "table_of_contents": "ஒரேவிதமான முறையிலுள்ள பக்தி உணர்வு - ஆண்டாள் பாடல்களின் இலக்கியத் தன்மை - மீரா பாடல்களின் இசைத் தன்மை",
+      "publication": "",
+      "notes": "Researcher printed 'மீனாசக்சேனா.,' with a full stop after the name and no initials; copied. Title printed with two closing brackets and no opening bracket (probably 'பாடல் ஒப்பாய்வு (ஆய்வேடு இந்தியில்)'); copied as printed. The first digit of the number is smudged. Two supervisors."
+    },
+    {
+      "index_number": "1808",
+      "heading_above": "",
+      "author": "முத்துச்சாமி, வீ.",
+      "title": "திருக்குறளும் பகவத்கீதையும்-ஓர் ஒப்பாய்வு",
+      "university_code": "ம.கா.ப.",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "The dot after the researcher's initial is faint. 'ஒப்/பாய்வு' joined across the line break. Abbreviation printed 'ம.கா.ப' with no final dot; written in standard form."
+    },
+    {
+      "index_number": "1809",
+      "heading_above": "",
+      "author": "முருகன், வீ.",
+      "title": "டி.எச். லாரென்சும் சங்க அகப்பாடல்களும் ஓர் ஒப்பாய்வு",
+      "university_code": "செ.ப.",
+      "year": "",
+      "supervisor": "அன்னிதாமசு",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "Supervisor printed without initials."
+    },
+    {
+      "index_number": "1810",
+      "heading_above": "",
+      "author": "மெய்ப்பொருள், நா.",
+      "title": "திருவள்ளுவர், காந்தியடிகளின் வாழ்க்கைக் கோட்பாடுகள்-ஓர் ஒப்பீடு",
+      "university_code": "பா.தா.ப.",
+      "year": "",
+      "supervisor": "இரபிசிங், ம.செ.",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "The dot after the researcher's initial is faint. 'வாழ்க்/கைக்' joined across the line break. The last dot of the supervisor's initials is printed raised."
+    },
+    {
+      "index_number": "1811",
+      "heading_above": "",
+      "author": "மோகனரங்கசாமி, ஜி.",
+      "title": "The contact relationship and the mutual contribution of the Tamils and Telugus through the ages could be gleaned from the Tamil Literature",
+      "university_code": "திரு.வே.ப.",
+      "year": "",
+      "supervisor": "சுப்புரெட்டியார், ந.",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "The 'L' of 'Literature' is broken in the print."
+    },
+    {
+      "index_number": "1812",
+      "heading_above": "",
+      "author": "மோகனராசு, கு.",
+      "title": "தொல்காப்பியமும் திருக்குறளும்-ஒப்பாய்வு",
+      "university_code": "செ.ப.",
+      "year": "1979",
+      "supervisor": "சஞ்சீவி, ந.",
+      "table_of_contents": "தொல்காப்பியம் திருக்குறள் ஒப்பாய்வின் தோற்றமும் வளர்ச்சியும் - யாப்பும் உவமங்களும் - கருத்துக்களின் மூல ஆய்வு",
+      "publication": "",
+      "notes": "'ஒப்/பாய்வு' joined across the line break."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "pdf_page": 95,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "86",
+  "entries": [
+    {
+      "index_number": "447",
+      "heading_above": "",
+      "title": "The women poets of Tamil nadu (Cankam age)",
+      "language_marker": "T",
+      "author": "Natarajan, D",
+      "degree": "PhD",
+      "year": "1973",
+      "university_code": "Ms",
+      "pages": "x + 388 + 215",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai Pakuti I 2 Caṅkakālac camutāyam, makaḷir cālpu 3 Ārāyccik kutaviya aṭṭavaṇaip paṭṭiyal 4 Nallicaippulami melliyalār, Valaṅkiya peyarum vāḻviṭak kuṟippum Pakuti II 5 Pulamaic celviyar, pāṭaliṟ kānum palporu ḷāyvu 6 Peṇnirmaiyum pēcuntiṟaṉum 7 Muṭivurai Piṉṉiṇaippu 1 Ārāyccik kutaviya cila nūṟkaḷ peyarp paṭṭiyal 2 Itaṉ totarpāṉa piṟa ceytikaḷ 3 Centamiḻc celviyar ceyyuṭṭiraṭṭu",
+      "notes": "The e of 'age' in the title is printed inverted/damaged. In the contents the a of 'Nallicaippulami' is a damaged sort; 'palporu ḷāyvu' is split over a line break with no hyphen and is kept as printed. Several small under-marks (e.g. in 'makaḷir', 'vāḻviṭak', 'Peṇnirmaiyum') are faint."
+    },
+    {
+      "index_number": "448",
+      "heading_above": "",
+      "title": "Thirumurukāṟṟuppaṭai",
+      "language_marker": "",
+      "author": "Jesudasan, M",
+      "degree": "MA",
+      "year": "1969",
+      "university_code": "A",
+      "pages": "165",
+      "abstract": "",
+      "table_of_contents": "Introduction. Nakkīrar. Hero of the poem. Justification of the Title. Substance of the poem. The six shrines of Lord Muruga. Civilization and culture of the Tamils, Allusions of Mythology. Similes in Thirumurukāṟṟup paṭai. Literary beauties. Prosody. The philosophical ideas. Conclusion. Appendix : Internal and external references. Subject index. miscellaneous, The Tamil text of Thirumurukarruppatai. Bibliography",
+      "notes": "The last occurrence, 'Thirumurukarruppatai', is printed without diacritics; copied as printed."
+    },
+    {
+      "index_number": "449",
+      "heading_above": "",
+      "title": "Tirumurukāṟṟuppaṭai",
+      "language_marker": "T",
+      "author": "Ramamurthy, S",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "50",
+      "abstract": "",
+      "table_of_contents": "1 Nakkīrar varalāṟu 2 Murukaṉ varalāṟu 3 Amaippu 4 Murukaṉiṉ peruñciṟappu 5 Tattuvam 6 Nakkīrar pulamai 7 Nakkīrarum piṟkālap pulavarum",
+      "notes": ""
+    },
+    {
+      "index_number": "450",
+      "heading_above": "",
+      "title": "Tirumurukāṟṟuppaṭai",
+      "language_marker": "T",
+      "author": "Shanmugam, V",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "59",
+      "abstract": "",
+      "table_of_contents": "1 Nāyiṟum murukum 2 Muruku 3 Toṭakkam 4 Kuṟiñciyum neytalum 5 Tāḷum taṭakkaiyum 6 Piṟaciṟappukaḷ 7 Aṟupakai nikkal 8 Murukaṉiṉ āṟṟalum piṟar āṟṟalum",
+      "notes": "The bottom line of the page is smudged: 'Aṟupakai nikkal' and the underlines in 'piṟar' are doubtful readings."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "pdf_page": 116,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "107",
+  "entries": [
+    {
+      "index_number": "556",
+      "heading_above": "",
+      "title": "Vaḷḷuvar vakutta aṟam",
+      "language_marker": "T",
+      "author": "Petretius, K",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "85",
+      "abstract": "",
+      "table_of_contents": "1 Aṟak kōṭpāṭukaḷ-vaḷarcci peṟṟa nilai 2 Arakkōṭpāṭukaḷ-aṟiñar karuttukkaḷ 3 Pāyiram-ārāycci 4 Illaṟamum tuṟavaramum-iraṇṭu kōṇaṅkaḷ 5 Tattuva viḷakkam-vaḷḷuvar. Muṭivurai",
+      "notes": "The hyphen after 'Arakkōṭpāṭukaḷ' falls at a line end; kept as a dash because the other items use the same 'X-Y' pattern. 'tuṟava-ramum' is hyphenated across a line break and joined; the second r shows no underline. 'Arakkōṭpāṭukaḷ' (plain r) is as printed. The second ā of 'ārāycci' is broken."
+    },
+    {
+      "index_number": "557",
+      "heading_above": "",
+      "title": "Vaḷḷuvar vāymoḻi māṇpu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "109",
+      "abstract": "",
+      "table_of_contents": "1 Tōṟṟuvāy 2 Kuṟaḷ ciṟappu 3 Muppāl 4 Eḻumaiyum eḻupayanum mutalāṉa kaṭṭuraikaḷ 5 Aṟivu 6 Pētamai 7 Ākkam 8 Celvam 9 Vāymai 10 Oppuravākkam 11 Nalam 12 Naṉṟu 13 Teyvamāvar mutalāṉa kaṭṭuraikaḷ 14 Kaṇ 15 Oṟṟumaiyil vēṟṟumai mutalāṉa kaṭṭuraikaḷ 16 Naṭai paṟṟiya kaṭṭuraikaḷ",
+      "notes": "'Oppuravākkam' is printed with a plain r."
+    },
+    {
+      "index_number": "558",
+      "heading_above": "",
+      "title": "Vaḷḷuvattil poruḷiyaṟ karuttukkaḷ",
+      "language_marker": "T",
+      "author": "Jalaja, K.R",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "Mi",
+      "pages": "61",
+      "abstract": "",
+      "table_of_contents": "1 Nuḻaivāyil 2 Poruḷiyaṟkalai 3 Poruḷātāra nalaṉ 4 Vēḷāṇmaip poruḷiyal 5 Vaṇikap poruḷiyal 6 Aracap poruḷiyal 7 Potuvuṭaimaik koḷkaiyum camatarmak koḷkaiyum 8 Kaṭai vāyil",
+      "notes": "The second vowel of 'Poruḷātāra' is damaged (could be read as ī); read as ā. 'Vaṇikap' is printed without a macron on the first a."
+    },
+    {
+      "index_number": "559",
+      "heading_above": "",
+      "title": "Vedanayagam pillai’s Nītinul",
+      "language_marker": "",
+      "author": "George, P.K",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "9 + 95",
+      "abstract": "",
+      "table_of_contents": "Introduction. About the author. Scheme and synopsis. Tirukkural and nītinul. Literary merits. Echoes and reflections. Vedanayagam’s vocabulary. Bibliography",
+      "notes": "No language letter is printed after the title. 'Nītinul'/'nītinul' have no macron on the u, as printed."
+    },
+    {
+      "index_number": "560",
+      "heading_above": "",
+      "title": "Vētanāyakam piḷḷai iyaṟṟiya nītinūl (piṟpakuti)",
+      "language_marker": "T",
+      "author": "Maniyan, T",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "9 + 96 + 17",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Iyaipu neṟi. Tirukkuṟaḷum nītinūlum. Ilakkiya nalam. Aṇi nalam. Camutāya nōkku. Piṉṉiṇaippu",
+      "notes": "The macron of 'Camutāya' is broken."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "pdf_page": 18,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "9",
+  "entries": [
+    {
+      "index_number": "43",
+      "heading_above": "",
+      "title": "Madurai Hindu Nadar Dialect of Tamil (A descriptive study)",
+      "language_marker": "",
+      "author": "Jayaraj, P",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "4 + 190",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology. Morphophonemics. Morphology. Nouns. Verbs. Adjectives. Adverbs. Post position. Clitics. Particles. Lexicon",
+      "notes": ""
+    },
+    {
+      "index_number": "44",
+      "heading_above": "",
+      "title": "Padayachy Dialect of South Arcot",
+      "language_marker": "",
+      "author": "Subbarayal, P",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "256",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology. Morphophonemics. Noun morphology. Verb morphology. Particles. Clitics. Word index",
+      "notes": "Author's last letters are faint; read as 'Subbarayal'."
+    },
+    {
+      "index_number": "45",
+      "heading_above": "",
+      "title": "Padayachy Dialect of Trichy District",
+      "language_marker": "",
+      "author": "Ramasamy, K",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "180",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology. Morphophonemics. Noun morphology. Verb morphology. Lexicon. Bibliography",
+      "notes": ""
+    },
+    {
+      "index_number": "46",
+      "heading_above": "",
+      "title": "Parvatharajakula Dialect of Salem Tamil",
+      "language_marker": "",
+      "author": "Somasundara raju",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "2 + 195",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology. Morphophonemics. Verbs. Nouns. Appellative verbs. Particles. Clitics. Appendix. Bibliography",
+      "notes": ""
+    },
+    {
+      "index_number": "47",
+      "heading_above": "",
+      "title": "Phonological Grammar of the Pondicherry Dialect of Tamil",
+      "language_marker": "",
+      "author": "Arokia nathan, S",
+      "degree": "MA",
+      "year": "1968",
+      "university_code": "A",
+      "pages": "131",
+      "abstract": "",
+      "table_of_contents": "Introduction 1 Phonemic inventory 2 Allophonic distribution 3 Distinctive features 4 Frequency load of segmental phonemes 5 The phonological grammar of the dialect 6 Onsets nuclei and codas 7 Transformational restrictions 8 Application of transformational rules 9 The transformational rules and the distinctive features. Appendix: Vocabulary, Notations. Reference",
+      "notes": ""
+    },
+    {
+      "index_number": "48",
+      "heading_above": "",
+      "title": "Ramnad District Saliyar Dialect of Tamil",
+      "language_marker": "",
+      "author": "Irulappan, K.M",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "216",
+      "abstract": "This descriptive work consists of the Phonology and Morphology of the Saliyar dialect. In this, the speech of Saliyar is analysed, by positioning the place of Saliyar community in the social hierarchy. This work justifies this dialect as one of the varieties of Southern Dialect of Tamil",
+      "table_of_contents": "",
+      "notes": "Third digit of the year is damaged; read as 1974."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "pdf_page": 201,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "192",
+  "entries": [
+    {
+      "index_number": "1002",
+      "heading_above": "",
+      "title": "Nāmakkal kaviñar irāmaliṅkariṉ pāṭalkaḷ",
+      "language_marker": "T",
+      "author": "Matiyalakan, M. C",
+      "degree": "MOL",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "121",
+      "abstract": "Āyvu mukam. Kaviñar varalāṟum paṭaippukkaḷum- Viṭutalaip pāṭalkaḷ. Kāntīyap pāṭalkaḷ. Nāmakkal kaviñarin pārvaiyil teyvam, Tamiḻaṉ. Camutāyam. Aṟivuraikaḷ. Avaṉum avaḷum oru potup pārvai. Iṟuvāy",
+      "table_of_contents": "",
+      "notes": "'paṭaippukkaḷum-' ends a line with a hyphen and the next line begins with capital 'Viṭutalaip'; kept as printed (hyphen, then space). 'kavi-ñarin' and 'Aṟivurai-kaḷ' are hyphenated across line breaks and joined. 'kaviñarin' is printed with plain n. The mark under l in 'Tamiḻaṉ' is a faint short bar (read as ḻ). Degree printed as 'MOL'."
+    },
+    {
+      "index_number": "1003",
+      "heading_above": "",
+      "title": "Nā Pārtta cāratiyiṉ kuṟiñci malar, Neñcak kaṉal",
+      "language_marker": "T",
+      "author": "Indira, M. V",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "83+5",
+      "abstract": "Muṉṉurai. Āciriyar varalāṟu. kataic curukkam. Pāttirap paṭaippu. Pāttira ārāycci. Varuṇaṉaikaḷum uvamaikaḷum. Putiṉattiṉ nilaik kaḷaṉ. Amaippum uttikaḷum. Moḻinaṭai, Piṉṉurai. Piṉṉiṇaippu",
+      "table_of_contents": "",
+      "notes": "'utti-kaḷum' is hyphenated across a line break and joined. The mark under l in 'Moḻinaṭai' is a short bar (read as ḻ); a comma follows it as printed."
+    },
+    {
+      "index_number": "1004",
+      "heading_above": "",
+      "title": "Nā Pārtta cāratiyiṉ kōpuratīpam Ātmāviṉ rākaṅkaḷ",
+      "language_marker": "T",
+      "author": "Karunamurthy, V",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "78+7",
+      "abstract": "Muṉṉurai. Tamiḻakattiṉ putiṉa varalāṟu. Āciriyar vaḻkkai varalāṟu. kataic curukkam. Putiṉaṅkaḷiṉ nilaik kaḷaṉ. Putiṉaṅkaḷiṉ naṭai. Putiṉa uvamaikaḷ. Pāttira āyvu Amaippum uttikaḷum. Muṭivurai, Piṉṉiṇaippu",
+      "table_of_contents": "",
+      "notes": "The marks under l in 'Tamiḻakattiṉ' and 'vaḻkkai' are short bars (read as ḻ). 'vaḻkkai' is printed with short a (no macron), as transcribed. No full stop after 'Pāttira āyvu'."
+    },
+    {
+      "index_number": "1005",
+      "heading_above": "",
+      "title": "Nā Pārtta cāratiyiṉ poṉvilaṅku cattiya veḷḷam",
+      "language_marker": "T",
+      "author": "Kothai, E",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "73+5",
+      "abstract": "Muṉṉurai. Āciriyar varalāṟu. Putiṉaṅkaḷiṉ potu nōkku. Putiṉat toṭarpukaḷ. Putiṉaṅkaḷ eḻunta cūḻal, Talaippup poruttam. Kataic curukkam. Pāttira ārāycci. Nilaikkaḷaṉ. Naṭai. Uttikāḷ Cāmutāya nōkku. mēṟkōḷ. Piṉṉiṇaippu",
+      "table_of_contents": "",
+      "notes": "'Nilaik-kaḷaṉ' is hyphenated across a line break and joined. The marks under l in 'eḻunta' and 'cūḻal' are short bars (read as ḻ). 'Uttikāḷ' and 'Cāmutāya' (long ā) are as printed."
+    },
+    {
+      "index_number": "1006",
+      "heading_above": "",
+      "title": "Nā pārttacāratiyiṉ poṉvilaṅku oru tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No author printed."
+    },
+    {
+      "index_number": "1007",
+      "heading_above": "",
+      "title": "Nā pā viṉ kuṟiñci malar poṉvilaṅku oppiyal āyvu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "Mi",
+      "pages": "62",
+      "abstract": "",
+      "table_of_contents": "1 Putiṉak kaṇṇōṭṭattil āyvup putiṉaṅkaḷ peṟum iṭam 2 Kataik karuvum karu amaippum 3 Pāttirap paṭaippu 4 Muraṇum mōtalum 5 Kātal naviṟcci 6 Piṉpulam — kālamum iṭamum 7 Camutāya nōkku 8 Muṭivurai",
+      "notes": "No author printed. Contents items 4-8 are printed at the top of the next page (printed page 193); merged here. A dash ends the line after 'Piṉpulam'; kept as a dash. 'Muraṇum' (plain r, ṇ) and 'Kātal' are as printed."
+    }
+  ]
+}

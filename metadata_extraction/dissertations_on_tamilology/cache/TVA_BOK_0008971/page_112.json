@@ -1,0 +1,91 @@
+{
+  "pdf_page": 112,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "103",
+  "entries": [
+    {
+      "index_number": "534",
+      "heading_above": "",
+      "title": "Nālaṭiyār tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "Loganathan, P. K.",
+      "degree": "MLitt",
+      "year": "1973",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count and no annotation are printed."
+    },
+    {
+      "index_number": "535",
+      "heading_above": "",
+      "title": "Nāṉmaṇik kaṭikai",
+      "language_marker": "T",
+      "author": "Chandra Sekaran, S",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "2 + 76 + 9",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Nūlum nūlāciriyarum. Tiruk kuṟaḷum nāṉmaṇik kaṭikaiyum. Tiruk kuṟaḷil collapperāk karuttukkaḷ Ilakkiyanalam. Aṇi nalaṉ. Oppumaippakuti. Piṉṉi ṉaippu",
+      "notes": "'nāṉ-' is hyphenated at a line break and joined to 'maṇik'. 'Piṉṉi' ends a line without a hyphen and 'ṉaippu' (underlined n) begins the next; joined with a space as printed. No full stop after 'karuttukkaḷ'. 'collapperāk' is as printed."
+    },
+    {
+      "index_number": "536",
+      "heading_above": "",
+      "title": "Naṉṉeṟi Veṟṟivēṟkai",
+      "language_marker": "T",
+      "author": "Muhammed Abdul Kadhar, M. A.",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "77 + 20",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Nūlum nūlāciriyar varalārum. Poruṭ pākupāṭu. Tirukkuṟaḷōṭu oppumaik karuttukkaḷ. Tirukkuṟaḷōṭu vērrumaik karuttukkaḷ. Naṭaiyum yāppum. Aṇikaḷ. Piṉṉurai. Piṉṉiṇaippu",
+      "notes": "'M. A.' after the name is read as the author's initials. 'varalārum' and 'vērrumaik' are printed without underlines on the r's; copied as read. The underline in the second 'Tirukkuṟaḷōṭu' is faint. The full stop after 'Piṉṉurai' is printed as a raised dot."
+    },
+    {
+      "index_number": "537",
+      "heading_above": "",
+      "title": "Nītineṟi viḷakkam",
+      "language_marker": "T",
+      "author": "Chembiyan, K",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "111 + 13",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Nītineṟi viḷakkam. Tirukkuṟaḷoṭu oppīṭu. Putuk karuttukkaḷ. Piṟa ilakkiyaṅkaḷōṭu oppiṭu. Aṇiyaḻaku. Ilakkiyac ciṟappu. Muṭivurai. Piṉṉiṇaippu",
+      "notes": "In 'ilakkiyaṅkaḷōṭu' the ṅ is broken in print. Copied as printed: 'Tirukkuṟaḷoṭu' (short o) and the second 'oppiṭu' (short i). The ḷ of 'viḷakkam' in the contents is damaged."
+    },
+    {
+      "index_number": "538",
+      "heading_above": "",
+      "title": "Nītinūl, Vētanāyakam piḷḷai iyaṟṟiyatu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "65",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Nīti ilakkiyat tōṟṟamum vaḷarcciyum 3 Nītinūlil paḻaiya nītikaḷ 4 Nītinūlil putiya nītikaḷ 5 Nītinūlil ilākkiya vaṉappu 6 Muṭivurai",
+      "notes": "'ilākkiya' is printed with a macron; copied as read."
+    },
+    {
+      "index_number": "539",
+      "heading_above": "",
+      "title": "Nīti veṇpā",
+      "language_marker": "T",
+      "author": "Ekambaram, K",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "2 + 128 + 8",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Nūlum āciriyarum. Iḷakkiyanalam. Camūtā yāp pōkku. Aṇi nalaṉkaḷ. Iyaipu neṟi. Nītiveṇpā tirukkuṟal oppumai. Putiya nītikaḷ. Uvamainalaṉ. Nītiveṇpā piṟa nīti nūlkaḷ. Nītivenpā piṟa ilakkiyaṅkaḷ. piṟcērkkai",
+      "notes": "The whole contents list is printed at the top of the next page; merged here. Copied as printed: 'Iḷakkiyanalam' (dot under the l), 'Camūtā' at a line end without a hyphen followed by 'yāp' (joined with a space), 'tirukkuṟal' (l without dot), the second 'Nītivenpā' (plain n) and lower-case 'piṟcērkkai'."
+    }
+  ]
+}

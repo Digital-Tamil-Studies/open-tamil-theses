@@ -1,0 +1,77 @@
+{
+  "pdf_page": 133,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "124",
+  "entries": [
+    {
+      "index_number": "649",
+      "heading_above": "",
+      "title": "Kampaṉ kaṇṭa ayōtti",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "93",
+      "abstract": "",
+      "table_of_contents": "Mukavurai. Vīrakāviyam. Mūttavaṉ irāmaṉ. Iḷaiyavar nālvar: Kukaṉ, Parataṉ, Ilakkuvaṉ, Catturukkan. Araciyar mūvar. Ēntal tayarataṉ Pāttirap paṭaippil piṟar. Kampaṉ pāttirap paṭaipput tiṟaṉ. Muṭivurai",
+      "notes": "'Catturukkan' ends in a plain n as printed. A stray mark between 'pāttirap' and 'paṭaipput' is ignored. The underline in 'Parataṉ' is faint."
+    },
+    {
+      "index_number": "650",
+      "heading_above": "",
+      "title": "Kampaṉ kaṇṭa Cītai",
+      "language_marker": "T",
+      "author": "Krishnaveni, K",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "K",
+      "pages": "4 + 102 + 1",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai: Pāttiraṅkaḷiṉ potunilai, Cītaiyiṉ pāttirap paṭaippu, Caṅka ilakkiyattil cītaiyiṉ kuṟippu 1 Cītaiyiṉ puṟa aḻaku 2 Paṇpukaḷ 3 Pāttira iṉṟiyamaiyāmai. Tuṇai nūlkaḷ",
+      "notes": "The macron on the i of 'Cītai' in the title is faint and merges with the letter."
+    },
+    {
+      "index_number": "651",
+      "heading_above": "",
+      "title": "Kampaṉ kaṇṭa kavikkulam",
+      "language_marker": "T",
+      "author": "Cudalaik kannu, A",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "K",
+      "pages": "144",
+      "abstract": "",
+      "table_of_contents": "Munṉurai 1 Kampar 2 Kāviyam 3 Kāṭṭiya kulaṅkaḷ—kavikkulam 4 Kavik kulattavariṉ ciṟappiyal 5 Irāma ilakkumaṇarōṭum tiṟa kulattārōṭum kavikkulattārkkuḷḷa uṟavu 6 Kavikkulattavariṉ iṉṟiyamaiyāmai. Muṭivurai. Tuṇai nūṟkaḷ",
+      "notes": "'Munṉurai' is printed with only the second n underlined. The dash after 'kulaṅkaḷ' falls at a line end; joined to 'kavikkulam' without a space. 'tiṟa' is as printed."
+    },
+    {
+      "index_number": "652",
+      "heading_above": "",
+      "title": "Kampaṉ kaṇṭa uyiriṉaṅkaḷ",
+      "language_marker": "T",
+      "author": "Florence Das, M",
+      "degree": "MA",
+      "year": "1968",
+      "university_code": "K",
+      "pages": "2 + x + 2 + 204 + 2 + iii",
+      "abstract": "",
+      "table_of_contents": "I Mutukelumpaṟṟavai 1 Puḻukkaḷ 2 Kaṇukkālikaḷ 3 Melluṭalikaḷ II Mutukelumpuḷḷavai 1 Mīṉkaḷ 2 Nilam nīr vāḻvaṉa 3 Ūrvan̄a 4 Paṟavaikaḷ 5 Pālūṭṭikaḷ III Piṟcērkkaikaḷ",
+      "notes": "In 'Ūrvan̄a' the n carries a bar above instead of below (likely a misplaced ṉ); copied as printed with n + combining macron. 'Piṟ-cērkkaikaḷ' is hyphenated across a line break and joined. A further line after the contents reads 'Published. 1968 Jayakumari Stores, Nagercoil' (a stray mark before 'Nagercoil' ignored)."
+    },
+    {
+      "index_number": "653",
+      "heading_above": "",
+      "title": "Kampaṉ paṭaippil kaikēci",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "140",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Kāppiyaṅkaḷil kaikēci 3 Tēviyaril tēvi 4 Koṭumaṉak kūṉiyum kavar maṉak kaikēciyum 5 Vāymai maṉṉaṉum vaṇmaik kēkayaṉ mātum 6 Kōcalai kumaraṉum parataṉ tāyum 7 Tāyum cēyum 8 Kaikēciyiṉ cūḻccit tiṟaṉ 9 Kāviyap pōkkil kaikeci nilai 10 Matiyai viti veṉṟatu 11 Kaikēci kuṟṟavāḷiyā? 12 Muṭivurai",
+      "notes": "The contents continue at the top of the next page from 'kumara-|ṉum parataṉ tāyum'; merged here. In item 9 'kaikeci' has a mark under the e instead of a macron above (misplaced macron?); copied without the macron."
+    }
+  ]
+}

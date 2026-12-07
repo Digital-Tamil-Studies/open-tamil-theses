@@ -1,0 +1,63 @@
+{
+  "pdf_page": 22,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "13",
+  "entries": [
+    {
+      "index_number": "62",
+      "heading_above": "",
+      "title": "A Frequency word list for modern Tamil",
+      "language_marker": "",
+      "author": "Shanmugam, R",
+      "degree": "PhD",
+      "year": "1973",
+      "university_code": "Mi",
+      "pages": "580",
+      "abstract": "",
+      "table_of_contents": "1 General plan of the thesis 2 Statistical linguistics and frequency studies 3 Remarks on the language 4 Thesis list",
+      "notes": "The two lines at the top of this page continue entry 61 from the previous page and are recorded there."
+    },
+    {
+      "index_number": "63",
+      "heading_above": "",
+      "title": "A Generative grammar of modern literary Tamil",
+      "language_marker": "",
+      "author": "Kothandaraman, R",
+      "degree": "PhD",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "356",
+      "abstract": "",
+      "table_of_contents": "Introduction 1 Phrase structure 2 Grammatical transformations 3 Morpho-phonemics. Select Bibliography",
+      "notes": ""
+    },
+    {
+      "index_number": "64",
+      "heading_above": "",
+      "title": "A Modern evaluation of Naṉṉūl (Eḻuttatikāram)",
+      "language_marker": "",
+      "author": "Vijaya venugopal, G",
+      "degree": "MLitt",
+      "year": "1963",
+      "university_code": "A",
+      "pages": "566",
+      "abstract": "Published. 1968 Annamalai University",
+      "table_of_contents": "Introduction I Pre Naṉṉul 1 Avinayam and Naṉṉūl 2 Yāpparuṅkala virutti Yāpparuṅkalak kārikai and Naṉṉūl 3 Viracōḻiyam and Naṉṉūl 4 Nēminātam and Naṉṉūl 5 Tolkāppiyam and Naṉṉūl 6 Ilampūraṇar's commentary and Naṉṉūl II Post Naṉṉūl 1 Ilakkaṇa viḷakkam and Naṉṉūl 2 Introduction and importance of the commentaries 3 Mayilai nātar's commentary on Naṉṉūl 4 Caṅkara namaccivāyar's commentary on Naṉṉūl 5 Civañāṉa cuvāmikal's works 6 Rāmānuca kavirāyar's commentary on Naṉṉūl 7 Toṉṉūl viḷakkam and Naṉṉūl 8 Muttu vīriyam and Naṉṉūl 9 Other commentators and authors",
+      "notes": "Third digit of the publication year is broken; read as 1968. The first \"Pre Naṉṉul\" is printed without a macron. Several macrons in the contents are faint or broken (Viracōḻiyam, Nēminātam, namaccivāyar, Civañāṉa, cuvāmikal, Rāmānuca, kavirāyar) and the marks under l in Eḻuttatikāram, Viracōḻiyam and viḷakkam are small, so ḻ/ḷ could be confused."
+    },
+    {
+      "index_number": "65",
+      "heading_above": "",
+      "title": "An Outline of the verb morphology in modern Tamil",
+      "language_marker": "R",
+      "author": "Andronov, M",
+      "degree": "PhD",
+      "year": "1960",
+      "university_code": "U",
+      "pages": "250",
+      "abstract": "",
+      "table_of_contents": "Introduction 1 Finite forms 2 Non-finite forms 3 Negative forms 4 colloquial forms. Conclusion. Supplements: Classification of verbs, Sample paradigm, Bibliography, Abbreviations",
+      "notes": ""
+    }
+  ]
+}

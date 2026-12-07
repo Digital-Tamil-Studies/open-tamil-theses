@@ -1,0 +1,77 @@
+{
+  "pdf_page": 67,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "58",
+  "entries": [
+    {
+      "index_number": "300",
+      "heading_above": "",
+      "title": "Eṭṭuttokaiyil Paripāṭal",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "79",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Eṭṭuttokai nūṟkaḷ 3 Paripāṭal 4 Pāṭiyavar varalāṟu 5 Paripāṭalum piṟa nūṟkaḷum 6 Cuvaip pakutikaḷ 7 Kavikaḷum varalāṟṟuk kuṟippukaḷum 8 Uvamai nayam 9 Paḻakka vaḻakkaṅkaḷ 10 Muṭivurai",
+      "notes": ""
+    },
+    {
+      "index_number": "301",
+      "heading_above": "",
+      "title": "Eṭṭuttokaiyil tōḻi",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "56",
+      "abstract": "",
+      "table_of_contents": "1 Eṭṭut tokaiyil tōḻi 2 Kaṟpaṉaik kuṟippu 3 Uvamai nayam 4 Aṟattoṭu niṟṟal 5 Pāttirap paṭaippu",
+      "notes": "The item number '3' in the contents list is damaged."
+    },
+    {
+      "index_number": "302",
+      "heading_above": "",
+      "title": "Fine arts and crafts in Pattuppattu and Ettuttokai",
+      "language_marker": "",
+      "author": "Vaithia lingam, S",
+      "degree": "MLitt",
+      "year": "1964",
+      "university_code": "A",
+      "pages": "390",
+      "abstract": "",
+      "table_of_contents": "Introduction. Fine arts: 1 Nature of art, aesthetic sense and experience 2 Music: Tōṟkaruvi (Percussion instruments) Wind instruments, Stringed instruments, Cymbals-bell metal instruments, etc 3 Dance 4 Drama 5 Painting 6 Sculpture 7 Architecture. Crafts: 8 Crafts with agriculture as centre 9 The art of black smith 10 Carpentry 11 Weaving 12 Pottery 13 Metallic works-jewellery 13 ōlai work and coir making 15 Leather work 16 Toys. Bibliography",
+      "notes": "The item number 13 is printed twice and there is no 14; kept as printed."
+    },
+    {
+      "index_number": "303",
+      "heading_above": "",
+      "title": "Historical material in Cankam literature",
+      "language_marker": "",
+      "author": "Sundaram, M",
+      "degree": "PhD",
+      "year": "1962",
+      "university_code": "Ms",
+      "pages": "ix+367",
+      "abstract": "",
+      "table_of_contents": "Part I 1 Introduction 2 Sources 3 Geographical impact on the history of Tamilakam 4 Cankam and its age 5 Kings and chieftians Part II 1 Kingship 2 Law justice and police 3 The art of war 4 Industry and trade 5 Arts 6 Social life 7 Religious life 8 Cankam poets who supplied historical material",
+      "notes": "'chieftians' is the book's spelling."
+    },
+    {
+      "index_number": "304",
+      "heading_above": "",
+      "title": "Home life among the Tamils in the Sangam age",
+      "language_marker": "",
+      "author": "Gnanambal, K",
+      "degree": "MLitt",
+      "year": "1943",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    }
+  ]
+}

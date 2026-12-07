@@ -1,0 +1,63 @@
+{
+  "pdf_page": 224,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "215",
+  "entries": [
+    {
+      "index_number": "1126",
+      "heading_above": "",
+      "title": "Women in Tamil society, the classical period",
+      "language_marker": "",
+      "author": "Devapoobathy Nadarajah",
+      "degree": "MA",
+      "year": "1966",
+      "university_code": "M",
+      "pages": "+ 189",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "Published. 1970 Department of Indian studies, University of Malaya. Kualalumpur. 'Univer-sity' is hyphenated across a line break and joined. The page count is printed as 'M + 189', with a plus sign and no number before it; recorded as printed."
+    },
+    {
+      "index_number": "1127",
+      "heading_above": "HISTORY AND POLITICS",
+      "title": "Administration and social life under the pallavas",
+      "language_marker": "",
+      "author": "Meenakshi, C",
+      "degree": "MLitt",
+      "year": "1938",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed."
+    },
+    {
+      "index_number": "1128",
+      "heading_above": "",
+      "title": "Administration and social life under Vijayanagar and Economic life in the Vijayanagar empire",
+      "language_marker": "",
+      "author": "Mahalingam, T. V",
+      "degree": "DLitt",
+      "year": "1942",
+      "university_code": "Ms",
+      "pages": "viii + 414 + 4 + 58",
+      "abstract": "",
+      "table_of_contents": "Preface, etc Part I Administration 1 Introductory 2 Central government 3 Revenue administration 4 Law justice and police 5 Military organisation, warfare and diplomacy 6 Provincial government 7 Local government Part II Social life 8 Society 9 Religion 10 Education and literature 11 Architecture, sculpture and painting. Genealogical tables. Index",
+      "notes": "'Part I' and 'Part II' are printed in italics. The last page figure '58' is poorly printed (the 8 is broken and could be read as 3); best reading 58."
+    },
+    {
+      "index_number": "1129",
+      "heading_above": "",
+      "title": "Administrative policies of the government of Madras 1800–1835",
+      "language_marker": "",
+      "author": "Balasundaram, S. N",
+      "degree": "MLitt",
+      "year": "1963",
+      "university_code": "Ms",
+      "pages": "xiii + 581 + 47",
+      "abstract": "",
+      "table_of_contents": "Preface. Introduction, etc Part I Prologue 1 Formation of Madras Presidency 2 Constitution of the company's government in India 3 Evolution of the general executive administration 4 Extension of Madras executive system 5 Restoration of law and order 6 Early administration 7 Introduction of the Bengal administrative system Part II Rivals 8 Survey of revenue policies 9-11 Zamindari tenure and zamindari settlement 12 Introduction of zamindari system 13 Review 14-17 Two systems and village settlement 18-20 Rayatwari system Part III Cornwallis versus Munro 21 Triumph of Munro system 22 Supreme court 23 Judicial system 24 Bengal system 25 Judicial commission 26 Conclusion. Appendix, etc",
+      "notes": "Contents continue at the top of the next page (printed page 216) from '22 Supreme court' onward; merged here. 'Part I', 'Part II' and 'Part III' are printed in italics. 'Corn-wallis' is hyphenated across a line break and joined. The dash in '1800–1835' is rendered as an en dash."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "pdf_page": 85,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "76",
+  "entries": [
+    {
+      "index_number": "395",
+      "heading_above": "",
+      "title": "Paripāṭalil iyaṟkai",
+      "language_marker": "T",
+      "author": "Annie Mrithulakumari Thomas",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "K",
+      "pages": "2 + 164",
+      "abstract": "Published. 1971 Jayakumari stores, Nagercoil",
+      "table_of_contents": "Muṉṉurai 1 Iyaṟkai 2 Ilakkiyattil iyaṟkai 3 Tamiḻ ilakkiyattil iyaṟkai 4 Iyaṟkaiyil iṟai 5 Paripāṭalil kuṟiñci, Varuṇaṉai vēṟupāṭu 6 Paripāṭalil marutam, Varuṇaṉai vēṟupāṭu, Āṟu piṉṉaṇiyā 7 Paripāṭalil poḻutu 8 Paripāṭalil iyaṟkai peṟum paṅku. Tokuppu: 1 Paripāṭalil iyaṟkai varuṇaṉai payilum iṭaṅkaḷ 2 Paripāṭalil iyaṟkai uvamaikaḷ",
+      "notes": "Contents list is followed by a publication note (in abstract)."
+    },
+    {
+      "index_number": "396",
+      "heading_above": "",
+      "title": "Paripāṭalil murukaṉ",
+      "language_marker": "T",
+      "author": "Selvaraj, S",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "55",
+      "abstract": "",
+      "table_of_contents": "1 Murukaṉaip paṟṟiya purāṇa varalāṟu 2 Paraṅkuṉṟam 3 Palavakai muruka vaḻipāṭu 4 Tamiḻum murukanum 5 Piṟa nūlkaḷ kāṭṭum muruka vaḻipāṭukaḷ 6 Murukaṉ aruḷāl nikaḻum kāṭcikaḷ 7 Murukaṉ perumai 8 Muṭivurai",
+      "notes": "'murukanum' in item 4 is printed without an underline on the n."
+    },
+    {
+      "index_number": "397",
+      "heading_above": "",
+      "title": "Paripāṭalil tirumāl",
+      "language_marker": "T",
+      "author": "Sundararajan, R. K",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Tamiḻakattil tirumāl vaḻipāṭu 3 Tolkāppiyamum tirumālum 4 Caṅkakālattil tirumāl 5 Paripāṭal 6 Vaḻipāṭṭu vaḷarcci 7 Iṟaivaṉiṉ aintu nilaikaḷ 8 Iyaṟkai varuṇaṉai 9 Paripāṭalil nayaṅkaḷ",
+      "notes": ""
+    },
+    {
+      "index_number": "398",
+      "heading_above": "",
+      "title": "Patiṟṟuppattu Kāppiyāṟṟuk kāppiyaṉār",
+      "language_marker": "",
+      "author": "Chinnappan, K",
+      "degree": "MA",
+      "year": "1969",
+      "university_code": "A",
+      "pages": "77",
+      "abstract": "",
+      "table_of_contents": "Introduction. Author of the poem. Explanation of the titles. Substance of the patikam. Substance of the poem. Hero of the poems. Literary beauties. Similes and metaphors. Culture and civilization as reflected in the poems. Historical references. Prosody. Appendix: Internal and external references. Subject index. Conclusion. Bibliography",
+      "notes": "Contents list continues at the top of the next page (printed p. 77)."
+    }
+  ]
+}

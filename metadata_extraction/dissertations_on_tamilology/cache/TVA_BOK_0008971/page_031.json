@@ -1,0 +1,77 @@
+{
+  "pdf_page": 31,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "22",
+  "entries": [
+    {
+      "index_number": "107",
+      "heading_above": "",
+      "title": "The Tamil verbs",
+      "language_marker": "",
+      "author": "Manickam, V. Sp",
+      "degree": "MOL",
+      "year": "1948",
+      "university_code": "Ms",
+      "pages": "vi + 122",
+      "abstract": "",
+      "table_of_contents": "1 The verbal forms 2 The nature of verbal roots 3 Changes in the verbal roots 4 Some verbal roots, an examination 5 The loss of old verbal roots 6 The rise of new verbal roots 7 Changes of meaning 8 Taṉviṉai and piṟaviṉai 9 A taṉviṉai verb 10 General remarks on tenses 11 The future implicit in the root 12 The formation of the future 13 The nagative verb 14 The present tense infixes of the Sangam period. Conclusion",
+      "notes": "\"nagative\" is printed so. The author's initials are printed \"V. Sp\"."
+    },
+    {
+      "index_number": "108",
+      "heading_above": "",
+      "title": "The Treatment of Morphology in Tolkāppiyam",
+      "language_marker": "",
+      "author": "Israel, M",
+      "degree": "PhD",
+      "year": "1965",
+      "university_code": "Ms",
+      "pages": "xiv + 351 + 29 + 16 + 12",
+      "abstract": "",
+      "table_of_contents": "Preface, etc. 1 Introduction 2 Nouns 3 Pronouns 4 Numerals 5 Verbal nouns and derivative nouns 6 Cases 7 Cāriyai or flexional increments 8 Verbs 9 Personal finite verbs 10 So called appellatives 11 Imperatives 12 Impersonal verbs 13 Non-finite verbs 14 Tense 15 Negative voice 16 Passive voice 17 A study of the so called iṭaiccol 18 A critical study of uriccol 19 Compounds 20 Repetitive expressions. Conclusion. Appendices. Bibliography. Index",
+      "notes": ""
+    },
+    {
+      "index_number": "109",
+      "heading_above": "",
+      "title": "Tolkāppiyam ceyyuḷiyal, oru tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "Saimon",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "110",
+      "heading_above": "",
+      "title": "Treatment of noun in Aṣṭādhyātī and Tolkāppiyam",
+      "language_marker": "",
+      "author": "Meenakshi, K",
+      "degree": "Post Doctoral",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "20 + 341 + 6 + 3",
+      "abstract": "",
+      "table_of_contents": "1 Introduction 2 Treatment of noun in Aṣṭādhyātī 3 Treatment of noun in Tolkāppiyam 4 Comparative study of the treatment of noun in Aṣṭādhyātī and Tolkāppiyam. Conclusion. Definition of technical terms. Bibliography",
+      "notes": "The degree is printed as \"Post Doctoral\". \"Aṣṭādhyātī\" is printed so (with t, not y) in all three occurrences."
+    },
+    {
+      "index_number": "111",
+      "heading_above": "",
+      "title": "Uvakaic cuvai",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "64",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Caṅka ilakkiyattil uvakaic cuvai 3 Kāppiyaṅkaḷil uvakaic cuvai 4 Iṭaikkāla ilakkiyattil uvakaic cuvai 5 Piṟkāla Ilakkiyaṅkaḷil uvakaic cuvai 6 Muṭivurai",
+      "notes": "No author is printed. The contents list is printed at the top of the next page and merged here. In Iṭaikkāla the ṭ and ā are faintly printed."
+    }
+  ]
+}

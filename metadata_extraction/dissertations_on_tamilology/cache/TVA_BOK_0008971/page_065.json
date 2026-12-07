@@ -1,0 +1,77 @@
+{
+  "pdf_page": 65,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "56",
+  "entries": [
+    {
+      "index_number": "289",
+      "heading_above": "",
+      "title": "Caṅkam Polity",
+      "language_marker": "",
+      "author": "Subramanian, N",
+      "degree": "PhD",
+      "year": "",
+      "university_code": "A",
+      "pages": "xvi+391+6+5+18",
+      "abstract": "Published. 1966 Asia Publishing House. Madras",
+      "table_of_contents": "Part I Introductory 1 The Caṅkam 2 The survey of the source 3 The age of Caṅkam Part II Caṅkam polity Governmental: 4 Government at the capital 5 Municipal and village Government 6 Warfare and military organization 7 Law and justice 8 Revenue and finance 9 Economic activities Part III Caṅkam polity Social: 10 Social life 11 Education literature and fine arts 12 Religion 13 The political philosophy of the Caṅkam Tamils. Appendix. Bibliography. Index",
+      "notes": "No year is printed on the author line. The annotation has a contents list followed by a publication note; the publication note is in abstract."
+    },
+    {
+      "index_number": "290",
+      "heading_above": "",
+      "title": "Ciṟupāṇāṟṟuppaṭai",
+      "language_marker": "",
+      "author": "Rangaswamy, K",
+      "degree": "MA",
+      "year": "1967",
+      "university_code": "A",
+      "pages": "152",
+      "abstract": "",
+      "table_of_contents": "Preface. Explanation. The author of the poems. Substance of the poem. Hero of the poem. Yāḻ. References: Literary references, Religious and mythological references, Historical references. Similes and metaphors. Tamil culture and civilization as found in the poem. Prosody. Literary beauties. Conclusion. Subject index. Bibliography",
+      "notes": ""
+    },
+    {
+      "index_number": "291",
+      "heading_above": "",
+      "title": "Ciṟupāṇāṟṟuppaṭai",
+      "language_marker": "T",
+      "author": "Muthaiya",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "53",
+      "abstract": "",
+      "table_of_contents": "1 Nattattaṉār varalāṟu 2 Nalliyak kōṭaṉ vaṟalāṟum ciṟappum 3 Āṟṟuppaṭai ilakkaṇamum amaippum 4 Varalāṟṟuc ceytikaḷ 5 Iyaṟkai 6 Uvamai 7 Naṭaic ciṟappu",
+      "notes": "In item 2 the word is printed 'vaṟalāṟum' with the first r underlined (apparent misprint for varalāṟum); kept as printed."
+    },
+    {
+      "index_number": "292",
+      "heading_above": "",
+      "title": "Ciṟupāṇāṟṟuppaṭai",
+      "language_marker": "T",
+      "author": "Subbiah, M",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "52",
+      "abstract": "",
+      "table_of_contents": "1 Kūṟum ceyti 2 Nila varṇaṉai 3 Viṟaliyiṉ kēcātipāta varuṇaṉai 4 Kaṭaiyeḻu vaḷḷalkaḷ 5 Nalliyak kōṭaṉ 6 Yāḻiṉ varuṇaṉai 7 Pāṇar vaṟumai 8 Pāṇar peṟum vaḷam 9 Muṭivurai",
+      "notes": ""
+    },
+    {
+      "index_number": "293",
+      "heading_above": "",
+      "title": "Ciṟupāṇāṟṟuppaṭai",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "62",
+      "abstract": "",
+      "table_of_contents": "1 Āṟṟuppaṭai 2 Nūṟporuḷ 3 Uvamat tiṟaṉ 4 Nalliyakkōṭaṉ nalliyalpukaḷ 5 Tamiḻp pulavar vāḻkkai nilai 6 Nila varṇaṉai 7 Tamiḻar vāḻkkai, paṇpāṭu",
+      "notes": "Entry starts at the foot of the page; its contents list is printed at the top of the next page."
+    }
+  ]
+}

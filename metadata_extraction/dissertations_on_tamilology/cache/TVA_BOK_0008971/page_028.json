@@ -1,0 +1,77 @@
+{
+  "pdf_page": 28,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "19",
+  "entries": [
+    {
+      "index_number": "95",
+      "heading_above": "",
+      "title": "Studies in Tamil prosodical theories",
+      "language_marker": "",
+      "author": "Chidambaranathan Chettiar, A",
+      "degree": "PhD",
+      "year": "1942",
+      "university_code": "A",
+      "pages": "xix + 197 + 10",
+      "abstract": "Published. 1943 Annamalai University. 'Advanced studies in Tamil Prosody'",
+      "table_of_contents": "Foreword, etc. 1 Introductory 2 The letter 3 The syllable 4 The foot 5 The line 6 Rhyme or toṭai 7 The āciriya verse 8 The vañci verse 9 Veṇpā 10 The Kali verse 11 The pāviṉams or supplemental metres 12 Augury in verse. Conclusion. Bibliography. Index",
+      "notes": "The year 1942 is underlined by hand on the scan; the underline is not part of the print."
+    },
+    {
+      "index_number": "96",
+      "heading_above": "",
+      "title": "Synonyms in Tamil",
+      "language_marker": "",
+      "author": "Samraj, S",
+      "degree": "MA",
+      "year": "1968",
+      "university_code": "A",
+      "pages": "287",
+      "abstract": "",
+      "table_of_contents": "Introduction. Synonyms. Views of native grammarians. Sources for the study of synonyms. Classification of the synonyms of Kanyakumari District. Delimitation of synonyms. Synonymic patterns. Synonym and style. Dictionary of synonyms in spoken Tamil. Dictionary of synonyms in written Tamil",
+      "notes": ""
+    },
+    {
+      "index_number": "97",
+      "heading_above": "",
+      "title": "Syntax in Tamil",
+      "language_marker": "",
+      "author": "Gangadharan",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "98",
+      "heading_above": "",
+      "title": "Tamiḻil puṇarcci vitikaḷ",
+      "language_marker": "T",
+      "author": "Manimaran, T.V",
+      "degree": "MA",
+      "year": "1968",
+      "university_code": "K",
+      "pages": "2 + 178 + 4",
+      "abstract": "",
+      "table_of_contents": "1 Tamiḻ moḻiyiṉ ciṟappu 2 Puṇarcci ilakkaṇattāl uṇṭākum payaṉkaḷ 3 Puṇarcci vakaikaḷ 4 Marapilakkaṇaṅkaḷil puṇariyalkaḷ 5 Uyirīṟṟup puṇarcci 6 Meyyīṟṟup puṇarcci 7 Kālattāl puṇarcci vitikaḷ māṟuvaṉa 8 Marapilakkaṇaṅkaḷil puṇarccikkuk kiḷantu viti kūṟappaṭṭa coṟkaḷ yāvai?",
+      "notes": "Three words are broken across lines with hyphens and joined here (Marapi-lakkaṇaṅkaḷil, Mey-yīṟṟup, kūṟap-paṭṭa). The marks under l are small, so ḻ/ḷ readings (Tamiḻ, moḻiyiṉ, kiḷantu) are best readings."
+    },
+    {
+      "index_number": "99",
+      "heading_above": "",
+      "title": "Tamiḻil vaḻakkukaḷ",
+      "language_marker": "T",
+      "author": "Kalai selvan, K",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "K",
+      "pages": "295",
+      "abstract": "Published. 1975 Jayakumari stores, Nagercoil",
+      "table_of_contents": "1 Vaḻakku-oru viḷakkam 2 Vaḻakku vakaikaḷ 3 Ilakkiyattil kāṇappaṭum vaḻakkukaḷ 4 Ilakkaṇattil kāṇappaṭum vaḻakkukaḷ 5 Cācaṉa vaḻakku 6 Kalaiccol vaḻakku 7 Kiḷai moḻiyiyal 8 Vēṭacantūr vaṭṭārak kavuṇṭarkaḷiṉ kiḷai moḻi 9 Tamiḻk kiḷaimoḻi āyvukaḷ. Āyvukkuttuṇaiyāṉa nūṟkal",
+      "notes": "The third digit of the year is faint; read as 7 (1975). The contents list and publication note are printed at the top of the next page and merged here. That passage is poorly printed: several under-marks on l are broken or missing, so ḻ/ḷ (vaḻakku, viḷakkam, kiḷai, moḻi, Tamiḻk) are best readings; the ṇ of kāṇappaṭum and the first ā of Cācaṉa are damaged; \"nūṟkal\" has no mark under the final l."
+    }
+  ]
+}

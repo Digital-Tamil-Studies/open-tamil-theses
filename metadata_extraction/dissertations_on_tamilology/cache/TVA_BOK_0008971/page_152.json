@@ -1,0 +1,77 @@
+{
+  "pdf_page": 152,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "143",
+  "entries": [
+    {
+      "index_number": "744",
+      "heading_above": "",
+      "title": "Tēmpāvaniyil kāppiyap paṇpukaḷ",
+      "language_marker": "T",
+      "author": "Pascal Arun Ilango, M",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "1 Kāppiyap potu āyvu 2 Tēmpāvaṇik kāppiyap pōkku 3 Kāppiyac ciṟappukkaḷ 4 Kāppiyap paṇpukaḷ",
+      "notes": "'Tēmpāvaniyil' in the title is printed with a plain n (no dot), as transcribed, though the contents list has 'Tēmpāvaṇik'."
+    },
+    {
+      "index_number": "745",
+      "heading_above": "",
+      "title": "Tēmpāvaṇiyil uvamaikaḷ",
+      "language_marker": "",
+      "author": "Mary Pushpa rani, S",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "K",
+      "pages": "4+184",
+      "abstract": "",
+      "table_of_contents": "1 Vīramāmuṉivarum Tamiḻum 2 Kāppiyak koḷkaiyum Tēmpāvaṇiyum 3 Uvamai 4 Tēmpāvaṇiyil uvamaiyiṉ paṅku 5 Iṟaivaṉ 6 Vaḷaṉ 7 Mariyāḷ 8 Yēcu 9 Nilam 10 Nīr 11 Ākāyam 12 Maram, ceṭi, kōṭi 13 Vilaṅku 14 Paṟavai 15 Pōrkkalak kāṭci 16 Pēy 17 Tattuvam 18 Uvamai veḷiyīṭu. Tuṇai niṉṟa nūṟkaḷ",
+      "notes": "No language letter is printed after the title, though the title is Tamil. A stray mark above the 7 in '1972' is ignored. The mark under l in 'Tamiḻum' is a short bar (ḻ) at high zoom; it is small and faint."
+    },
+    {
+      "index_number": "746",
+      "heading_above": "",
+      "title": "The Ramayana in Telugu and Tamil, a comparative study (with special reference to Ranganatha ramayana in Telugu and Kamparamayanam in Tamil)",
+      "language_marker": "",
+      "author": "Radhakrishna Sarma, C",
+      "degree": "PhD",
+      "year": "1967",
+      "university_code": "Ms",
+      "pages": "6+292+12+4",
+      "abstract": "",
+      "table_of_contents": "Preface, etc., 1 Ramayana the national epic 2 The Ramayana in Tamil 3 The Ramayana in Telugu 4 The Ramayana in folk songs (Tamil and Telugu) 5 Deviations from valmiki 6 Delineation of characters 7 Buddha Reddi and kampan (the authors) 8 Conclusions. Appendices. Bibliography",
+      "notes": "Published. 1973 Lakshminarayana granthamala, Madras"
+    },
+    {
+      "index_number": "747",
+      "heading_above": "",
+      "title": "Tiṟaṅkoḷ kōcalai",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "54",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Kōcalai pāttirap paṭaippu 3 Vāḻkkait tuṇai nalam 4 Tāymai nalam 5 Paṇpu nalaṉ 6 Muṭivurai",
+      "notes": "No author printed. 'Muṭi-vurai' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "748",
+      "heading_above": "",
+      "title": "Uyarntōr ēttum koḷkai",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "54",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No author or year printed. Entry ends at the foot of the page; the next page begins with 749."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "pdf_page": 58,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "49",
+  "entries": [
+    {
+      "index_number": "254",
+      "heading_above": "",
+      "title": "Akanāṉūṟu kāṭṭum aka vāḻvu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "68",
+      "abstract": "",
+      "table_of_contents": "1 Tamiḻar kaṇṭa akap puṟap pākupāṭu 2 Piṟamoḻi aka ilakkiyaṅkaḷ 3 Nūl pākupāṭu 4 Aka vāḻvu 5 Aka nāṉūṟu kāṭṭum māntar 6 Puṟattukku uriya ceytikaḷ 7 Iyaṟkaiyuṭaṉ iṇainta vāḻvu 8 Collōviyap paṭuttap paṭṭa tiṟam 9 Piṟa ceytikaḷ",
+      "notes": "No author and no year printed (line reads 'MA Mi 68')."
+    },
+    {
+      "index_number": "255",
+      "heading_above": "",
+      "title": "Akanāṉūṟu kāṭṭum paḻan tamiḻar vāḻkkai",
+      "language_marker": "T",
+      "author": "Mayandi, R",
+      "degree": "MLitt",
+      "year": "1972",
+      "university_code": "Ms",
+      "pages": "15 + 252 + 5",
+      "abstract": "",
+      "table_of_contents": "Tōṟṟuvāy Pakuti I 1 Kaḷavu 2 Kaḷavu veḷippāṭu 3 Kaṟpu 4 Akapporuḷ māntarkaḷiṉ paṇpunalaṉ Pakuti II 5 Caṅkakālat tamiḻariṉ camūka vāḻkkai 6 Toḻil 7 Vāṇikam 8 Kaviṉ kalaikaḷ 9 Araciyal 10 Uṇavu. Muṭivurai. Āyvukkup payaṉpaṭṭa nūlkaḷ",
+      "notes": "'camūka' is damaged in print (third letter looks like an underlined n; read as ū). 'Pakuti I' and 'Pakuti II' are printed in italics."
+    },
+    {
+      "index_number": "256",
+      "heading_above": "",
+      "title": "Akapporuḷ ilakkiyattil tōḻi",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "93",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No author printed."
+    },
+    {
+      "index_number": "257",
+      "heading_above": "",
+      "title": "Ammūvaṉār pāṭalkaḷ",
+      "language_marker": "T",
+      "author": "Lalitha, K",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "64",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Ammūvaṉār paṟṟiya kuṟippum peyark kāraṇamum 3 Ilakkiyac ciṟappu 4 Paṇṭai makkaḷ paḻakka vaḻakkaṅkaḷum paṇpāṭum 5 Akattiṇai meyppāṭukaḷ 6 Neytal tiṇaiyum tiṇai mayakkamum 7 Akap poruḷ māntar 8 Ammūvaṉāriṉ taṉittaṉmai 9 Neytal pāṭiya piṟa pulavar kaḷuṭaṉ oppīṭu 10 Ivar pāṭiya piṟa tiṇaikaḷ 11 Ammūvaṉārpāṭalkaḷil tirukkuṟaḷ karuttukkaḷ",
+      "notes": "In 'meyppāṭukaḷ' the vowel after pp is damaged and could be read ī; 'Ammūvaṉārpāṭalkaḷil' is printed as one word."
+    },
+    {
+      "index_number": "258",
+      "heading_above": "",
+      "title": "Añciyum oru vaḷḷalā?",
+      "language_marker": "T",
+      "author": "Natarajan, S",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "55",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "The '4' printed at the foot of the page below this entry is a printer's signature mark, not part of the entry."
+    }
+  ]
+}

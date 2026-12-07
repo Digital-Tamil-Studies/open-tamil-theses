@@ -1,0 +1,77 @@
+{
+  "pdf_page": 221,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "212",
+  "entries": [
+    {
+      "index_number": "1112",
+      "heading_above": "",
+      "title": "Tamiḻ ilakkiyattil āṭai vakaikaḷ",
+      "language_marker": "T",
+      "author": "Meera Moheideen, A",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "K",
+      "pages": "2 + 139 + 8",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Intiya āṭai vakaikaḷ 3 Caṅka ilakkiyattil āṭai 4 Patiṉeṉ kīḻkkaṇakkil āṭai 5 Aimperuṅ kāppiyattil āṭai 6 Kamparāmāyaṇattil āṭai 7 Cila piṟkāla ilakkiyaṅkaḷil āṭai 8 Muṭivurai. Tuṇainūlkaḷ",
+      "notes": "'ilakkiya-ttil' in item 3 is hyphenated across a line break and joined. 'Tuṇainūlkaḷ' is printed as one word. A handwritten underline below the year is ignored."
+    },
+    {
+      "index_number": "1113",
+      "heading_above": "",
+      "title": "Tanjore as a seat of music during the seventeenth, eighteenth, ninteenth centuries",
+      "language_marker": "",
+      "author": "Seetha, S",
+      "degree": "PhD",
+      "year": "1968",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "'ninteenth' is spelled so in print. No page count printed."
+    },
+    {
+      "index_number": "1114",
+      "heading_above": "",
+      "title": "The music of the Post-Tyagaraja period",
+      "language_marker": "",
+      "author": "Lakshmi, M. S",
+      "degree": "MLitt",
+      "year": "1962",
+      "university_code": "Ms",
+      "pages": "ii + 214 + 17",
+      "abstract": "",
+      "table_of_contents": "1 Introduction 2 Music of the period of Tyagaraja 3 Developments in the sphere of kalpita sangita during the post-Tyagaraja period, a study 4 Composers of the post-Tyagaraja period 5 Devotional music 6 The art of kalashepam 7 Instrumental music 8 Development of operas and Dance dramas 9 Seats and patrons of music 10 Important lakshana granthas and publications 11 Modern trend. Bibliography. Appendix",
+      "notes": "'post-Tyagaraja' in item 4 is broken at the hyphen across a line break; the hyphen is kept."
+    },
+    {
+      "index_number": "1115",
+      "heading_above": "",
+      "title": "The Origin and functions of the Hindu temples in the cōla kingdom from circa 850 to 1070 AD",
+      "language_marker": "",
+      "author": "Selladhurai gunasingam",
+      "degree": "PhD",
+      "year": "1975",
+      "university_code": "SL",
+      "pages": "525",
+      "abstract": "",
+      "table_of_contents": "1 Economy of the temple 2 Central government and the temple 3 Temples as educational centres 4 Temples and Fine art 5 Temples and their economic functions",
+      "notes": "'cōla' is printed with plain l and a lowercase c, as transcribed."
+    },
+    {
+      "index_number": "1116",
+      "heading_above": "",
+      "title": "The Political and social conditions in Tamilnad during the Sangam period",
+      "language_marker": "",
+      "author": "Krishnamurthy, P",
+      "degree": "PhD",
+      "year": "1967",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "Preface 1 Political conditions 2 Military conditions 3 Food habit in sangam period 4 Drinking habits and bibulous in Sangam period 5 Dress, ornaments, adornment and customs 6 Professions 7 Hunting and fishing 8 Marriage 9 Family life 10 Isai-vocal and instrumental music performance 11 Death 12 Religion. References. Bibliography",
+      "notes": "Entry is cut off at the bottom of the page; the author line and contents are taken from the top of the next page (printed page 213). No page count printed."
+    }
+  ]
+}

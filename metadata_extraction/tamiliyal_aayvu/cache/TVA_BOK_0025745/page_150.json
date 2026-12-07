@@ -1,0 +1,104 @@
+{
+  "pdf_page": 150,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "142",
+  "running_head": "தமிழியல் ஆய்வு",
+  "entries": [
+    {
+      "index_number": "1112",
+      "heading_above": "",
+      "author": "ஃபிலோமினாள், சி",
+      "title": "கத்தோலிக்கத் தமிழ் வழிபாட்டுப் பாடல்கள் - ஓர் ஆய்வு",
+      "university_code": "கே.ப.",
+      "year": "",
+      "supervisor": "நாச்சிமுத்து, கி.",
+      "table_of_contents": "தோற்றமும் வளர்ச்சியும் ஆய்வுமுறை விளக்கம் - பொருட்கூற்றாய்வு - கூற்றுநிலை மொழிநிலை அமைப்பு - இலக்கியத்தரம் இடைநிலை - மக்கள் சமய வாழ்வில் பாடல்கள் பெறும் பங்கு",
+      "publication": "",
+      "notes": "Researcher's initial printed 'சி ,' without a dot. The supervisor's final dot is faint. 'பொருட்/கூற்றாய்வு' joined across the line break. The continuation lines of the contents paragraph are printed flush left, under the entry number."
+    },
+    {
+      "index_number": "1113",
+      "heading_above": "",
+      "author": "கடிகாலம், ந.",
+      "title": "பிள்ளைப் பெருமாளின் அஷ்டப் பிரபந்தங்கள்",
+      "university_code": "திரு.வே.ப.",
+      "year": "1978",
+      "supervisor": "சுப்புரெட்டியார், ந.",
+      "table_of_contents": "Asta prabantham - A Literary Study - Influence of Divya Prabantham - Imagery - Religion and Philosophy concept of God bead - Soul - world - Forms exploits Bridal mysticeism - Culture of Bagavadha - Moksha and Mukthi",
+      "publication": "",
+      "notes": "Initial printed 'ந..' (comma after the initial printed as a dot). Contents in English; 'God bead' (probably Godhead) and 'mysticeism' copied as printed. The mark between 'bead' and 'Soul' is faint but read as a dash."
+    },
+    {
+      "index_number": "1114",
+      "heading_above": "",
+      "author": "கண்ணன், எஸ்.",
+      "title": "ஆண்டாள் பாசுரங்களில் சமூக சமயப் பண்பாட்டு ஆய்வு",
+      "university_code": "செ.ப.",
+      "year": "",
+      "supervisor": "திருநாவுக்கரசு, க.த.",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": ""
+    },
+    {
+      "index_number": "1115",
+      "heading_above": "",
+      "author": "கலியபெருமாள்",
+      "title": "சிதம்பர சுவாமிகளின் செய்யுள் நூல்கள்",
+      "university_code": "செ.ப.",
+      "year": "",
+      "supervisor": "இராமலிங்கம், மா.",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "No initials printed for the researcher."
+    },
+    {
+      "index_number": "1116",
+      "heading_above": "",
+      "author": "காந்திமதிநாதன், தி.வ.",
+      "title": "சிவப்பிரகாசரின் கற்பனைத் திறன்",
+      "university_code": "செ.ப.",
+      "year": "",
+      "supervisor": "இராமலிங்கம், மா.",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": ""
+    },
+    {
+      "index_number": "1117",
+      "heading_above": "",
+      "author": "காயாரோகணம்",
+      "title": "கடவுட் கொள்கை",
+      "university_code": "செ.ப.",
+      "year": "1985",
+      "supervisor": "மாணிக்கம் இரா.",
+      "table_of_contents": "சித்தர்கள் அறிமுகம் - பதினெண் சித்தர்களின் வாழ்வும் பணியும் - சித்தர் செந்நெறி - சித்தர்களின் கடவுட் கொள்கை",
+      "publication": "",
+      "notes": "No initials printed for the researcher. Abbreviation printed 'செ.ப ,' (final dot dropped); written in standard form. A semicolon-like mark follows the year. Supervisor printed without a comma before the initial; copied as printed."
+    },
+    {
+      "index_number": "1118",
+      "heading_above": "",
+      "author": "கிருட்டிணமூர்த்தி, கோ. ரா.",
+      "title": "திருப்புகழ் ஓர் ஆய்வு",
+      "university_code": "செ.ப.",
+      "year": "1983",
+      "supervisor": "பரிமணம், அ.மா.",
+      "table_of_contents": "அருணகிரிநாதர் வரலாற்றுத் திறன் - திருப்புகழால் அறியலாகும் சமூக வாழ்வியல், சமயநெறி - திருப்புகழ்த் தலங்கள் - சொல்லாட்சியும் நடைத்திறனும் - சந்த அமைப்பு அருணகிரிநாதர் புலமைத்திறன்",
+      "publication": "",
+      "notes": "Second initial printed with the ா sign before ர ('ார.'), a misprint; read as 'ரா.'. Compare 1103 (இராமகிருட்டிணன், எம்., திருப்புகழ்-ஓர் ஆய்வு, ம.கா.ப.): same title, different researcher and university."
+    },
+    {
+      "index_number": "1119",
+      "heading_above": "",
+      "author": "குருநாதன், இரா.",
+      "title": "பதினோராம் திருமுறையில் சைவ மெய்ப்பொருள் வைப்பு",
+      "university_code": "பா.தா.ப.",
+      "year": "",
+      "supervisor": "சுந்தரமூர்த்தி, கு.",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "Initial printed 'இரா..' (comma printed as a dot)."
+    }
+  ]
+}

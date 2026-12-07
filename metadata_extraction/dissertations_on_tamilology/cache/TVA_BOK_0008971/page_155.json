@@ -1,0 +1,77 @@
+{
+  "pdf_page": 155,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "146",
+  "entries": [
+    {
+      "index_number": "759",
+      "heading_above": "",
+      "title": "A Study of the literature of Tondai mandalam (up to 12th Century)",
+      "language_marker": "",
+      "author": "Balasubramanian, P",
+      "degree": "MLitt",
+      "year": "1961",
+      "university_code": "Ms",
+      "pages": "3+148+5",
+      "abstract": "",
+      "table_of_contents": "Preface. 1 Tondaimandalam, an introduction 2 Literature, Sangam period 3 Pallavas of Tondaimandalam 4 Alvars of Tondaimandalam 5 Nayanmars of Tondaimandalam 6 Literature under imperial colas 7 Shrines of literary fame. Bibliography",
+      "notes": "In 'Pallavas' there is a tiny speck under the second l (none under the first); read as plain l, likely an ink speck rather than a diacritic."
+    },
+    {
+      "index_number": "760",
+      "heading_above": "",
+      "title": "A Survey of the sources for the history of Tamil literature",
+      "language_marker": "",
+      "author": "Govindasamy, M",
+      "degree": "PhD",
+      "year": "1968",
+      "university_code": "A",
+      "pages": "621",
+      "abstract": "",
+      "table_of_contents": "Bibliography. General introduction. Sources: Tamil, English. Seventh century. Eighth century. Ninth century. Tenth and eleventh century. Twelfth century. Thirteenth and fourteenth century. Fifteenth century. Sixteenth century. Seventeenth century. Eighteenth century. Conclusion. Index",
+      "notes": "'Con-clusion' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "761",
+      "heading_above": "",
+      "title": "Caṅkakālat tamiḻilakkiya varalāṟu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1966",
+      "university_code": "Mi",
+      "pages": "215",
+      "abstract": "",
+      "table_of_contents": "1 Caṅkakālam 2 Nūṟ pākupāṭu 3 Caṅkakāla ilakkiyaṅkaḷ 4 Kāppiyaṅkaḷ 5 Ilakkaṇam, Tolkāppiyam",
+      "notes": "'ilakki-yaṅkaḷ' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "762",
+      "heading_above": "",
+      "title": "Contribution of Father Beschi to Tamil",
+      "language_marker": "",
+      "author": "Gnanapragasam, V.M",
+      "degree": "PhD",
+      "year": "1965",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed."
+    },
+    {
+      "index_number": "763",
+      "heading_above": "",
+      "title": "Court literature of the Cola period",
+      "language_marker": "",
+      "author": "Thillainathan, S",
+      "degree": "MLitt",
+      "year": "1968",
+      "university_code": "Ms",
+      "pages": "4+211+11",
+      "abstract": "",
+      "table_of_contents": "1 Introduction 2 Historical background 3 Court poets of the cola period 4 Meykkīrttis and literary inscriptions 5 Paraṇi 6 Ulā 7 Piḷḷaittamiḻ 8 Kōvai and other court poems 9 Conclusion. Bibliography",
+      "notes": "Contents list is printed at the top of the next page (printed page 147); merged here."
+    }
+  ]
+}

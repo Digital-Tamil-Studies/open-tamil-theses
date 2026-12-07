@@ -1,0 +1,91 @@
+{
+  "pdf_page": 147,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "138",
+  "entries": [
+    {
+      "index_number": "714",
+      "heading_above": "",
+      "title": "Maṇimēkalaiyiṉ kuṇanalaṉkaḷ",
+      "language_marker": "T",
+      "author": "Tamilmani",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "Mi",
+      "pages": "117",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Aṉpuḷḷam 3 Aṟauḷḷam 4 Tuṟavuḷḷam 5 Āciriyariṉ paṭaipput tiṟaṉāl viḷaṅkum kuṇa nalaṉkaḷ 6 Piṟa uṟuppiṉarkaḷāl viḷaṅkum kuṇanalaṉkaḷ 7 Muṭivurai",
+      "notes": "'kuṇanalaṉkaḷ' (title and item 6) is printed with ṉ before k, as transcribed. 'Tuṟa-vuḷḷam' is hyphenated across a line break and joined. In item 5 'kuṇa' ends a line and 'nalaṉkaḷ' begins the next with no hyphen; joined with a space."
+    },
+    {
+      "index_number": "715",
+      "heading_above": "",
+      "title": "Maṇimēkalaiyiṉ pāttiraṅkaḷ",
+      "language_marker": "T",
+      "author": "Chandrani, R. L",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed. A small ink speck before 'C' is ignored."
+    },
+    {
+      "index_number": "716",
+      "heading_above": "",
+      "title": "Māṇpuṟu cilampil maturai mānakar",
+      "language_marker": "T",
+      "author": "Subbiah, V",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "54",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Aṇimiku naṉṉakar 3 Araciyal māṭci 4 Nākarikam 5 Paṇpāṭu 6 Vaḻakkāṟukaḷ 7 muṭivurai",
+      "notes": "'mānakar' in the title is printed with plain n, as transcribed. In 'Vaḻakkāṟukaḷ' the mark under the first l is a short bar (ḻ) and under the last l a dot (ḷ)."
+    },
+    {
+      "index_number": "717",
+      "heading_above": "",
+      "title": "Mēkalai cilampu oppiyal āyvu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "1 Tōṟṟuvāy 2 Iraṇṭum peruṅ kāppiyaṅkaḷē 3 Peyark kāraṇac ciṟappu 4 Mēkalai cilampu amaippum ciṟappi yalpukaḷum 5 Kāppiyaṅkaḷil talaimakkaḷ paṭaippu 6 Kāppiyat talaivi maṇimēkalai 7 Cilappatikārat talai makkaḷ 8 Kāppiya kālamum camayamum 9 Muṭivurai",
+      "notes": "No author or year printed. In item 5 the ṅ of 'Kāppiyaṅkaḷil' is badly broken (only its dot and a faint stem show, after a gap); read as one word. 'ciṟappi'/'yalpukaḷum' and 'talai'/'makkaḷ' are split across line breaks without hyphens; joined with a space. A faint dot under the C of 'Cilappatikārat' is taken as a speck."
+    },
+    {
+      "index_number": "718",
+      "heading_above": "",
+      "title": "Muslim epics in Tamil literature",
+      "language_marker": "",
+      "author": "Mohamood mohamed Uwise",
+      "degree": "PhD",
+      "year": "1976",
+      "university_code": "SL",
+      "pages": "480",
+      "abstract": "",
+      "table_of_contents": "Introduction, etc. Invocation. Description of nature. Description of cities. Description of sun and moon. Description of Allah.. Study of characters: Heroes, Villains, Heroines and other females. Foreign elements, Arabic persian words. Appendices: A note on the word kanavi, A note on metres, A note on authors and patrons. Bibliography. General Index",
+      "notes": "Published. 1976 Allian Press, 157, Jayantha weerasekara mavatte, ceylon. The double full stop after 'Allah' is as printed."
+    },
+    {
+      "index_number": "719",
+      "heading_above": "",
+      "title": "Naiṭatattil uyiriṉaṅkaḷ",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "51",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "A small stray low mark is printed in the space between 'Naiṭatattil' and 'uyiriṉaṅkaḷ' (not under the l); ignored. Entry is complete on this page (next page begins with 720)."
+    }
+  ]
+}

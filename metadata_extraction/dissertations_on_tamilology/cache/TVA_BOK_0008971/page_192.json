@@ -1,0 +1,91 @@
+{
+  "pdf_page": 192,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "183",
+  "entries": [
+    {
+      "index_number": "951",
+      "heading_above": "",
+      "title": "Jeyakāntaṉiṉ kalai vimarcaṉaṅkaḷ",
+      "language_marker": "T",
+      "author": "Sayyad Bhava",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed."
+    },
+    {
+      "index_number": "952",
+      "heading_above": "",
+      "title": "Jeyakāntaṉiṉ pāricukkup pō cilanēraṅkaḷil cila maṉitarkaḷ",
+      "language_marker": "T",
+      "author": "Krishnamurthy, G",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "119+13",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Āciriyar varalāṟu. Kataic curukkam. Kataikkaru. Pāttirap paṭaippu. Putiṉa amaippukkaḷ. Uttikaḷ. Moḻinaṭai. Aṇinalaṉkaḷ. Camutāyak karuttukkaḷ oppīṭṭāyvu. Mēṟkōl nūlkaḷ. Piṉṉiṇaippu",
+      "notes": "The sign between 119 and 13 is badly printed (looks like '÷' or a broken '+'); read as '+'. 'karuttuk-kaḷ' is hyphenated across a line break and joined. 'Aṇinalaṉkaḷ' is printed with ṉ (not ṅ) before k, as transcribed."
+    },
+    {
+      "index_number": "953",
+      "heading_above": "",
+      "title": "Jeyakāntaṉiṉ uṉṉaippōl oruvan Riṣimūlam",
+      "language_marker": "T",
+      "author": "Jambulingam, A",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Kataic curukkam. Putiṉattiṉ nilaikkaḷam. Putiṉattiṉ pāttira ārāycci. Putiṉattiṉ amaippum uttikaḷum. Putiṉattiṉ moḻinaṭai. Piṟcērkkai",
+      "notes": "'oruvan' is printed with plain n (no underline), as transcribed. The mark under s in 'Riṣimūlam' is a small hook/dot (cedilla-like); transcribed as ṣ. 'utti-kaḷum' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "954",
+      "heading_above": "",
+      "title": "Jeyakāntaṉiṉ vāḻkkai aḻaikkiṟatu oru naṭikai nāṭakam pārkkiṟāḷ",
+      "language_marker": "T",
+      "author": "Ranhottaman",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "5+68+12",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Āciriyar aṟimukam. Kataic curukkam. Kataikkaru. Pāttirattiṉ taṉmai. Pāttira ārāycci. Naṭaic ciṟappu. Jeyakāntaṉiṉ taṉit taṉmai. Jeyakāntaṉiṉ camutāyap pārvai",
+      "notes": "The second 'Jeya' ends a line and 'kāntaṉiṉ' begins the next with no hyphen printed; joined as 'Jeyakāntaṉiṉ'."
+    },
+    {
+      "index_number": "955",
+      "heading_above": "",
+      "title": "Kalāvati tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "Kanmani Kasthuri Bai, S",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "K",
+      "pages": "2+137+11",
+      "abstract": "",
+      "table_of_contents": "1 Āciriyarum tamiḻp paṇiyum 2 Nāṭakat tōṟṟam 3 Tamiḻil nāṭakam 4 Kaṭṭuk kōppu 5 Pāttirap pāṭaippu 6 Moḻinaṭai 7 Kalāvati ōr iṉpiyal nāṭakam 8 Tamiḻ nāṭakaṅkaḷil kalāvati",
+      "notes": "'pāṭaippu' (long ā) is as printed. The mark under l in 'Moḻinaṭai' is thick and somewhat rounded; read as a bar (ḻ) but it is close to a dot."
+    },
+    {
+      "index_number": "956",
+      "heading_above": "",
+      "title": "Kalki eḻutiya pārttipaṉ kaṉavu tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "66",
+      "abstract": "",
+      "table_of_contents": "1 Putiya iyalpukaḷ 2 Pārttipaṉ kaṉaviṉ kataiyamaippu 3 Varalāṟṟuc cūḻal 4 Nikaḻkālac cāyal 5 Naracimma pallavar 6 Vikkiramaṉ 7 Kuntavi 8 Kalkiyiṉ urainaṭai",
+      "notes": "Contents list continues at the top of the next page (printed page 184) from 'pallavar'; merged here. 'urai-naṭai' is hyphenated across a line break and joined. In 'Nikaḻkālac' the second l is damaged (prints like '!') and a stray dot sits under the following a; read as plain 'kālac'."
+    }
+  ]
+}

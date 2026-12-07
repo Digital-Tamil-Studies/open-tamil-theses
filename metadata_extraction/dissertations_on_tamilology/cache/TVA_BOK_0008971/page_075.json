@@ -1,0 +1,77 @@
+{
+  "pdf_page": 75,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "66",
+  "entries": [
+    {
+      "index_number": "342",
+      "heading_above": "",
+      "title": "Kuṟiñcip pāṭṭu oru kaṇṇōṭṭam",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "56",
+      "abstract": "",
+      "table_of_contents": "1 Nuḻaivāyil 2 Tōṟṟamum nōkkamum 3 Vāḻkkai ilakkiyam 4 Paṇpāṭum nākarikamum 5 Niṉaivum nilaippum 6 Oḷi kūṭṭaṭṭum",
+      "notes": ""
+    },
+    {
+      "index_number": "343",
+      "heading_above": "",
+      "title": "Kuṟiñcip pāṭṭu oru putiya nōkku",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "59",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Amaippuc ciṟappu 3 Kuṟiñcip pāṭṭil akattiṇai amaiti 4 Pānalaṉ 5 Māntar paṭaippu 6 Kuṟiñcip pāṭṭāl aṟiyalākum tamiḻar vāḻvum nākarikamum 7 Taṉic ciṟappukaḷ 8 Muṭivurai",
+      "notes": ""
+    },
+    {
+      "index_number": "344",
+      "heading_above": "",
+      "title": "Kuṟuntokai",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "61",
+      "abstract": "",
+      "table_of_contents": "1 Nuḻaivāyil 2 Akattuṟai 3 Kuṟuntokaiyil kuṟippiṭap peṟum nākarika vāḻkkai 4 Tamiḻ marapu 5 Varalāṟṟuc ceytikaḷ 6 Ciṟanta pākkaḷul cila pakutikaḷ 7 Kuṟuntokaik kāṭcikaḷ 8 Muṭivurai",
+      "notes": ""
+    },
+    {
+      "index_number": "345",
+      "heading_above": "",
+      "title": "Kuṟuntokaik kuṟiñci",
+      "language_marker": "T",
+      "author": "Jeyapandyan",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "55",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Kuṟuntokaik kuṟiñci 3 Pulavarkaḷ 4 Māntar maṉap paṇpāṭu 5 Uvamait tiṟaṉ 6 Uḷḷuṟaiyil iyaṟkai 7 Kavitai nalaṉ 8 Akattil puṟam 6 Muṭivurai",
+      "notes": "The last item is numbered '6' in print where 9 is expected; kept as printed."
+    },
+    {
+      "index_number": "346",
+      "heading_above": "",
+      "title": "Kuṟuntokait tāvaraṅkaḷ",
+      "language_marker": "T",
+      "author": "Arulprakasam, Y",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "55",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "The last digit of the year is faint; read as 1971."
+    }
+  ]
+}

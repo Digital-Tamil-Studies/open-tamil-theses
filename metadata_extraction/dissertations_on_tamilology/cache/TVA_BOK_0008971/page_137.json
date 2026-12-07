@@ -1,0 +1,49 @@
+{
+  "pdf_page": 137,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "128",
+  "entries": [
+    {
+      "index_number": "667",
+      "heading_above": "",
+      "title": "Kamparāmāyaṇam — Ayōttiyākāṇṭam: Paḷḷiyaṭaip paṭalam, Āṟucel paṭalam",
+      "language_marker": "T",
+      "author": "Nammalvar, C",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "60+16",
+      "abstract": "",
+      "table_of_contents": "Āyvu mukam. Ārāyccik kāṭṭuraip poruḷ Kampar varalāṟum kālamum. Kāṇṭattiṉ amaippum ciṟappum. Poruṭ curukkam. Paṭalaṅkaḷiṉ iyaipu. Pāttira ārāycci. Uvamai mutaliya nalaṉkaḷ. Piṟa ciṟappukkaḷ. Yāppamaiti. Kampar vēṟupaṭumiṭaṇkaḷ. Muṭivurai. piṉṉiṇaippu.",
+      "notes": "Author line printed 'Nammalvar, CMA' with no space between the initial and the degree. 'varalā-ṟum', 'Yāppa-maiti' and 'piṉṉi-ṇaippu' are hyphenated across line breaks and joined. The macron on the a of 'kāṭṭuraip' is faint. No period after 'poruḷ'. 'nalaṉkaḷ' (ṉ), 'vēṟupaṭumiṭaṇkaḷ' (ṇ) and lower-case 'piṉṉiṇaippu' are as printed."
+    },
+    {
+      "index_number": "668",
+      "heading_above": "",
+      "title": "Kamparāmāyaṇam — Ayōttiyākāṇṭam: Kaṅkaikāṇ paṭalam, Tiruvaṭi Cūṭṭup paṭalam",
+      "language_marker": "T",
+      "author": "Vijayalakshmi, V",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "129+12",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Āciriyar varalāṟu, kālam, perumai. Kāṇḷattiṉ amaippum ciṟappum. Paṭalaṇkaḷiṉ kataic curukkamum poruṭ pākupāṭum. Paṭalaṇkaḷiṉ iyaipu muṟai. Pāttirap paṭaippu. Oppumai. ārāycci. Yāppu, aṇi mutaliyaṉa. Āciriyariṉ pulamaic ciṟappu. Muṭivurai. Piṉṉiṇaippu",
+      "notes": "'Kāṇḷattiṉ' is printed with a tall l (no crossbar) with a dot beneath (ḷ) where ṭ would be expected; re-checked at 6× zoom, kept as printed. Both 'Paṭalaṇkaḷiṉ' are printed with a dot under the n (ṇ), as transcribed. 'Oppumai. ārāycci.' has a period between, as printed."
+    },
+    {
+      "index_number": "669",
+      "heading_above": "",
+      "title": "Kamparāmāyaṇam—Āraṇiyakāṇṭam: Virātaṉ vataippaṭalam, Carapaṅkaṉ piṟappunīṅku paṭalam, Akattiyappaṭalam, Caṭāyu kāṇ paṭalam, Pañcavaṭi paṭalam",
+      "language_marker": "T",
+      "author": "Ilavarasi, V",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "113+6",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Kāṇṭattiṉ amaippum ciṟappum. Kataic Curukkamum poruṭ pākupāṭum. Muṉ paṭalaṅkaḷiṉ iyaipu. Pāttirap paṭaippu. Pāttira oppārāycci. Yāppamaippu. Aṇikaḷum nayaṅkaḷum. Pulamaic ciṟappukkaḷ. Piṟcērkkai",
+      "notes": "'vataip-paṭalam' and 'Akattiyap-paṭalam' in the title, and 'Piṟ-cērkkai' in the contents, are hyphenated across line breaks and joined. Capital C in 'Curukkamum' is as printed."
+    }
+  ]
+}

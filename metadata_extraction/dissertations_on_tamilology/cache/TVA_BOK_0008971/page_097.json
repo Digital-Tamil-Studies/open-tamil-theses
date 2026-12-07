@@ -1,0 +1,63 @@
+{
+  "pdf_page": 97,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "88",
+  "entries": [
+    {
+      "index_number": "456",
+      "heading_above": "COMMENTARIES",
+      "title": "A critical study of Nacciṉārkkiṉiyar",
+      "language_marker": "",
+      "author": "Arumugam, K",
+      "degree": "PhD",
+      "year": "1964",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "457",
+      "heading_above": "",
+      "title": "A critical study of the differences in the commentaries of Tolkāppiyam (with special reference to Akattiṇai and Puṟathiṇai) (2 Volumes)",
+      "language_marker": "T",
+      "author": "Arunachalam, K.P",
+      "degree": "PhD",
+      "year": "1976",
+      "university_code": "Ms",
+      "pages": "254 + 504",
+      "abstract": "In press",
+      "table_of_contents": "Tokuti I 1 Āyvu mukam 2 Tolkāppiyar 3 Uraiyiṉ varalāru 4 Tolkāppiya urai tōṉṟak kāraṇam 5 Tolkāppiya urai vēṟupāṭukal 6 Akattiṇaiyil urai vēṟupāṭukal 7 Puṟattiṇaiyil urai veṟupāṭukaḷ 8 Niṟaivurai Tokuti II 1 Tolkāppiya urai vēṟupaṭum iṭaṅkaḷ 2 Tolkāppiyar urai meṟkōḷ 3 Akattiṇaiyiyal akarāṭi 4 Tolkāppia urai meṟkōḷ akarāṭi 5 Puṟattinaiyiyal 6 Akattiṇai ilakkaṇattokai 7 Puṟattiṇai ilakkaṇat tokai 8 Puṟanānūṟṟut tiṇaip pākupāṭu 9 Meṟkōḷ nūl aṭṭavaṇai",
+      "notes": "'(2 Volumes)' is printed in lighter type after the bold title and before the language letter; kept in the title. Diacritics in the contents are inconsistent in print (e.g. 'varalāru', 'vēṟupāṭukal' beside 'veṟupāṭukaḷ', 'Puṟattinaiyiyal'); copied as read, small marks partly doubtful. In 'veṟupāṭukaḷ' and each 'meṟkōḷ' the print seems to carry an underline beneath the e as well as the r (also in 'meṟkōḷ' in entry 458); recorded as plain e. The annotation ends with 'In press', placed in abstract."
+    },
+    {
+      "index_number": "458",
+      "heading_above": "",
+      "title": "Aṭiyārkku nallār uraittiṟaṉ",
+      "language_marker": "T",
+      "author": "Krishnasamy, R",
+      "degree": "MA",
+      "year": "1964",
+      "university_code": "K",
+      "pages": "6 + 55 + 1",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Ilakkiya meṟkōḷ 3 Ilakkaṇam 4 Uraiyiṉ neṟi 5 Iruvar oppumai 6 Araṅkak kalai 7 Muṭivurai 8 Oppu nōkkiyavai",
+      "notes": "The last figure of the page count ('+ 1') is slightly damaged; read as 1."
+    },
+    {
+      "index_number": "459",
+      "heading_above": "",
+      "title": "A comparative study of commentators with special reference to aṭiyārkku nallār",
+      "language_marker": "",
+      "author": "Raveendran, C",
+      "degree": "PhD",
+      "year": "1974",
+      "university_code": "Mi",
+      "pages": "5 + 254",
+      "abstract": "",
+      "table_of_contents": "Introduction Section 1 Socioliterary background of the commentators. History of the commentators Section 2 Theory of commentary, tolkāppiyam. Theory of commentary, Naṉṉūl and pāṭṭiyal works. Theory of commentary an evalution Section 3 Special study. Aṭiyārkkunallār. Aṭiyārkku nallār's contribution, theory of drama. Aṭiyārkku nallar's contribution towards Tamil music. Conclusion. Bibliography",
+      "notes": "'evalution' and 'nallar's' (no macron) are as printed."
+    }
+  ]
+}

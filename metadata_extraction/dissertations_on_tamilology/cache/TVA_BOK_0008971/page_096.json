@@ -1,0 +1,77 @@
+{
+  "pdf_page": 96,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "87",
+  "entries": [
+    {
+      "index_number": "451",
+      "heading_above": "",
+      "title": "Tirumurukāṟṟuppaṭai ārāycci",
+      "language_marker": "T",
+      "author": "Thamby raja, M",
+      "degree": "MOL",
+      "year": "1967",
+      "university_code": "A",
+      "pages": "80",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Aṟṟuppaṭaiyiṉ varalāṟu. Thirumurukārrup pataiyiṉ taṉic ciṟappu. Aciṟiyar Nakkīrar. paṭai vīṭukaḷ Pāṭṭiṉ naṭai. Paṭṭiṉ aṇi nalan. Paṅṭait tamiḻ nāṭṭu vaḻipāṭṭu muṟaikaḷ. Makkaḷ oḻukka muṟaikaḷ. Ilakkiya nayam. Camaya nōkku. Muṭivurai",
+      "notes": "Contents copied as printed, including inconsistent diacritics ('Thirumurukārrup pataiyiṉ' without underlines or under-dot, 'Aciṟiyar', 'Paṭṭiṉ', 'Paṅṭait') and no full stop after 'paṭai vīṭukaḷ'. The marks under l (ḷ versus ḻ) are small and partly doubtful."
+    },
+    {
+      "index_number": "452",
+      "heading_above": "",
+      "title": "Tirumurukāṟṟup paṭaiyiṉ māṇpu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "96",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Peyarp poruttam 3 Muruka vaḻipāṭu 4 Varuṇaṉaiyum kaṟpaṉaiyum 5 Aṉpuneṟi 6 Uvamaikaḷ 7 Collāṭcic ciṟappu 8 Kaṇṇōṭṭam",
+      "notes": ""
+    },
+    {
+      "index_number": "453",
+      "heading_above": "",
+      "title": "Ulōccaṉār",
+      "language_marker": "",
+      "author": "Thangaraj, P",
+      "degree": "MA",
+      "year": "1968",
+      "university_code": "A",
+      "pages": "156",
+      "abstract": "",
+      "table_of_contents": "Introduction. The author of the poems. Substance of the poems. The concept of Neytal. Literary beauties. Similes and metaphors. Iṟaicci and uḷḷuṟai. Internal and external references. Prosody. Culture and civilization as revealed in the poems. Historical references. Conclusion. Appendix. Subject index, Bibliography. Tamil text of the poems",
+      "notes": ""
+    },
+    {
+      "index_number": "454",
+      "heading_above": "",
+      "title": "Ulōccaṉār",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "Mi",
+      "pages": "63",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Ulōccaṉār ōr āyvu 3 Ulōccaṉār iyaṟkai pāṭiya pulavar 5 Ulōccaṉār alarppulavar 5 Ulōccaṉār akattiṇaip pulavar 6 Camutāyap paḻakka vaḻakkaṅkal 7 Uvamai nalaṉum uḷḷuṟaiyum 8 Muṭivurai",
+      "notes": "The chapter number 5 is printed twice and there is no 4; copied as printed. The marks under l in 'paḻakka vaḻakkaṅkal' are faint."
+    },
+    {
+      "index_number": "455",
+      "heading_above": "",
+      "title": "Veḷḷivītiyār",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Veḷḷivītiyār vāḻkkai 3 Varalāṟṟuc cāṉṟukaḷum paḻakka vaḻakkaṅkaḷum 4 Iyaṟkai puṉaivu 5 Veḷḷi vītiyāriṉ pulamai 6 Muṭivurai",
+      "notes": ""
+    }
+  ]
+}

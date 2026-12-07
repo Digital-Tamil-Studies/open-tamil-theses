@@ -1,0 +1,77 @@
+{
+  "pdf_page": 127,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "118",
+  "entries": [
+    {
+      "index_number": "618",
+      "heading_above": "",
+      "title": "Cilappatikārattil vañcik kāṇṭam ōr āyvu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "1 Aṭikaḷ iyaṟṟiyata? 2 Varantaru kātaiyiṉ iṉṟiyamai yāmai 3 Vañcik kāṇṭattiṉ iṉṟiyamaiyāmai 4 Kuṉṟak kuravai oppiyal āyvu 5 Collamaippum kaṟpaṉai nayamum 6 Ceṅkuṭṭuvaṉum piṟa āṭavarum 7 Puṟattiṇai marapiṟ puraṭci 8 Camayap potumaiyum kalaittaṉmaiyum 9 Tīrvu",
+      "notes": "In item 2 'iṉṟiyamai yāmai' is split across a line break with no hyphen, so it is joined with a space (item 3 prints 'iṉṟiyamaiyāmai' as one word). 'puraṭci' is printed with plain r."
+    },
+    {
+      "index_number": "619",
+      "heading_above": "",
+      "title": "Cilappatikārat tuṇai māntar",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "59",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "620",
+      "heading_above": "",
+      "title": "Cilappatikāra vēntarkaḷ",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "1 Mukavurai 2 Cōḻar 3 Pāṇṭiyar 4 Cērar 5 Kaṉakavicayar 6 Muṭivurai",
+      "notes": "'Kaṉaka-vicayar' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "621",
+      "heading_above": "",
+      "title": "Cintāmaṇiyil talaiviyar nālvar",
+      "language_marker": "T",
+      "author": "Noncy jaya pankaja",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "K",
+      "pages": "3 + 6 + 110 + 2",
+      "abstract": "",
+      "table_of_contents": "Mukavurai 1 Varuṇaṉai 2 Aṇikalaṉkaḷ 3 Āṭaikaḷ 4 Aḻakuk kalaikaḷ 5 Poḻutu pōkku 6 Uṇavu 7 Camutāyattil peṇkaḷ nilai 8 Paltoḷil puriyum makaḷir 9 Paḻakka vaḻakkaṅkaḷ 10 Pāttirap paṭaippu 11 Muṭivurai. Tuṇai nūṟkaḷ",
+      "notes": "Author printed as 'Noncy jaya pankaja,' (lower-case j and p, comma after the name, no initial). 'Aṇikalaṉkaḷ' is printed with underlined n (ṉ), not ṅ; 'Paltoḷil' is printed with a dot (ḷ), not the ḻ bar; both copied as printed. 'Camu-tāyattil' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "622",
+      "heading_above": "",
+      "title": "Cīṟāppurāṇattil uvamaikaḷ",
+      "language_marker": "T",
+      "author": "Kairunnisa Begam, A",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "K",
+      "pages": "2 + 271 + 4",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Uvamaikaḷ 3 Iyaṟkai varuṇaṉaiyil uvamai 4 Nakar varuṇaṉaiyil uvamai 6 Uṟuppu varuṇaṉaiyil uvamai 6 Paṇpu varuṇaṉaiyil uvamai 7 Tirumaṇa varuṇaṉaiyil uvamai 8 Pōr voruṇaṉaiyil uvamai 9 Ciṟāvil taṟkuṟippēṟṟam 10 Uvamai eṭuttāḷappaṭṭa kaḷaṅkaḷ",
+      "notes": "Item numbers run 4, 6, 6 (no 5), as printed. 'voruṇaṉaiyil' in item 8 is as printed. 'varu-ṇaṉaiyil' and 'Tiru-maṇa' are hyphenated across line breaks and joined. The last word 'kaḷaṅkaḷ' is smudged."
+    }
+  ]
+}

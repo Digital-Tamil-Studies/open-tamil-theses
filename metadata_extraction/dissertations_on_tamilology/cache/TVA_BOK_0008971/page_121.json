@@ -1,0 +1,77 @@
+{
+  "pdf_page": 121,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "112",
+  "entries": [
+    {
+      "index_number": "579",
+      "heading_above": "",
+      "title": "Cilampil kaṇṇakiyum mātaviyum",
+      "language_marker": "T",
+      "author": "Janaki Thangabai, C",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "Mi",
+      "pages": "141",
+      "abstract": "",
+      "table_of_contents": "1 Kaṇṇaki mātavi muṉṉaiya varalāṟu 2 Kaṇṇakiyiṉ perumai: kaṟpu, Aṟak kaṟpiṉaḷ, maṟak kaṟpiṉaḷ, Vīrak kaṟpiṉaḷ 3 Mātaviyiṉ perumai Kalai yaḻaki, kaṟpaḻaki, Puraṭcit talaivi 4 Kōvalaṉuṭaṉ vāḻum nilayil kaṇṇaki 5 Kōvalaṉuṭaṉ vāḻum nilaiyil mātavi 6 Kōvalaṉaip pirinta nilaiyil kaṇṇaki 7 Kōvalaṉaip pirinta nilaiyil mātavi 8 Oppīṭṭu matippīṭu",
+      "notes": "The marks under the l in 'yaḻaki', 'kaṟpaḻaki' and both 'vāḻum' are small and broken; read as ḻ (short underline) rather than ḷ (dot). 'nilayil' in item 4 is as printed."
+    },
+    {
+      "index_number": "580",
+      "heading_above": "",
+      "title": "Cilampil makaḷir",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1969",
+      "university_code": "Mi",
+      "pages": "58",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "581",
+      "heading_above": "",
+      "title": "Cilampil maṉṉarkaḷ",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "1 Tōṟṟuvāy 2 Cōḻa maṉṉan 3 Pāṇṭiyaṉ neṭuñceḻiyaṉ 4 Cēraṉ ceṇkuṭṭuvaṉ 5 Piṟa maṉṉarkaḷ 6 Iḷaṅkōvin paṭaipputtiraṉ 7 Muṭivurai",
+      "notes": "The final n of 'maṉṉan' (item 2) and of 'Iḷaṅkōvin' (item 6) show no underline; copied as printed. In 'ceṇkuṭṭuvaṉ' the letter after 'ce' is broken: only a dot below survives, so ṇ is read (it could be a damaged ṅ). The ṭ of 'paṭaipputtiraṉ' is also broken; best reading. The marks under l in 'Cōḻa' and 'neṭuñceḻiyaṉ' read as ḻ."
+    },
+    {
+      "index_number": "582",
+      "heading_above": "",
+      "title": "Cilampil meyppāṭukaḷ",
+      "language_marker": "T",
+      "author": "Dawson, J. G. N.",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "K",
+      "pages": "iii + 169 + 4",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai 1 Meyppāṭu potu viḷakkam 2 Meyppāṭu vakai viḷakkam 3 Meyppāṭum Kāppiyamum 4 Cilampil meyppāṭukaḷ Nakai, Aḷukai, Iḷivaral, maruṭkai, Accam, Perumitam, Vekuḷi, Uvakai Vāḻttal, Akattiṇai meyppāṭukaḷ 5 Piṉṉiṇaippu Tuṇai nūṟ paṭṭiyal",
+      "notes": "A further line is printed below the contents: 'Published. 1973 Jayakumari Stores, Nagercoil'. The marks under l in 'Aḷukai' and 'Iḷivaral' look like dots (ḷ); in 'Vāḻttal' an underline (ḻ). 'meyp-pāṭukaḷ' is hyphenated across line breaks (twice) and joined."
+    },
+    {
+      "index_number": "583",
+      "heading_above": "",
+      "title": "Cilampil mupporuḷ",
+      "language_marker": "T",
+      "author": "Paulraj, J",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "70",
+      "abstract": "",
+      "table_of_contents": "1 Mukavurai 2 Mūṉṟu uṇmaikaḷ 3 Mūṉṟu tamiḷ 4 Muppākupāṭu",
+      "notes": "'tamiḷ' is printed with a dot under the l (ḷ), as copied. The ṇ of 'uṇmaikaḷ' is partly broken."
+    }
+  ]
+}

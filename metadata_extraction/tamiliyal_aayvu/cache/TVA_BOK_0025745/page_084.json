@@ -1,0 +1,68 @@
+{
+  "pdf_page": 84,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "",
+  "running_head": "",
+  "entries": [
+    {
+      "index_number": "1",
+      "heading_above": "சங்க இலக்கியம்",
+      "author": "அப்துல் சத்தார், க.",
+      "title": "புறநானூற்றில் அவ்வையும் அதிகனும்",
+      "university_code": "செ.ப.",
+      "year": "1981",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": ""
+    },
+    {
+      "index_number": "2",
+      "heading_above": "",
+      "author": "அன்புமணி எலிசபெத், தே.",
+      "title": "அம்மூவனார், கபிலர் அகப்பாடல்கள் ஒரு கட்டமைப்பு ஆய்வு",
+      "university_code": "",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "No university abbreviation printed. The title contains a comma (அம்மூவனார், கபிலர்); 'அகப்' / 'பாடல்கள்' split across the line break, joined."
+    },
+    {
+      "index_number": "3",
+      "heading_above": "",
+      "author": "இராமச்சந்திரன், கோ.",
+      "title": "பண்டைத் தமிழர் வாணிகம்",
+      "university_code": "செ.ப.",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": ""
+    },
+    {
+      "index_number": "4",
+      "heading_above": "",
+      "author": "இராமதிலகம், வி.",
+      "title": "சங்க இலக்கியத்தில் வாயில்கள்",
+      "university_code": "ம.கா.ப.",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": ""
+    },
+    {
+      "index_number": "4அ",
+      "heading_above": "",
+      "author": "இராமுத்தாய், ப.",
+      "title": "சமுதாயவியல் கண்ணோட்டத்தில் முல்லைப் பாடல்கள்",
+      "university_code": "ம.கா.ப.",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "Number printed '4அ.'."
+    }
+  ]
+}

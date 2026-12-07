@@ -1,0 +1,63 @@
+{
+  "pdf_page": 52,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "43",
+  "entries": [
+    {
+      "index_number": "227",
+      "heading_above": "",
+      "title": "Hesitation phenomena as found in Tamil extempore speech",
+      "language_marker": "",
+      "author": "Balasubramanian, V",
+      "degree": "MA",
+      "year": "1968",
+      "university_code": "A",
+      "pages": "52",
+      "abstract": "",
+      "table_of_contents": "1 Introduction 2 Experiment 3 Discussion 4 Appendix. Reference",
+      "notes": ""
+    },
+    {
+      "index_number": "228",
+      "heading_above": "TAMIL AND OTHER LANGUAGES",
+      "title": "A Contrastive analysis of Tamil and Kannada (A transformational approach)",
+      "language_marker": "",
+      "author": "Rajaram, S",
+      "degree": "PhD",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "v + 417",
+      "abstract": "",
+      "table_of_contents": "Introduction I Noun Phrase 1 Constituents of NP: Determiners, Modifiers, Personal pronouus, Nouns II Predicate phrase 2 Constituents of predicate phrase: Main verbs, Adverbs, Adverbials, Infinitives, Auxiliary III Sentence types: Imperatives, Questions, Coordination IV Lexicon. Bibliography",
+      "notes": "The title is printed with no space between 'Kannada' and '(A'; a space is supplied here. 'pronouus' is the book's misprint for pronouns (the n appears as an inverted u)."
+    },
+    {
+      "index_number": "229",
+      "heading_above": "",
+      "title": "A Contrastive analysis of Tamil and Telugu (A transformational approach)",
+      "language_marker": "",
+      "author": "Kothandaraman, P",
+      "degree": "PhD",
+      "year": "1969",
+      "university_code": "A",
+      "pages": "893",
+      "abstract": "",
+      "table_of_contents": "1 Introduction 2 Phrase structure 3 Lexicon 4 Transformation 5 Morpho-phonemics 6 Lexicon: Tamil Telugu English 7 Lexicon: Telugu Tamil English. Notes. Bibliography. Index",
+      "notes": "The page count is printed with a small gap before the last digit ('89 3'); read as 893."
+    },
+    {
+      "index_number": "230",
+      "heading_above": "",
+      "title": "Contrastive study of Tamil and Malayalam",
+      "language_marker": "",
+      "author": "Pushpavalli, K",
+      "degree": "PhD",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "600",
+      "abstract": "",
+      "table_of_contents": "1 Introduction 2 Phrase structure 3 Lexicon 4 Transformations 5 Morpho-phonemics. Lexicon; Tamil Malayalam English, Malayalam Tamil English. Semantic variation of some words in Tamil and Malayalam. Bibliography",
+      "notes": "Unusual order in the author line: the year is printed before the degree ('Pushpavalli, K 1973 PhD A 600'). The K is the author's initial; the university code is A. Entry continues on the next page (from 'yalam English' onward). 'Lexicon;' is printed with a semicolon."
+    }
+  ]
+}

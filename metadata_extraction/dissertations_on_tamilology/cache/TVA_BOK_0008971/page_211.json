@@ -1,0 +1,91 @@
+{
+  "pdf_page": 211,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "202",
+  "entries": [
+    {
+      "index_number": "1061",
+      "heading_above": "",
+      "title": "Study of Sociological novels in Tamil",
+      "language_marker": "",
+      "author": "Dhandayudham, R",
+      "degree": "PhD",
+      "year": "1969",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed."
+    },
+    {
+      "index_number": "1062",
+      "heading_above": "",
+      "title": "Tācaṉ kāṭṭum tamiḻp peṇṭir",
+      "language_marker": "T",
+      "author": "Saroja Pandyan",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "61",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Oḷivaṭivam 3 Maḻalai vaṭivam 4 Paḷḷi cellum pāvai vaṭivam 5 Kātal vaṭivam 6 Kaṟpu vaṭivam 7 Puraṭci vaṭivam",
+      "notes": "'vaṭi-vam' in item 6 is hyphenated across a line break and joined. The mark under l in 'tamiḻp' (title) is small and blotted; read as a bar (ḻ)."
+    },
+    {
+      "index_number": "1063",
+      "heading_above": "",
+      "title": "Tākṭar mu va viṉ Akal viḷakku vāṭā malar",
+      "language_marker": "T",
+      "author": "Vallarasi, K",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "140",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Āciriyar varalāṟu. Vāḻkkait tattuvam. Kataic curukkam. Pāttirap pataippu. Pāttira oppārāycci. Kataik karu. Piṉṉaṇi. Uttikaḷ. Camutāyap pārvai. Piṉṉurai",
+      "notes": "'Kataik' ends a line and 'karu' begins the next with no hyphen; joined with a space. 'pataippu' is printed with plain t (no dot), as transcribed."
+    },
+    {
+      "index_number": "1064",
+      "heading_above": "",
+      "title": "Tākṭaṟ mu va viṉ kaḷḷō kāviyamō Alli",
+      "language_marker": "T",
+      "author": "Ponnusamy, M",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "105+3",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Mu va viṉ vāḻkkai ēṭu. Kataic curukkam. Katiakkaru. Kataiyamaippum uttikaḷum. Pāttirap paṭaippu. Cikkalum tīrvum. Camutāya nōkku. moḻinaṭai. Aṟa nōkku. Muṭivurai. Piṟcērkkai",
+      "notes": "'Tākṭaṟ' is printed with ṟ (underlined r) in this title, unlike 'Tākṭar' in 1063 and 1065. 'moḻi-naṭai' is hyphenated across a line break and joined. The macron on 'vāḻkkai' is slanted like an acute accent; read as ā. 'Katiakkaru' is as printed."
+    },
+    {
+      "index_number": "1065",
+      "heading_above": "",
+      "title": "Tākṭar mu va viṉ pāvai neñcil oru muḷ",
+      "language_marker": "T",
+      "author": "Muthayya, A",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "115+9",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Mu va viṉ vāḻkkaik kuṟippukkaḷ. Kataic curukkam. Putiṉa amaippum nilaik kaḷaṉkaḷum. Pāttirap paṭaippu. oppiṭṭāyvu. Pulamaic ciṟappu. Putiṉa uttikaḷ. Moḻinaṭai. Muṭivurai. Piṉṉiṇaippu",
+      "notes": "'kaḷaṉkaḷum' is printed with ṉ (not ṅ), as transcribed."
+    },
+    {
+      "index_number": "1066",
+      "heading_above": "",
+      "title": "Tamil and malayalam poetry in the seventies, a comparative study",
+      "language_marker": "",
+      "author": "Padmanabhan thambi, P",
+      "degree": "MPhil",
+      "year": "1976",
+      "university_code": "K",
+      "pages": "vii+223",
+      "abstract": "",
+      "table_of_contents": "Introduction. Tamil poetry before 1970. Malayalam Poetry before 1970. Tamil and malayalam poetry in Seventies, a classification. Children's songs. Satire. New themes in old genre. Modern poetry. Minor themes. Conclusion. Bibliography. Appendix: List of Published Tamil poetry works 1970–75. List of Published malayalam poetry works 1970–75 Part II Annotated bibliography of 20th Century Tamil poetical works",
+      "notes": "The contents list is printed at the top of the next page (printed page 203); merged here. 'Part II' is in italics; no 'Part I' label is printed. The ranges '1970–75' are printed with a dash (rendered as an en dash)."
+    }
+  ]
+}

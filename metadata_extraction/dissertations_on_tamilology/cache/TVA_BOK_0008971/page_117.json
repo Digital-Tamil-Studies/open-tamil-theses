@@ -1,0 +1,63 @@
+{
+  "pdf_page": 117,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "108",
+  "entries": [
+    {
+      "index_number": "561",
+      "heading_above": "",
+      "title": "Vētanāyakam uvamaikaḷ",
+      "language_marker": "T",
+      "author": "Subramanian, A",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "59",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Peṇmai paṟṟiya uvamaikaḷ 3 Teyvam paṟṟiya uvamaikaḷ 4 Oḻukkattai valiyuṟuttum uvamaikaḷ 5 Nayamikka uvamaikaḷ 6 Cīrtirutta uvamaikaḷ 8 Muṭivurai",
+      "notes": "The contents numbering jumps from 6 to 8 (no item 7 is printed); recorded as printed. The final 1 of the year 1971 is faint and broken."
+    },
+    {
+      "index_number": "562",
+      "heading_above": "",
+      "title": "Vivēka Cintāmaṇi",
+      "language_marker": "T",
+      "author": "Paramasivam, S",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "68",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Nūlum nūlamaippum. Poruṭ pākupāṭu. Tirukkuṟaḷōṭu otta karuttukkaḷ. Tirukkuṟaḷil illāk karuttukkaḷ. Ilakkiyanayam. Aṇinalam. Vivēka cintāmaṇiyum piṟa nūlkaḷum. Aruñcoṟ poruḷakarāti",
+      "notes": "The second ā of 'pākupāṭu' and the last ā of 'poruḷakarāti' are faintly printed and could be mistaken for ī; the diacritic under the l of 'poruḷakarāti' is faint."
+    },
+    {
+      "index_number": "563",
+      "heading_above": "EPICS",
+      "title": "A Comparative study of Kampa Ramayanam and Tulasi Ramayaṇ",
+      "language_marker": "",
+      "author": "Shankarraju Naidu, S",
+      "degree": "PhD",
+      "year": "1959",
+      "university_code": "Ms",
+      "pages": "iv + 634 + civ",
+      "abstract": "",
+      "table_of_contents": "Preface 1 Ramayana-its different versions, Summary 2 A brief survey of Ramayana before Kambar in Tamil literature, before Tulasidas in Hindi literature 3 Kampar. Tulasidas (life and works) 4 The story, a comparative study 5 Characters 6 Literary excellence and sociological concepts 7 Conclusion. References. Bibliography",
+      "notes": "The last digit of the year is broken; read as 9. A further line is printed after the contents: 'Published. 1971 Madras University'."
+    },
+    {
+      "index_number": "564",
+      "heading_above": "",
+      "title": "A Critical study of Civakacintamani",
+      "language_marker": "",
+      "author": "Gnanamurthy, T.E",
+      "degree": "PhD",
+      "year": "1959",
+      "university_code": "A",
+      "pages": "469",
+      "abstract": "",
+      "table_of_contents": "Preface, Bibliography, etc. 1 The age of Tamil epics 2 The story and its sources 3 The place of Cintamani among Tamil epics 4 Tiruttakkat tevar’s plan of epic 5 A study of characters 6 Emotional element 7 Imagination 8 Form 9 Social life, customs, manners as revealed from Cintamani 10 Personality of Tiruttakkat tevar. Index",
+      "notes": "A further line is printed after the contents: 'Published. 1966 Kalaikkathir, Coimbatore'."
+    }
+  ]
+}

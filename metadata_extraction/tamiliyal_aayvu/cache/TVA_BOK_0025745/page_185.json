@@ -1,0 +1,140 @@
+{
+  "pdf_page": 185,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "177",
+  "running_head": "இலக்கியம் - பொது",
+  "entries": [
+    {
+      "index_number": "1584",
+      "heading_above": "",
+      "author": "பாலசுப்பிரமணியன், பொன்.",
+      "title": "தமிழ்ச் சோதிட நூல்களில் சாதகக் கணிப்பின் அடிப்படைகள் தனிப்பார்வை சாதக அலங்காரம்",
+      "university_code": "ம.கா.ப.",
+      "year": "1967",
+      "supervisor": "ச. சாம்பசிவன்",
+      "table_of_contents": "சோதிடவியல் அறிமுகம் - சோதிடவியல் விளக்கம் - சோதிடக் கணிதம் - சாதக அலங்காரம் கூறும் பொதுப்பலன்கள் - சிறப்புப் பலன்கள்",
+      "publication": "",
+      "notes": "'நூல் களில்' is printed with a gap inside the word (justified line); joined. The contents run on in the same block after the supervisor's name, with no separating punctuation. Year 1967 is clear in print but early for ம.கா.ப. (founded 1966); copied as printed."
+    },
+    {
+      "index_number": "1585",
+      "heading_above": "",
+      "author": "பாலாமணி, கா.",
+      "title": "தனிப்பாடல் திரட்டு",
+      "university_code": "ம.கா.ப.",
+      "year": "1986",
+      "supervisor": "பெரியகருப்பன், இராம.",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "No comma is printed after the initial 'கா.' before the title."
+    },
+    {
+      "index_number": "1586",
+      "heading_above": "",
+      "author": "மணிவேல், மு",
+      "title": "தமிழ் இலக்கியத்தில் கைக்கிளை",
+      "university_code": "ம.கா.ப.",
+      "year": "1979",
+      "supervisor": "மோ. இசரயேல்",
+      "table_of_contents": "இலக்கண நூல்களில் கைக்கிளை இலக்கியங்களில் கைக்கிளை வரலாற்றுப் போக்கில் கைக்கினாள்",
+      "publication": "",
+      "notes": "Initial printed 'மு' without a dot; copied. Stray full stop after the title dropped. Abbreviation printed 'ம.கா.ப.' followed by no comma. The contents print no dashes between topics; copied without them. The last word of the contents reads 'கைக்கினாள்' (probably a misprint for 'கைக்கிளை'); copied as printed."
+    },
+    {
+      "index_number": "1587",
+      "heading_above": "",
+      "author": "மாணிக்கம், வி.",
+      "title": "தமிழ் இலக்கியங்களில் மீனியல்",
+      "university_code": "ம.கா.ப.",
+      "year": "",
+      "supervisor": "விசயவேணுகோபால், கோ",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "A quotation mark is printed after the abbreviation in place of a comma. Supervisor's initial printed 'கோ,' with no dot; copied."
+    },
+    {
+      "index_number": "1588",
+      "heading_above": "",
+      "author": "மாணிக்கம், வெ.தெ",
+      "title": "தமிழிலக்கியத்தில் மருதத்திணை ஓர் ஆய்வு",
+      "university_code": "செ.ப.",
+      "year": "1969",
+      "supervisor": "மு. வரதராசனார்",
+      "table_of_contents": "The Concept of Maruthat-tinai - sulking - The Flora and Fauna of the world of Marutham ulluraiyuvamam (Suggestive Simile) The Role of the Lady Love The place of the maid in the Marutam - Aesthetic culture of the Prostitutes Conclusions",
+      "publication": "",
+      "notes": "The surname is smudged at its end ('மாணிக்க…'); read 'மாணிக்கம்'. Initials printed 'வெ.தெ' without a final dot; copied. 'மி' in 'தமிழிலக்கியத்தில்' is partly faded. Full stop printed after the year in place of a comma. 'ulluraiyu' / 'vamam' joined across the line break. Contents in English."
+    },
+    {
+      "index_number": "1589",
+      "heading_above": "",
+      "author": "வசந்தா, த",
+      "title": "தமிழ் இலக்கியத்தில் அகப்பொருள் மரபுகள் வரலாற்றுப் பார்வை",
+      "university_code": "செ.ப.",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "Initial printed 'த' without a dot; copied. No supervisor printed."
+    },
+    {
+      "index_number": "1590",
+      "heading_above": "",
+      "author": "வைத்தியநாதன், ஆர்.",
+      "title": "தமிழ் இலக்கியத்தில் சிந்துப்பாடல்கள்",
+      "university_code": "கே.ப.",
+      "year": "",
+      "supervisor": "சுப்பிரமணியன், க.",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": ""
+    },
+    {
+      "index_number": "1591",
+      "heading_above": "இலக்கணம் - மொழியியல்",
+      "author": "அகத்தியலிங்கம், ச",
+      "title": "Discription of the language of Patirruppattu",
+      "university_code": "கே.ப.",
+      "year": "",
+      "supervisor": "சுப்பிரமணியன், வ.அய்.",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "Initial printed 'ச' without a dot; copied. 'Discription' (for Description) copied as printed. The first letters of the supervisor's name are faint; read 'சுப்பிரமணியன்'."
+    },
+    {
+      "index_number": "1592",
+      "heading_above": "",
+      "author": "அங்கயற்கண்ணி, ஆர்.",
+      "title": "சிலப்பதிகார மொழியாக்கங்கள்-ஒரு மதிப்பீடு",
+      "university_code": "செ.ப.",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "A dash stands at the line end after 'மொழியாக்கங்கள்'; copied. No supervisor printed."
+    },
+    {
+      "index_number": "1593",
+      "heading_above": "",
+      "author": "அஞ்சலி அன்னாபாய், மு.",
+      "title": "Tolkappiyam and the language of manimēkalai",
+      "university_code": "ம.கா.பா.",
+      "year": "1980",
+      "supervisor": "இசரயேல், மோ.",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "Abbreviation printed 'ம கா பா' with no dots, ending in 'பா' not 'ப'; not in the known list (probably ம.கா.ப.); letters copied as printed, dots supplied."
+    },
+    {
+      "index_number": "1594",
+      "heading_above": "",
+      "author": "அய்யாச்சாமி, எம்.",
+      "title": "A descriptive Study of cuntarar Tēvāram",
+      "university_code": "அ.ப.",
+      "year": "",
+      "supervisor": "அகத்தியலிங்கம், ச.",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "A full stop is printed after the abbreviation in place of a comma."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "pdf_page": 34,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "25",
+  "entries": [
+    {
+      "index_number": "121",
+      "heading_above": "",
+      "title": "A Semantic study of Sangam Vocabulary (A study in Tamil Linguistics)",
+      "language_marker": "",
+      "author": "Indira, P.S",
+      "degree": "MLitt",
+      "year": "1957",
+      "university_code": "Ms",
+      "pages": "219 + 2",
+      "abstract": "",
+      "table_of_contents": "Foreword. Restriction. Expansion. Elevation. Variation. Degradation. Bibliography. Epilogue",
+      "notes": "The four lines at the top of this page continue entry 120 from the previous page and are recorded there."
+    },
+    {
+      "index_number": "122",
+      "heading_above": "",
+      "title": "A Study of the index of words in Tolkāppiyam (2 Volumes)",
+      "language_marker": "",
+      "author": "Seetha Bai, R",
+      "degree": "MLitt",
+      "year": "1960",
+      "university_code": "Ms",
+      "pages": "vii + 499 ; 297",
+      "abstract": "",
+      "table_of_contents": "Preface. Bibliography. Introduction. Vol I Phonology. Morphology. Pre-Tolkāppiyam. Grammar. Vol II Index of words of Tolkāppiyam",
+      "notes": "\"(2 Volumes)\" is in lighter type than the rest of the title. \"Vol I\" and \"Vol II\" are in italics. The ā of Tolkāppiyam is faint in both occurrences in the contents."
+    },
+    {
+      "index_number": "123",
+      "heading_above": "",
+      "title": "A Study of the language of Tamil inscriptions from the seventh century upto the middle of the eleventh century A.D (2 volumes)",
+      "language_marker": "",
+      "author": "Jayakumari, V",
+      "degree": "MLitt",
+      "year": "1959",
+      "university_code": "Ms",
+      "pages": "4 + 306 ; 120 + 224",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology. Morphology. Conclusion. Inscriptions. Word index",
+      "notes": "The last digit of the year is slightly blurred; read as 9 (1959). \"(2 volumes)\" is in lighter type, with a lower-case v."
+    },
+    {
+      "index_number": "124",
+      "heading_above": "",
+      "title": "A Study of the language of Tamil inscriptions of Caṭavarmaṉ Cuntara Pandya and Māṟavarmaṉ Kulasekaraṉ",
+      "language_marker": "",
+      "author": "Velupillai, A",
+      "degree": "PhD",
+      "year": "1962",
+      "university_code": "Cn",
+      "pages": "633",
+      "abstract": "Published. 1972 Jaffna Archaeological Society. Part I & II with Bibliography, 'Pandya Inscriptions - A Language study'",
+      "table_of_contents": "Introduction Part I Descriptive grammer 1 Writing 2 Combination of sounds 3 Bases 4 Substantives 5 Verbs 6 Particles 7 Formation of nouns Part II Transliteration of texts Part III Translation of Texts into English Part IV Index Part V Texts (Tamil). Bibliography",
+      "notes": "\"grammer\" is printed so. \"Caṭa-varmaṉ\" is broken across lines in the title and joined here."
+    },
+    {
+      "index_number": "125",
+      "heading_above": "",
+      "title": "A Study of the language of the Tamil inscriptions of the seventh and eighth centuries A.D",
+      "language_marker": "",
+      "author": "Kanapathi Pillai, K",
+      "degree": "PhD",
+      "year": "1936",
+      "university_code": "L",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    }
+  ]
+}

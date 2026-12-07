@@ -1,0 +1,91 @@
+{
+  "pdf_page": 149,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "140",
+  "entries": [
+    {
+      "index_number": "727",
+      "heading_above": "",
+      "title": "Periyapurāṇattil tāvaraṅkaḷ",
+      "language_marker": "T",
+      "author": "Rajeswari, T",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "K",
+      "pages": "7+175+5",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Nūlāciriyar varalāṟu 3 Periya purāṇattil tāvaraṅkaḷ 4 Periya purāṇattil tāvaraṅkaḷ payilum iṭaṅ kaḷ. Tuṇai nūlkaḷ",
+      "notes": "In item 4 the ṇ of 'purāṇattil' is misprinted (looks like a dotted r, 'purāṛattil'); read as ṇ. 'iṭaṅ' ends a line and 'kaḷ' begins the next with no hyphen; joined with a space as printed."
+    },
+    {
+      "index_number": "728",
+      "heading_above": "",
+      "title": "Periyapurāṇattil uvamaikaḷ",
+      "language_marker": "T",
+      "author": "Sankari, A",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "K",
+      "pages": "xiv+259",
+      "abstract": "",
+      "table_of_contents": "1 Uvamai oru viḷakkam 2 Iṟai varuṇaṉaiyil uvamai 3 Aṭiyār varuṇaṉaiyil uvamai 4 Iyaṟkai varuṇaṉaiyil uvamai 5 Uvamaiyil malar 6 Makaḷir varuṇaṉaiyil uvamai 7 Paṇpu viḷakkattil uvamai 8 Tarkuṟippēṟṟam 9 Uruvakam 10 Tattuva nōkkil uvamai. Payaṉpaṭṭa nūṟkaḷum kaṭṭuraikaḷum",
+      "notes": "Published. 1975 Jayakumari Stores, Nagercoil. 'Aṭi-yār' and 'Uruva-kam' are hyphenated across line breaks and joined. In item 7 the l of 'viḷakkattil' is broken (only its dot shows); read as ḷ. The last letter of 'uvamai' in item 4 is malformed at the line end. 'Tarkuṟippēṟṟam' is printed with plain r in 'Tar', and 'malar' with plain l, as transcribed."
+    },
+    {
+      "index_number": "729",
+      "heading_above": "",
+      "title": "Periyapurāṇattil meypporuḷār",
+      "language_marker": "T",
+      "author": "Vidyasagar, C.V.R",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "The s of 'Vidyasagar' is badly broken in print; read as s."
+    },
+    {
+      "index_number": "730",
+      "heading_above": "",
+      "title": "Philosophy of Tiruttakka Tevar",
+      "language_marker": "",
+      "author": "Muthian, A.R",
+      "degree": "MLitt",
+      "year": "1970",
+      "university_code": "Ms",
+      "pages": "184",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "731",
+      "heading_above": "",
+      "title": "Political ideas in kambaramayanam",
+      "language_marker": "",
+      "author": "Dakshiyayani, K.V",
+      "degree": "MLitt",
+      "year": "1963",
+      "university_code": "Ms",
+      "pages": "v+159+4",
+      "abstract": "",
+      "table_of_contents": "Introduction 1 The Cholas 2 Forms of government 3 Kingship 4 Land and people 5 Ministers 6 War and peace 7 Valluvar and Kampan 8 Kampan's utopia and Epilogue. Bibliography",
+      "notes": "A stray low dot after 'Land' is ignored."
+    },
+    {
+      "index_number": "732",
+      "heading_above": "",
+      "title": "Potu neṟiyāḷar iḷaṅkō",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "59",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Cāṉṟōriṉ camayam paṟṟiya tēṉtuḷikaḷ 3 Taṉṉērilāta tamiḻ 4 Tamiḻaṉṉaiyiṉ aṇiyum maṇiyum 5 Cilampiṉ pukaḻum peyarum 6 Kaviyaracar mūvaril iḷaṅkō 7 Nūl varalāṟum nuvalvōṉ varalāṟum 8 Camaya ilakkaṇamum caṅka kālamum 9 Cāṉṟōrkaḷil iḷaṅkō 10 Camaya uṇarvil iḷaṅkō 11 Muṭivuraikaḷ",
+      "notes": "Contents list is printed at the top of the next page (printed page 141); merged here. No author printed. 'Taṉṉērilāta' (plain r and l) and 'mūvaril' (plain l) are as printed; the marks under l in 'tamiḻ', 'Tamiḻaṉṉaiyiṉ' and 'pukaḻum' are short bars (ḻ)."
+    }
+  ]
+}

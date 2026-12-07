@@ -1,0 +1,49 @@
+{
+  "pdf_page": 10,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "1",
+  "entries": [
+    {
+      "index_number": "1",
+      "heading_above": "DIALECTS",
+      "title": "A Comparative study of two Tamil Dialects (Kaunder dialect and Parvatharajakulam dialect of Salem District)",
+      "language_marker": "",
+      "author": "Palani, N",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "The two dialects of Tamil spoken by Kaunder caste and Parvatharajakulam caste of Salem are examined and the similarities and differences between them are ascertained in this work. The two dialects are compared at two levels, viz., Phonological and Lexical",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "2",
+      "heading_above": "",
+      "title": "A Comparative study of two Tamil Dialects (Padayachi Dialect of South Arcot and Trichy District)",
+      "language_marker": "",
+      "author": "Mathialagan",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "131",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology: Short vowels, Long vowels, Consonants. Morphology: Noun morphology, Case suffixes, Verb morphology, Tense markers, Aspects, Gender Number markers, Person markers. Lexical items: Regular correspondences, Different phonemic shape but identical subphonemically and same meaning, Differences in phonemic shape and same meaning, Substitution of phoneme, Loss of phonems, syllable, etc., Additional phonemes, Synonyms, Homophonus forms, Special features of each dialect. Conclusion",
+      "notes": ""
+    },
+    {
+      "index_number": "3",
+      "heading_above": "",
+      "title": "A Comparative study of two Tamil Dialects (South Arcot and Salem Vellala Dialect)",
+      "language_marker": "",
+      "author": "Murugaiyan, A",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "146",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology: Vowels, Consonants. Morphology: Verb morphology, Noun morphology, Case suffixes, Tense markers. Lexical: Regular correspondences, Different phonemic shape but identical sub phonemically and same meaning, Differences in phonemic shape and meaning. Word index",
+      "notes": ""
+    }
+  ]
+}

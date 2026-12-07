@@ -1,0 +1,77 @@
+{
+  "pdf_page": 145,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "136",
+  "entries": [
+    {
+      "index_number": "704",
+      "heading_above": "",
+      "title": "Kaṇṇaki",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "56",
+      "abstract": "",
+      "table_of_contents": "1 Cilampiṉ ciṟappu 2 Nallaṟam 3 Maṉat tiṭpam 4 Karuṇai uḷḷam 5 Eḻil 6 Ūḻvali 7 Kaṟpuneṟi 8 Collāṟṟal 9 Kaṇṇaki, mātavi, kōpperumtevi 10 Muṭivurai",
+      "notes": "'Mu-ṭivurai' is hyphenated across a line break and joined. 'kōpperumtevi' is printed with plain e and m, as transcribed."
+    },
+    {
+      "index_number": "705",
+      "heading_above": "",
+      "title": "Kaṇṇaki mātavi oppu nōkku",
+      "language_marker": "T",
+      "author": "Edward Danaraj, P",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Kulamakaḷum kalai makaḷum 3 Kaṭṭiya maṉaiviyum kaḷaṅkamil kaṇikaiyum 4 Kaiyaṟu neñcamum kaḷimiku neñcamum 5 Mātaviyiṉ māṅpu 6 Cilampiṉ veṉṟa cēyiḻai 7 Pārōr pukaḻum pattiṉit teyvam 8 Muṭivurai",
+      "notes": "'neñca-mum' and 'Cilam-piṉ' are hyphenated across line breaks and joined. 'māṅpu' is printed with ṅ (dot above n), and 'cēyiḻai' with long ē, as transcribed."
+    },
+    {
+      "index_number": "706",
+      "heading_above": "",
+      "title": "Kāppiyattil mukam",
+      "language_marker": "T",
+      "author": "Anna Selvam",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "K",
+      "pages": "12+197+3",
+      "abstract": "",
+      "table_of_contents": "1 Aḻaku 2 Makaḷir mukam 3 Āṭavar mukam 4 Vāṉarar mukam 5 Arakkar mukam 6 Aṭikaḷ kāṭṭum mukam 7 Kampaṉ kāṭṭum mukam 8 Tēvar kāṭṭum mukam 9 Ēḻu paruva makaḷir 10 Cuvaiyil mukam 11 Paṭṭiyalkaḷ. Tuṇai nūlkaḷ",
+      "notes": ""
+    },
+    {
+      "index_number": "707",
+      "heading_above": "",
+      "title": "Kōvalaṉ paṇpārāycci",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "61",
+      "abstract": "",
+      "table_of_contents": "1 Tōṟṟuvāy 2 Kōvalaṉ uḷḷap pāṅku 3 Niṟaiyum kuṟai yum 4 Kōvalaṉ kātaṟ paṇpu 5 Talaimaip paṇpu 6 Niṟaivurai",
+      "notes": "'kuṟai' ends a line and 'yum' begins the next with no hyphen; joined with a space as printed."
+    },
+    {
+      "index_number": "708",
+      "heading_above": "",
+      "title": "Kukaṉ",
+      "language_marker": "T",
+      "author": "Veluvanṭal",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed. Entry is complete on this page (next page begins with 709)."
+    }
+  ]
+}

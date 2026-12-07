@@ -1,0 +1,77 @@
+{
+  "pdf_page": 234,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "225",
+  "entries": [
+    {
+      "index_number": "1175",
+      "heading_above": "",
+      "title": "The History of Tontaimantalam (from the earliest times to the end of the thirteenth ceutury)",
+      "language_marker": "",
+      "author": "Kesavan, A",
+      "degree": "MLitt",
+      "year": "1962",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed. 'Tontaimantalam' is printed without diacritics and 'ceutury' is as printed."
+    },
+    {
+      "index_number": "1176",
+      "heading_above": "",
+      "title": "The Madras mint, a study of the mint of the Madras presidency with special reference to 1800–1875",
+      "language_marker": "",
+      "author": "Perumalsamy, S",
+      "degree": "MLitt",
+      "year": "1969",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed. The dash between the years is a long dash."
+    },
+    {
+      "index_number": "1177",
+      "heading_above": "",
+      "title": "The Madras presidency during the rule of the Duke of Buckingham grant duff",
+      "language_marker": "",
+      "author": "Ramachandran, T. R",
+      "degree": "MLitt",
+      "year": "1964",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed."
+    },
+    {
+      "index_number": "1178",
+      "heading_above": "",
+      "title": "The Press in Madras (1785 to 1900)",
+      "language_marker": "",
+      "author": "Nirmal, G. J",
+      "degree": "MLitt",
+      "year": "1963",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "The background 1 The press in Madras under the East India Company 2 The Madras government and the press (1785-1857) 3 The growth of the press in Madras (1858-1900) 4 The Madras government and the press (1858-1900) 5 The conclusion. Bibliography",
+      "notes": "No page count printed. '(1858-' / '1900)' breaks across lines twice; joined without a space after the hyphen."
+    },
+    {
+      "index_number": "1179",
+      "heading_above": "",
+      "title": "The Rise and development of the mayor's court of Madras (1688–1800)",
+      "language_marker": "",
+      "author": "Seshadri K",
+      "degree": "MLitt",
+      "year": "1962",
+      "university_code": "Ms",
+      "pages": "ii+217+1",
+      "abstract": "",
+      "table_of_contents": "1 The origin of mayor's court of Madras I 1688-1727 2 The origin and growth of mayor's court II 3 The office of the sheriff 4 The mayor's court's disputes with the government 5 Judicial procedure in the mayor's court of Madras 6 Minutes of dissent 7 Appeals against the decision of the Mayor's court 8 Attorneys. solicitors and Barristers 9 Conclusion. Bibliography",
+      "notes": "Author printed without a comma before the initial. The dash in the title year range is a long dash. 'Attorneys. solicitors' is as printed. The '15' at the foot of the page is a printer's signature mark, ignored."
+    }
+  ]
+}

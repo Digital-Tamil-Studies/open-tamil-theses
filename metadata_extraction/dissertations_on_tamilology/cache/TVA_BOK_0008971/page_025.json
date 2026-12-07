@@ -1,0 +1,91 @@
+{
+  "pdf_page": 25,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "16",
+  "entries": [
+    {
+      "index_number": "76",
+      "heading_above": "",
+      "title": "History of Tamil syntax (The period of Tolkāppiyam and Sangam)",
+      "language_marker": "",
+      "author": "Arunachalam, P",
+      "degree": "PhD",
+      "year": "1967",
+      "university_code": "A",
+      "pages": "490",
+      "abstract": "",
+      "table_of_contents": "Introduction 1 Sentence types 2 Classification of words 3 Concordance 4 Co-ordinate construction 5 Subordinate construction 6 Verb spot 7 First person 8 Second person 9 Third person 10 Casal construction 11 Viṉai eccam 12 Conclusion",
+      "notes": "The four lines at the top of this page continue entry 75 from the previous page and are recorded there."
+    },
+    {
+      "index_number": "77",
+      "heading_above": "",
+      "title": "Iḷivaral meyppāṭu",
+      "language_marker": "T",
+      "author": "Madan mohideen, S",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "56",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Eṇcuvai iyalpum eḻucciyum 2 Iḷivaraliṉ pirivukaḷum poruḷum 4 Ilakkiyattil iḷivaral 5 Icaiyilum nāṭakattilum iḷivaral 6 Iḷivaraliṉ ciṟappukkaḷ",
+      "notes": "The number 2 is printed twice in the contents (the second stands where 3 is expected); kept as printed. The marks under l are small throughout, so ḷ/ḻ in Iḷivaral and eḻucciyum are best readings."
+    },
+    {
+      "index_number": "78",
+      "heading_above": "",
+      "title": "Intonation of Tamil (Including the segmental, supra segmental phonemes)",
+      "language_marker": "",
+      "author": "Ranga ramanujam, K",
+      "degree": "MA",
+      "year": "1966",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "79",
+      "heading_above": "",
+      "title": "Kaiyaṟu nilai",
+      "language_marker": "T",
+      "author": "Pandi, R",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "56",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "80",
+      "heading_above": "",
+      "title": "Length patterns in Tamil (Sonographia analysis)",
+      "language_marker": "",
+      "author": "Subbiah, G",
+      "degree": "MA",
+      "year": "1967",
+      "university_code": "A",
+      "pages": "183",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology. Intonation patterns. Conclusion. Appendix : Instrumental records, Sample texts, Bibliography",
+      "notes": "\"Sonographia\" is printed so."
+    },
+    {
+      "index_number": "81",
+      "heading_above": "",
+      "title": "Loan words in Tamil (Except Sanskrit)",
+      "language_marker": "",
+      "author": "Manickam, T.S",
+      "degree": "MLitt",
+      "year": "1963",
+      "university_code": "A",
+      "pages": "644",
+      "abstract": "",
+      "table_of_contents": "1 Telugu 2 Kannada 3 Malayalam 4 Marathi 5 Arabic 6 Persian 7 Urdu 8 English 9 Portuguese 10 French 11 Appendix 12 Conclusion",
+      "notes": ""
+    }
+  ]
+}

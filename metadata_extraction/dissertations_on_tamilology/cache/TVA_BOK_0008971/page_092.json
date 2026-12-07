@@ -1,0 +1,91 @@
+{
+  "pdf_page": 92,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "83",
+  "entries": [
+    {
+      "index_number": "432",
+      "heading_above": "",
+      "title": "Puṟanāṉūṟṟup pulavarkaḷin Potu nalat toṇṭu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "52",
+      "abstract": "",
+      "table_of_contents": "Tōṟṟuvāy 1 Caṇkakālattil pulavarkaḷin iṭamum celvākkum 2 Aṟaṅ kūṟal 3 Pōrkkālattup paṅi 4 Peṇṇalam pēṇiyamai 5 Maṉita vāḻviṉ muṉṉēṟṟattiṟkut tuṇai purinta karuttukkaḷ 6 Taṉṉalam karutāp piṟar nalam peṇutal 7 Muṭivurai",
+      "notes": "No author printed. 'pulavarkaḷin' (title and item 1) shows no underline on the final n. Apparent misprints kept as seen: 'Caṇkakālattil' (dot under n), 'paṅi' (dot above n), 'peṇutal' (no macron)."
+    },
+    {
+      "index_number": "433",
+      "heading_above": "",
+      "title": "Puṟanāṉūṟu pukalum makaḷir maṟam",
+      "language_marker": "T",
+      "author": "Ganapathy, S",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "51",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "'pukalum' in the title shows no underline under the l (possibly ḻ with the mark lost); given as seen."
+    },
+    {
+      "index_number": "434",
+      "heading_above": "",
+      "title": "Puṟattiloru pāṭal",
+      "language_marker": "T",
+      "author": "Arunalingam, N",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "50",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "435",
+      "heading_above": "",
+      "title": "Sanga ilakkiyattil ahattinai (Love in Sangam poetry)",
+      "language_marker": "",
+      "author": "Manickam, V. Sp",
+      "degree": "PhD",
+      "year": "1956",
+      "university_code": "Ms",
+      "pages": "5 + 16 + 275",
+      "abstract": "Published. 1962 Paari Nilayam 'Tamiḻk kātal' (Tamil)",
+      "table_of_contents": "Bibliography. Introduction 1 An analysis of Akattiṇai 2 The evolution of akattiṇai 3 The concept of akattiṇai 4 The characteristic of Akam poetry 5 Akam poets of the Sangam age 6 Conclusion",
+      "notes": "Contents list is followed by a publication note (in abstract)."
+    },
+    {
+      "index_number": "436",
+      "heading_above": "",
+      "title": "Social and political life as revealed in Puṟanānūṟu",
+      "language_marker": "",
+      "author": "Alagappan, V. S",
+      "degree": "MLitt",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "In the title 'Puṟanānūṟu' the second n shows no underline and its ā macron is faint; given as seen."
+    },
+    {
+      "index_number": "437",
+      "heading_above": "",
+      "title": "Studies in Akananuru (2 Volumes)",
+      "language_marker": "",
+      "author": "Devakirubai Thiyagarajan",
+      "degree": "PhD",
+      "year": "1967",
+      "university_code": "Ms",
+      "pages": "XI + 813; 68 + 321",
+      "abstract": "",
+      "table_of_contents": "Vol I Preface, etc. Part I 1 Introduction 2 Historical studies 3 Religious studies 4 Cultural studies and sciences 5 Ethical studies 6 Psychological studies 7 Sexual studies 8 Statistical studies Part II 9 Character studies 10 Literary studies 11 The philosophy of Akanāṉūṟu. Bibliography Index Vol II Appendix I Indices of historical personages and dynasties, Name of Poets, Flora, Animal kingdom, Countries, Cities and Towns, Mountains, Hills and Hillocks, Forests, Rivers, Bathing ghats, Festivals, Appendix II word index",
+      "notes": "'(2 Volumes)' is printed after the bold title in lighter type; kept in the title. Page count is given per volume, separated by a semicolon. 'Vol I', 'Part I', 'Part II', 'Vol II' are in italics. The last lines of the contents are worn (ghats, Appendix, index)."
+    }
+  ]
+}

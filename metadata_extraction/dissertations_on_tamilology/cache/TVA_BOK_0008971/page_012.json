@@ -1,0 +1,91 @@
+{
+  "pdf_page": 12,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "3",
+  "entries": [
+    {
+      "index_number": "9",
+      "heading_above": "",
+      "title": "A Descriptive study of a Tamil Dialect (Fisherman Dialect of South Arcot District)",
+      "language_marker": "",
+      "author": "Chidambaranatha Pillai, V",
+      "degree": "MA",
+      "year": "1969",
+      "university_code": "A",
+      "pages": "298",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology. Morphophonemics. Nouns. Verbs. Clitics. Sample verb paradigm. Special features of fisherman dialect. Dialect dictionary. Bibliography",
+      "notes": ""
+    },
+    {
+      "index_number": "10",
+      "heading_above": "",
+      "title": "A Descriptive study of a Tamil Dialect (Mudaliar Dialect of South Arcot)",
+      "language_marker": "",
+      "author": "Natarajan, S",
+      "degree": "MA",
+      "year": "1969",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "11",
+      "heading_above": "",
+      "title": "A Descriptive study of a Tamil Dialect (South Arcot District Harijan)",
+      "language_marker": "",
+      "author": "Ramasamy, K",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "A",
+      "pages": "120",
+      "abstract": "",
+      "table_of_contents": "Phonology. Sandhi rules. Noun. Verb. Pronominal termination. Adjective. Abverb. Clitics. Lexical items",
+      "notes": ""
+    },
+    {
+      "index_number": "12",
+      "heading_above": "",
+      "title": "A Descriptive study of a Tamil Dialect (Vellala Dialect of South Arcot District)",
+      "language_marker": "",
+      "author": "Shanmugam Pillai, G",
+      "degree": "MA",
+      "year": "1969",
+      "university_code": "A",
+      "pages": "142",
+      "abstract": "",
+      "table_of_contents": "Introduction 1 Phonemics 2 Morphophonemic sandhi 3 Verbs 4 Nouns 5 Appellative verbs 6 Adjective 7 Adverbs 8 Clitics",
+      "notes": ""
+    },
+    {
+      "index_number": "13",
+      "heading_above": "",
+      "title": "A Descriptive study of Brahmin Dialect of Chingelpet District in Tamilnadu",
+      "language_marker": "",
+      "author": "Ravichandran, C",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "83",
+      "abstract": "This descriptive analysis is an attempt to study both the Phonology and Morphology of the Brahmin Dialect of Chingelpet District",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "14",
+      "heading_above": "",
+      "title": "A Descriptive study of Ceylon Tamil (With special reference to Jaffna Tamil)",
+      "language_marker": "",
+      "author": "Suseendra Rajah, S",
+      "degree": "PhD",
+      "year": "1967",
+      "university_code": "A",
+      "pages": "380 + 5",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonemics. Internal sandhi. Verbs. Nouns. Clitics. External sandhi. Syntax. Select Bibliography",
+      "notes": ""
+    }
+  ]
+}

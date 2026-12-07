@@ -1,0 +1,91 @@
+{
+  "pdf_page": 126,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "117",
+  "entries": [
+    {
+      "index_number": "612",
+      "heading_above": "",
+      "title": "Cilappatikārat talaimaip pāttiraṅkaḷ",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "67",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Kataic curukkam 3 Kaṇṇaki 4 Mātavi 5 Kōvalaṉ 6 Muṭivurai",
+      "notes": ""
+    },
+    {
+      "index_number": "613",
+      "heading_above": "",
+      "title": "Cilappatikārattil camutāya nilai",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "51",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "614",
+      "heading_above": "",
+      "title": "Cilappatikārattil ciṟu pāttiraṅkaḷ",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "52",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Kātal tūtuvar 3 Tōḻi 4 Vaḻittuṇai 5 Vaḻi kāṭṭikaḷ 6 Āyar makaḷir 7 Araciyar 8 Pāvalar 9 Vañciyum vaṭakkum",
+      "notes": "'Vañci-yum' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "615",
+      "heading_above": "",
+      "title": "Cilappatikārattil iyaṟkai",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "59",
+      "abstract": "",
+      "table_of_contents": "1 Iyaṟkaiyiṉ vintai 2 Nilamum iyaṟkaiyum 3 Poḻutum iyaṟkaiyum 4 Kāṉalvariyum iyaṟkaiyum 5 Peruṅkāppiya nilai 6 Uvamaiyum uruvakamum 7 Muṭivurai",
+      "notes": ""
+    },
+    {
+      "index_number": "616",
+      "heading_above": "",
+      "title": "Cilappatikārattil nāṭakappaṇpu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "56",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Kāppiya amaippu 3 Cilappatikārak kāppiyap paṇpukaḷ 4 Kāppiyattil nāṭakap paṇpu 5 Cilappatikāram nāṭakak kāppiyamā 6 Kāppiyac cilampil nāṭakap paṇpu 7 Piṟamoḻi nāṭakaṅkaluṭaṉ ōr oppu nōkku:Āṅkila nāṭakamum cilampum- Cilampum malaiyāḷa nāṭakamum 8 Muṭivurai",
+      "notes": "'kāppi-yap' and 'Cilappati-kāram' are hyphenated across line breaks and joined. In item 7, the mark under l in 'Piṟamoḻi' is small (read as the ḻ bar); 'nāṭakaṅkaluṭaṉ' shows no mark under the l; no space is printed after the colon in 'nōkku:Āṅkila'; 'cilampum-' is printed with a trailing hyphen followed by a space, kept as printed."
+    },
+    {
+      "index_number": "617",
+      "heading_above": "",
+      "title": "Cilappatikārattil poruḷātāram",
+      "language_marker": "T",
+      "author": "Laisal, S",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "K",
+      "pages": "5 + 103 + 2",
+      "abstract": "",
+      "table_of_contents": "Tōṟṟuvāy 1 Poruḷātāram 2 Uṟpatti 3 Nukarvu 4 Māṟṟu 5 Potuc celvātāram 5 Vāḻkkaittaram",
+      "notes": "Contents list is printed at the top of the next page (printed page 118); merged here. The number 5 is printed twice (no 6), as transcribed. The mark under l in 'Vāḻkkaittaram' is faint; read as ḻ."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+Transcribe pages of the scanned Tamil book "தமிழியல் ஆய்வு" into JSON, one file per page.
+
+For PDF page P, read the images page_PPP_250dpi.jpg and the following page (needed
+only to finish an entry that runs over). Write page_PPP.json into the cache folder.
+Do not use the PDF's text layer: its OCR is unreliable. Read the images.
+
+File format (UTF-8, 2-space indent, literal Tamil characters, keys in this order):
+
+{
+  "pdf_page": P,
+  "model": "<model name> (read in a Claude Code session, not via the API)",
+  "printed_page_number": "<number printed at the top of the page, or empty>",
+  "running_head": "<text printed beside the page number, or empty>",
+  "entries": [ { "index_number": "", "heading_above": "", "author": "", "title": "", "university_code": "", "year": "", "supervisor": "", "table_of_contents": "", "publication": "", "notes": "" } ]
+}
+
+Every entry field is a string. A field the book does not print is "".
+
+Which entries belong to a page: those whose number is printed on that page. An
+entry that starts on page P and continues onto P+1 belongs to P and is completed
+from P+1. The tail of an entry begun on the previous page is not transcribed.
+
+The three kinds of page:
+
+1. PDF pages 84-131, M.Phil. list. An entry reads
+       <number> <researcher>, <title>, <university abbreviation>, <year>.
+   The year is often absent, and sometimes the abbreviation is too.
+
+2. PDF pages 132-224, Ph.D. list. An entry reads
+       <number> <researcher>, <title>, <university abbreviation>, <year>, <supervisor>,
+   often followed by an indented paragraph of topics separated by dashes. That
+   paragraph goes into table_of_contents, with the dashes written as " - ".
+   Year, supervisor and the paragraph are each often absent.
+
+3. PDF pages 225-231, Appendix I, published theses. An entry reads
+       <number> <researcher>, <title>, <publisher, place, year, pages>.
+   Everything after the title goes into publication, as printed. university_code,
+   year, supervisor and table_of_contents stay "".
+
+Fields:
+
+- index_number: as printed, including a letter suffix such as "4அ" or "22அ".
+- heading_above: a centred subject heading printed directly above this entry
+  (for example "சங்க இலக்கியம்"), otherwise "". Do not put the degree line
+  ("எம்.பில்." / "பிஎச்.டி.") or the list title here, and do not repeat a heading
+  on later entries.
+- author: the researcher's name with initials, as printed, for example
+  "அப்துல் சத்தார், க." or "கலைச்செல்வி அன்பரசு". Names are printed surname
+  first, then a comma, then initials; some have no initials.
+- title: the title as printed. Titles may be in Tamil or in English. A title can
+  contain commas; the university abbreviation marks where it ends.
+- university_code: the abbreviation as printed, for example "செ.ப." or "ம.கா.ப.".
+  Known abbreviations: அ.ப., அ.தெ.ம.ப., அ.மு.ப., அழ.ப., ஆ.ப., உ.ப., உ.த.நி., உ.பூ.ப., க.ப., கே.ப., கோ.ப., ச.ப.ப., ச.பூ.ப., செ.ப., தி.ப., திரு.வே.ப., ப.இ.ப., ப.ப., பா.ப., பா.தா.ப., ம.கா.ப., மீ.ப., த.ப..
+  If the print drops or misplaces a dot ("ம காப", "செ.ப") and it is plainly one of
+  these, write the standard form and say so in notes. Otherwise copy it exactly.
+- year: four digits as printed.
+- supervisor: as printed, for example "சுந்தரம், மெ." or "மெ.சுந்தரம்".
+- notes: anything doubtful, such as an unclear character, a field that could be
+  read two ways, a number out of sequence, or a correction you made. Otherwise "".
+
+Rules:
+
+- Copy what is printed. Do not correct spelling, translate, or complete a name.
+- Join words that are split across a line break. Tamil text here is broken
+  mid-word without a hyphen ("சிந்" / "தனைகள்" is "சிந்தனைகள்").
+- Do not include zero-width characters in the text.
+- Introductory prose at the start of a list is not an entry.
+- When a character cannot be read with confidence, enlarge that part of the
+  image, and if it is still uncertain give the best reading and say so in notes.
+  When several agents work at once, each keeps its enlargements in its own folder.
+

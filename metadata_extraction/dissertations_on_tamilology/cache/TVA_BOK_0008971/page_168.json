@@ -1,0 +1,63 @@
+{
+  "pdf_page": 168,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "159",
+  "entries": [
+    {
+      "index_number": "829",
+      "heading_above": "",
+      "title": "Maturaik kalampakam",
+      "language_marker": "T",
+      "author": "Issac David Alexander",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "107 + 9",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai, Ilakkaṇa amaippil innūl. Āciriyar varalāṟum kālamum. Poruṭ pākupāṭu. Paḻaṅkatai viḷakkam. Āciriyar pulamaic ciṟappu. Nūṟ ciṟappu. Oppumaiyāyvu. Yāppu. Muṭivurai. Piṟcērkkai",
+      "notes": "'Oppumai-yāyvu' is hyphenated across a line break and joined. 'Muṉṉurai,' (comma) and 'innūl' (plain n) are as printed."
+    },
+    {
+      "index_number": "830",
+      "heading_above": "",
+      "title": "Mēkatūtam",
+      "language_marker": "T",
+      "author": "Neela, K",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "85 + 5",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Āciriyariṉ varalāṟum kālamum. Poruṭ pākupāṭu. Āciriyariṉ pulamai. Ilakkiya nalam. Aṇi nalaṅkaḷ. Yāppamaiti. Oppumaiyāyvu. Purāṇak karuttuk kaḷ. Nītik karuttukkaḷum tattuvaṅkaḷum. Muṭivurai. Piṉṉiṇaippu",
+      "notes": "'Aṇi' and 'karuttuk' end lines with no hyphen, so the following 'nalaṅkaḷ' and 'kaḷ.' are joined with a space as printed (probably meant 'Aṇinalaṅkaḷ' and 'karuttukkaḷ')."
+    },
+    {
+      "index_number": "831",
+      "heading_above": "",
+      "title": "Mukaiyittīṉ āṇṭavar piḷḷaittamiḻ ōr āyvu",
+      "language_marker": "T",
+      "author": "Muhammed moheideen",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "K",
+      "pages": "7 + 151 + 3",
+      "abstract": "",
+      "table_of_contents": "1 Ciṟṟilakkiyaṅkaḷiṉ tōṟṟamum vaḷarcciyum 2 Piḷḷait tamiḻ amaippu 3 Iculāmum iṉ tamiḻum 4 Mukaiyittīṉ āṇṭavarkaḷ paṟṟiya kuṟippukkaḷ 5 Nūlāciriyar 6 Nūlāyvu 7 Mukaiyittīṉ āṇṭavar piḷḷait tamiḻum muttuk kumāra cuvāmi piḷḷait tamiḻum 8 Muṭivurai 9 Piṟa moḻic coṟkaḷ. Tuṇai nūlkaḷ",
+      "notes": "Lower-case 'moheideen' and 'Iculāmum iṉ tamiḻum' (with 'iṉ' as a separate word) are as printed. The bars under l in 'tamiḻ' (item 2) and the 'tamiḻum' forms are small but read as ḻ."
+    },
+    {
+      "index_number": "832",
+      "heading_above": "",
+      "title": "Mukkūṭar paḷḷu tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "52",
+      "abstract": "",
+      "table_of_contents": "1 Tōṟṟuvāy 2 Paḷḷiṉ ilakkaṇamum mukkūṭaṟ paḷḷiṉ potu amaippum 3 Ilakkiya nayam 4 Nāṭaka amaippu 5 Pāttirap paṭaippu 6 Purāṇak koḷkaikaḷum camayak koḷkaiyum 7 Camutāyam 8 Piṟa kuṟippukkaḷ 9 Mukkūṭṭar paḷḷum piṟa cila paḷḷukaḷum 10 Iṟuvāy",
+      "notes": "'Pātti-rap' is hyphenated across a line break and joined. 'Mukkūṭar' (single ṭ) in the title and 'Mukkūṭṭar' in item 9 are both as printed."
+    }
+  ]
+}

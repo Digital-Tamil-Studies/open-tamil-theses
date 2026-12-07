@@ -1,0 +1,77 @@
+{
+  "pdf_page": 130,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "121",
+  "entries": [
+    {
+      "index_number": "634",
+      "heading_above": "",
+      "title": "Iḷaṅkōvaṭikaḷiṉ iyaṟkai puṉaivu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Iyaṟkai 3 Iyaṟkaippuṉaivu 4 Akattiḷ iyaṟkai 5 Aṇicciṟappu nalkum aḻakiya iyaṟkai 6 Piṉṉurai",
+      "notes": "'Akattiḷ' is printed with a dot under the l; 'aḻakiya' with a bar."
+    },
+    {
+      "index_number": "635",
+      "heading_above": "",
+      "title": "Iḷaṅkōviṉ iyaṟkaip puṉaivu",
+      "language_marker": "T",
+      "author": "Saroja, K",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "1 Iyaṟkai 2 Nāyiṟu pōṟṟutum 3 Taṇmatiyiṉ vaṇṇak kāṭci 4 Māmalaiyum āṟṟiṉ aḻakum 5 Tenṟāliṉ iṉimai 6 Kaviccōlaiyil malarccōlai 7 Nānila varuṇaṉai 8 Perumpoḻutin tiruvōlakkam 9 Ciṟappu miku ciṟupoḻutu 10 Iyaṟkaiyiṉ iṉimai",
+      "notes": "'Tenṟāliṉ' (first n plain) and 'Perumpoḻutin' (final n plain) are as printed. 'ciṟu-poḻutu' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "636",
+      "heading_above": "",
+      "title": "Iḷaṅkōviṉ iyaṟkaip puṉaivu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "58",
+      "abstract": "",
+      "table_of_contents": "1 Tōṟṟuvāy 2 Iyaṟkai 3 Nilavaḷamum vaḷappamum 4 Paruva malarcciyum payaṉum 5 Poḻutum polivum 6 Iḷanteṉṟaliṉ iṉiya varukai 7 Iyaṟkaiyum kaṟpaṉaiyum 8 Oppumai",
+      "notes": "In 'Nilavaḷamum' the letter after 'Nilava' is not inked; only its under-dot and a faint mark show, read as ḷ. Same title as 635."
+    },
+    {
+      "index_number": "637",
+      "heading_above": "",
+      "title": "Iḷaṅkōvum kalaikaḷum",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Icaikkalai 3 Āṭaṟkalai 4 Nāṭakak kalai 5 Ciṟpak kalai 6 Ōviyak kalai 7 Kaṭṭaṭak kalai 8 Āparaṇak kalai 9 Karavaṭak kalai 10 Ilakkiyak kalai 11 Iḷaṅkōviṉ uyariya kalaik koḷkai 12 Mutivurai",
+      "notes": "'Mutivurai' is printed without the dot under t."
+    },
+    {
+      "index_number": "638",
+      "heading_above": "",
+      "title": "Iraṭcaṇiya yātrikam",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "59",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Nulāciriyar varalāṟu 3 Uraiyāciriyar varalāṟu 4 Nulvaralāṟu 5 Nūl kūṟum varalāṟum poruḷum 6 Ilakkiya marapu 7 Ceyyuṭ kūṟukaḷ 8 Ilakkiyat tiṟaṉ 9 Ilakkiya nayam 10 Kuṇamum tiṭpamum 11 Payaṉ 12 Muṭivurai",
+      "notes": "Contents items 9-12 are printed at the top of the next page; merged here. 'Nulāciriyar' and 'Nulvaralāṟu' show no visible macron on the first u (faint print); copied as read."
+    }
+  ]
+}

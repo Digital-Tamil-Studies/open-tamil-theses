@@ -1,0 +1,77 @@
+{
+  "pdf_page": 23,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "14",
+  "entries": [
+    {
+      "index_number": "66",
+      "heading_above": "",
+      "title": "Aṟattoṭu niṟṟal",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "Mi",
+      "pages": "65",
+      "abstract": "",
+      "table_of_contents": "1 Aṟattoṭu niṟṟal potu ilakkaṇam 2 Caṅka ilakkiyattil aṟattoṭu niṟṟal 3 Kuṟiñcip pāṭṭil 4 Patiṉeṇ kīḻk kaṇakkil 5 Kāppiyaṅkalil 6 Kōvai nūlkaḷil",
+      "notes": "No author is printed. The mark under the l of kīḻk is small and could be a dot (ḷ). Kāppiyaṅkalil is printed without a mark under the l."
+    },
+    {
+      "index_number": "67",
+      "heading_above": "",
+      "title": "Aṟattoṭu niṟṟal tuṟai āyvu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "Mi",
+      "pages": "59",
+      "abstract": "",
+      "table_of_contents": "1 Aṟattoṭu niṟṟal tuṟai vilakkam 2 Aṟattoṭu niṟṟalil ciṟukataippāṅku 3 Kuṟiñcippāṭṭu aṟattoṭu niṟṟalaic cārntatā? 4 Aṟattoṭu niṟṟal ilakkiya āyvu 5 Arattoṭu niṟṟal pāṭiya pulavar iruvar āyvu 6 Aṟattoṭu niṟṟal camutāyanokku 7 Iṭaikkāla ilakkiyaṅkalil aṟattoṭu niṟṟal Āyviṉ muṭivukaḷ",
+      "notes": "No author is printed. In item 5 \"Arattoṭu\" is printed without the underline; \"vilakkam\" and \"ilakkiyaṅkalil\" are printed without a mark under the l. \"camutāya-nokku\" is broken across lines with a hyphen and joined here."
+    },
+    {
+      "index_number": "68",
+      "heading_above": "",
+      "title": "A Study of Ākupeyar and Aṉmoḻittokai",
+      "language_marker": "",
+      "author": "Varadas, T",
+      "degree": "MA",
+      "year": "1963",
+      "university_code": "K",
+      "pages": "13 + 50 + 2",
+      "abstract": "",
+      "table_of_contents": "1 Introduction 2 Formation of ākupeyar and aṉmoḻittokai 3 Categories of ākupeyar and anmoḻitokai 4 Commentators and the metonyms 5 Ākupeyar versus aṉmoḻittokai. Charts, Tables. Bibliography",
+      "notes": "The last digit of the year is damaged: only the right half is printed, read as 3 (1963), could be 8 (1968). In item 3 \"anmoḻitokai\" is printed with a plain n and a single t. The mark under the l in aṉmoḻittokai is small and could be a dot (ḷ)."
+    },
+    {
+      "index_number": "69",
+      "heading_above": "",
+      "title": "A Systematization of the panchronic grammar of the Tamil language, in comparative treatment",
+      "language_marker": "R",
+      "author": "Andronov, M",
+      "degree": "DLitt",
+      "year": "1979",
+      "university_code": "U",
+      "pages": "1021",
+      "abstract": "",
+      "table_of_contents": "Part 1 Problem Part 2 Grammar Part 3 Relationships. Abbrveiations",
+      "notes": "\"Abbrveiations\" is printed so. The year reads 1979; the last digit is slightly unclear."
+    },
+    {
+      "index_number": "70",
+      "heading_above": "",
+      "title": "Auxiliary verbs in Tamil",
+      "language_marker": "",
+      "author": "Srinivasan, R",
+      "degree": "MPhil",
+      "year": "1976",
+      "university_code": "K",
+      "pages": "ix + 171 + 105",
+      "abstract": "",
+      "table_of_contents": "1 Introduction 2 Auxiliary verbs in Dravidian languages 3 Auxiliary verbs in Sangam literature 4 Auxiliary verbs in mūvar tēvāram 5 Auxiliary verbs in Tamil Inscriptions 6 Auxiliary verbs in modern usages 7 Conclusion. Bibliography. Part II Annotated bibliography of Tamil grammatical studies",
+      "notes": "Entry continues at the top of the next page (from \"Biblio-graphy\")."
+    }
+  ]
+}

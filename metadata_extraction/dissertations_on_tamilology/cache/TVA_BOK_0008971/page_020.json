@@ -1,0 +1,77 @@
+{
+  "pdf_page": 20,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "11",
+  "entries": [
+    {
+      "index_number": "53",
+      "heading_above": "",
+      "title": "Southern Vilavancode Dialect of Kanyakumari Tamil",
+      "language_marker": "",
+      "author": "Yesudhasan, C",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "273",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology. Morphophonemics. Noun morphology. Verb morphology. Clitics. Bibliography",
+      "notes": ""
+    },
+    {
+      "index_number": "54",
+      "heading_above": "",
+      "title": "The Phonological correlates of social and stylistic stratification in South Arcot",
+      "language_marker": "",
+      "author": "Deiva sundaram, N",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "100",
+      "abstract": "Diversity within languages is found on all levels-phonemical, grammatical and lexical. Such diversity can be studied along three synchronic dimensions-geographical, social and stylistic. The present study deals with the phonological correlates of social and stylistic stratification. Three castes and two villages are selected for this study",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "55",
+      "heading_above": "",
+      "title": "The Phonology and Morphology of a Havyaka Dialect of Tamil",
+      "language_marker": "",
+      "author": "Chandrasekara Bhat, B",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "115",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology. Morphophonetic rules. Noun morphology. Verb morphology. Clitics. Verb stem alternants. Index",
+      "notes": ""
+    },
+    {
+      "index_number": "56",
+      "heading_above": "",
+      "title": "Uniformity among Brahmins Dialect in Tamil",
+      "language_marker": "",
+      "author": "Natarajan, G.V",
+      "degree": "MA",
+      "year": "1967",
+      "university_code": "A",
+      "pages": "55",
+      "abstract": "",
+      "table_of_contents": "Introduction. Informants. Lexical differences. Appendix",
+      "notes": ""
+    },
+    {
+      "index_number": "57",
+      "heading_above": "",
+      "title": "Vellala Dialect of Salem Tamil",
+      "language_marker": "",
+      "author": "Nataraja Pillai",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "174",
+      "abstract": "",
+      "table_of_contents": "Introduction Phonology. Morphophonemics. Morphology. Lexical items. Noun classification. Declention. Verb stem classification. Sample verb paradigms",
+      "notes": "\"Declention\" is printed so. No full stop is printed after \"Introduction\". The three lines at the top of this page continue entry 52 from the previous page and are not recorded here."
+    }
+  ]
+}

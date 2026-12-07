@@ -1,0 +1,77 @@
+{
+  "pdf_page": 182,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "173",
+  "entries": [
+    {
+      "index_number": "897",
+      "heading_above": "",
+      "title": "Tiruviṭai marutūr ulā",
+      "language_marker": "",
+      "author": "Sambandam, S",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "A",
+      "pages": "158",
+      "abstract": "",
+      "table_of_contents": "Introduction. Origin and development of ula literature. The author. The substance. History of talam traced through mythology. Other mythical references. Religious, philosophical and historical references. Similes and metaphors. Literary beauties. Culture and civilization of the Tamils. Prosody. Internal and external references. Conclusion. References",
+      "notes": "No language letter is printed after the title. 'philo-sophical' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "898",
+      "heading_above": "",
+      "title": "Umaṟup pulavariṉ mutumoḻimālai",
+      "language_marker": "T",
+      "author": "Abdul salam, M",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "56",
+      "abstract": "",
+      "table_of_contents": "1 Iṉpat tamiḻum iculāmum 2 Muculim tamiḻp pulavar 3 Ciṟṟilakkiyaṅkaḷiṉ tōrramum vaḷarcciyum 4 Nūlāciriyar 5 Pāṭṭuṭait talaivar 6 Mutumoḻi mālai",
+      "notes": "No year printed. The marks under l in 'mutumoḻi' (title and item 6), 'tamiḻum' and 'tamiḻp' are short bars (ḻ); those in 'Ciṟṟilakkiyaṅkaḷiṉ' and 'vaḷarcciyum' are dots (ḷ). 'mālai' in the title has no clear mark under l (only a faint smudge); read as plain l. 'tōrramum' is printed with plain rr, as transcribed."
+    },
+    {
+      "index_number": "899",
+      "heading_above": "",
+      "title": "Vaṭatiru mullaivāyil antāti",
+      "language_marker": "T",
+      "author": "Kulanthai velan, R. S",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "62",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Āciriyar varalāṟu. Vaṭa tirumullai vāyil. Nūl nutal poruḷ. Caiva camayat tattuvaṅkaḷ. Kavittiṟaṉ. Yāppu. Aruñcoṟkaḷ",
+      "notes": ""
+    },
+    {
+      "index_number": "900",
+      "heading_above": "",
+      "title": "Veṇkōḻi uytta kākkai viṭu tūtu",
+      "language_marker": "T",
+      "author": "Mayavan, A, R",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "82+8",
+      "abstract": "",
+      "table_of_contents": "Āciriyar varalāṟum kālamum. Tūtiṉ ilakkaṇam. Poruṭ pākupāṭu. Tutiṉ taṉic ciṟappu. Āciriyariṉ pulamai nalam. Ilakkiya nalaṉkaḷ. Aṇi nalaṉkaḷ. Yāppamaiti. Oppumaiyāyvu. Piṉṉiṇaippu",
+      "notes": "The mark under l in 'Veṇkōḻi' is a short bar (ḻ). 'Tutiṉ' (second occurrence) is printed without a macron, 'Poruṭ' with a dot under t, 'nalam' with plain m, and 'Yāppamaiti', all as printed. Author printed as 'Mayavan, A, R'."
+    },
+    {
+      "index_number": "901",
+      "heading_above": "",
+      "title": "Vikkirama cōḻaṉ ulā",
+      "language_marker": "",
+      "author": "Kasthuri, R",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "A",
+      "pages": "237",
+      "abstract": "",
+      "table_of_contents": "Introduction. Author. Substances. Vikkirama cōḻaṉ in history. Vikkirama cōlaṉ's officials. Similies. Metaphors. Literary beauties. Customs, manners. Ulā makaḷir. Parallels. Ulā in history of literature. Historical references. Prosody. Subject index. Bibliography",
+      "notes": "Contents list continues at the top of the next page (printed page 174); merged here. No language letter is printed after the title. The title has a clear bar under l (ḻ). In the contents, the first 'cōḻaṉ' has a faint mark merged with the foot of l (read as ḻ, uncertain); the second, in \"cōlaṉ's\", is badly printed (broken ō, ṉ detached) and shows no mark under l, so it is given as plain l. 'Similies' is as printed."
+    }
+  ]
+}

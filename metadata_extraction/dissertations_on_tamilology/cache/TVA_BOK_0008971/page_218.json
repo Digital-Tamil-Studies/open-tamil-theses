@@ -1,0 +1,77 @@
+{
+  "pdf_page": 218,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "209",
+  "entries": [
+    {
+      "index_number": "1096",
+      "heading_above": "",
+      "title": "Folk music and dance of Tamilnad",
+      "language_marker": "",
+      "author": "Shyamala, N",
+      "degree": "MLitt",
+      "year": "1960",
+      "university_code": "Ms",
+      "pages": "viii+258+38+4",
+      "abstract": "",
+      "table_of_contents": "1 Introduction 2 Work and workshop 3 The woman's world 4 Recreation, music and dance 5 Entertainment 6 Musical instruments 7 Observations on melody 8 Rhythm and dance 9 Poetry and prosody 10 Conclusion. Appendices: 1 Tribal music and dance 2 Tamil text of selected songs 3 An index of important songs of viralimalaik kuṟavañci 4 Table, etc",
+      "notes": "'virali-malaik' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "1097",
+      "heading_above": "",
+      "title": "Ilakkiyattil peṇmai",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "53",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No author printed."
+    },
+    {
+      "index_number": "1098",
+      "heading_above": "",
+      "title": "Life and education among the Tamils in ancient and mediaeval times",
+      "language_marker": "",
+      "author": "Vedamani manuel",
+      "degree": "PhD",
+      "year": "1964",
+      "university_code": "Ms",
+      "pages": "585+ii",
+      "abstract": "",
+      "table_of_contents": "1 Introduction 2 Aspects of social life 3 The aims of life and education 4 Aspects of educational theory 5 Methods of teaching and learning 6 Leaders of thought and culture 7 Institutions serving culture and education",
+      "notes": "Author printed 'Vedamani manuel,' (lowercase m, comma after the name)."
+    },
+    {
+      "index_number": "1099",
+      "heading_above": "",
+      "title": "Paḻantamiḻar paṇpāṭu",
+      "language_marker": "T",
+      "author": "Mahalingam, K",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "54",
+      "abstract": "",
+      "table_of_contents": "1 Tōṟṟuvāy 2 Pōtuk kuṟippukkaḷ 3 Akattiṇai 4 Kaḷavu 5 Kaṟpu 6 Puṟattiṇai 7 Muṭivurai",
+      "notes": "In the title the mark under the l of 'miḻar' is a short bar (ḻ); the mark under the l of 'Paḻan' is merged with the foot of the bold l and cannot be clearly separated as dot or bar; read as ḻ (best reading). 'Pōtuk' is printed with ō."
+    },
+    {
+      "index_number": "1100",
+      "heading_above": "",
+      "title": "Paḻantamiḻar ilakkiyattil Tamiḻar uṇavup poruṭkaḷ",
+      "language_marker": "T",
+      "author": "Devadas, S",
+      "degree": "MA",
+      "year": "1969",
+      "university_code": "K",
+      "pages": "4+212",
+      "abstract": "",
+      "table_of_contents": "Nūṉmukam 1 Paḻantamiḻ makkaḷ payaṉpaṭuttiya tiṭa uṇavup poruṭkaḷ 2 Niruṇavup poruṭkaḷ 3 Uṇavum paḻantamiḻc camutāyamum, paṇpāṭum 4 Uṇaviṉāl aṟi yalākum varalāṟṟuc ceytikaḷ 5 Uṇpaṉa tiṉpaṉa nakkuvaṉa parukuvaṉa 6 Uṇavum cuvaiyum 7 Nila aṭippaṭaiyil varuṇaṉaikaḷ. Piṟcērkkai: Akara varicaiyil uṇavup poruṭkaḷ. Tuṇai nūlkaḷ",
+      "notes": "Contents list continues at the top of the next page (printed page 210); merged here. 'nakku-vaṉa' and 'aṭip-paṭaiyil' are hyphenated across line breaks and joined. 'aṟi' ends a line and 'yalākum' begins the next with no hyphen; kept with a space as printed. The a of 'parukuvaṉa' is broken in print (looks like 'p.rukuvaṉa'); best reading. In the title the bold marks under l in 'Paḻantamiḻar' and 'Tamiḻar' read as short bars (ḻ), and in the contents those in 'Paḻantamiḻ' and 'paḻantamiḻc' are clearly bars; 'yalākum' and 'varalāṟṟuc' have plain l, as printed."
+    }
+  ]
+}

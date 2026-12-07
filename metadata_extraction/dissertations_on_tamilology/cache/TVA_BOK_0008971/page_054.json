@@ -1,0 +1,63 @@
+{
+  "pdf_page": 54,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "45",
+  "entries": [
+    {
+      "index_number": "236",
+      "heading_above": "",
+      "title": "Teaching the Tamil case system to the native speakers of English",
+      "language_marker": "",
+      "author": "Boopathi, S",
+      "degree": "MA",
+      "year": "1966",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed (line reads 'Boopathi, S MA 1966 A')."
+    },
+    {
+      "index_number": "237",
+      "heading_above": "ANCIENT LITERATURE",
+      "title": "A Critical study of Ainkurunuru",
+      "language_marker": "",
+      "author": "Pothilinga Gurusami, M.R",
+      "degree": "MLitt",
+      "year": "1972",
+      "university_code": "Ms",
+      "pages": "17 + 272 + 17 + 3",
+      "abstract": "",
+      "table_of_contents": "Introduction Part I Form 1 The Cankam 2 Age of Ainkurunuru 3 A survey of the decades 4 Form and rhyme Part II Contents 5 The heroine 6 The lady companian 7 The hero 8 The harlot 9 The foster mother 10 Aspects of social life. Appendix 1 Aṟattoṭu niṟṟal. Details of episodes not analysed in the body of the thesis. Authorities cited",
+      "notes": "'companian' is printed so. A handwritten underline beneath 'MLitt' is ignored."
+    },
+    {
+      "index_number": "238",
+      "heading_above": "",
+      "title": "A Critical study of Kuruntokai",
+      "language_marker": "",
+      "author": "Balasubramaniyan, C",
+      "degree": "MLitt",
+      "year": "1963",
+      "university_code": "Ms",
+      "pages": "xiv + 299",
+      "abstract": "",
+      "table_of_contents": "Introduction 1 The classification of Sangam literature Pattuppattu and Ettuttokai 2 The age of kuruntokai 3 The place of kuruntokai in Sangam literature 4 The special features of Sangam literature with particular reference to kuruntokai 5 Historical settings in kuruntokai 6 Social life of ancient Tamil as depicted in kuruntokai 7 The classification of Akam and Puram 8 The theme of akam in kuruntokai with reference to Tolkappiyam 9 The treatment of Nature in kuruntokai 10 How far kuruntokai can be treated as pure literature 11 Figure of speech in kuruntokai simile, metaphor, etc. 12 The names of some of the poets: The significance of the epithets and the surnames 13 The didactic elements in kuruntokai",
+      "notes": "In the author line 'Balasubramaniyan, C MLitt 1963 Ms' the C is the author's initial; the university code is Ms."
+    },
+    {
+      "index_number": "239",
+      "heading_above": "",
+      "title": "A Critical study of Kuruntokai (An advanced study)",
+      "language_marker": "",
+      "author": "Leelavathy, R",
+      "degree": "PhD",
+      "year": "1969",
+      "university_code": "Ms",
+      "pages": "12 + 542",
+      "abstract": "",
+      "table_of_contents": "Authorities cited. Preface Part I 1 Introduction 2 Place of kuruntokai in the Cankam akam anthologies 3 Age of kuruntokai 4 Seven divisions of akattinai 5 Brief survey of the five tinais of cankam akam poetry 6 Structure of love poetry of cankam age 7 Similes and metaphors 8 Sentiments of emotional expression 9 On diction and style Part II 1 Social history as we find in kuruntokai 2 The conception of ideal womanhood and manhood in love poetry 3 Commentators 4 Conclusion",
+      "notes": "The contents list is printed at the top of the next page. The first digit of '542' is heavily inked; read as 5."
+    }
+  ]
+}

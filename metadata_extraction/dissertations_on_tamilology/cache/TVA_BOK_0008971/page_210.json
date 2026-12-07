@@ -1,0 +1,91 @@
+{
+  "pdf_page": 210,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "201",
+  "entries": [
+    {
+      "index_number": "1055",
+      "heading_above": "",
+      "title": "Putumaippittaṉ Ciṟukataikaḷ",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "61",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Ciṟukatai 3 Vāḻvum ilakkiyap paṇiyum 4 Karup poruṭkaḷ 5 Naṭai 6 Muṭivurai",
+      "notes": "No author printed. 'Karup' is printed with a single p, as transcribed."
+    },
+    {
+      "index_number": "1056",
+      "heading_above": "",
+      "title": "Putumaip pulavaṉ pāratitācaṉ",
+      "language_marker": "T",
+      "author": "Kamatchi, P",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "58",
+      "abstract": "",
+      "table_of_contents": "1 Mukavurai 2 Tōḻilāḷar 3 Kaimaik koṭumai 4 Tamiḻacci māṉam 5 Kuṭumpam 6 Taṉṉalattil potunalam 7 Araciyal 8 Kātal 9 Iyaṟkai 10 Peṇ 11 Puraṭci 12 Cāti 13 Kuṭumpak kaṭṭuppāṭu 14 Tamiḻ 15 muṭivurai",
+      "notes": "No year printed. 'Tami-ḻacci' and 'muṭi-vurai' are hyphenated across line breaks and joined. 'Tōḻilāḷar' is printed with long ō, as transcribed."
+    },
+    {
+      "index_number": "1057",
+      "heading_above": "",
+      "title": "Putu veḷḷam ōr tiṟaṉayvu",
+      "language_marker": "T",
+      "author": "Somasundaram",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed. 'tiṟaṉayvu' is printed without a macron on the a after ṉ (checked at zoom), as transcribed."
+    },
+    {
+      "index_number": "1058",
+      "heading_above": "",
+      "title": "Rājam kiruṣṇaṉiṉ vērukkunīr kuṟiñcit tēṉ",
+      "language_marker": "T",
+      "author": "Nellaiyappan, A. S",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "80",
+      "abstract": "",
+      "table_of_contents": "Tōṟṟuvāy. Āciriyar varalāṟu. Kataikkaru. Kataic curukkam. Katai māntar. Paṭaka makkaḷiṉ paḻakka vaḻakkaṅkaḷ. Camutāya nōkku. Uttikaḷ. Moḻi naṭai. Eṭuttāṇṭa ēṭukaḷ",
+      "notes": "'curu-kkam' and 'vaḻakk-aṅkaḷ' are hyphenated across line breaks and joined. 'vērukkunīr' (plain n) is as printed."
+    },
+    {
+      "index_number": "1059",
+      "heading_above": "",
+      "title": "Rāja rāja cōḻaṉ nāṭakat tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "Mi",
+      "pages": "146",
+      "abstract": "",
+      "table_of_contents": "1 Tōṟṟuvāy 2 Naṟṟamiḻil nāṭaka vaḷarcci 3 Nāṭakaṅkaḷuḷ rājarāja cōḻaṉ 4 Varalāṟum rājarāja coḻaṉum 5 Nāṭakattiṉ amaippu 6 Pāttirap paṭaippu 7 Nāṭakattiṉ ciṟappu 8 Āciriyariṉ ciṟappu 9 Iṟuvāy",
+      "notes": "No author printed. 'Nāṭakaṅ-kaḷuḷ' and 'Nāṭaka-ttiṉ' are hyphenated across line breaks and joined. 'coḻaṉum' in item 4 is printed with short o, as transcribed."
+    },
+    {
+      "index_number": "1060",
+      "heading_above": "",
+      "title": "Structural study of tamil short stories",
+      "language_marker": "T",
+      "author": "Beulah Mercy, T. H",
+      "degree": "MPhil",
+      "year": "1976",
+      "university_code": "K",
+      "pages": "iv+105+58",
+      "abstract": "",
+      "table_of_contents": "Part I 1 Amaippu muṟai āyvu 2 Pacip piraccinaik kataikaḷiṉ amaippu muṟai 3 Vitavaip piraccinaik katai kaḷiṉ amaippu 4 Varumaip piraccinaik kataikaḷiṉ amaippu 5 Varkkap pōrāṭṭak kataikaḷiṉ amaippu Part II Āyvataṅkaḷ. Selected bibliography",
+      "notes": "Contents list continues at the top of the next page (printed page 202), from '5 Varkkap ...'; merged here. In item 3, 'katai' ends a line and 'kaḷiṉ' begins the next with no hyphen; joined with a space as printed. 'Part I' and 'Part II' are in italics."
+    }
+  ]
+}

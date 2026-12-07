@@ -1,0 +1,77 @@
+{
+  "pdf_page": 107,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "98",
+  "entries": [
+    {
+      "index_number": "509",
+      "heading_above": "",
+      "title": "Tiruvicaippā oru tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "Saratha, L",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "K",
+      "pages": "147",
+      "abstract": "",
+      "table_of_contents": "Tōṟṟuvāy 1 Tiruvicaippā āciriyarkaḷ vaṟalāṟu 2 Tiruvicaippā cuṭṭum tala varalāṟu 3 Civapirāṉ varuṇaṉai 4 Tiruviṭaikkaḻi murukan 5 Ōcainayam 6 Ilakkiyac cuvai nalaṉ 7 Uvamaic ciṟappu 8 Purāṇac ceytikaḷ 9 Tattuvak karuttukkaḷ 10 Tiruvicaippāvil akamum puṟamum. karuvi nūṟkaḷ",
+      "notes": "'L' is read as the author's initial, not the London code; the university code is K. In chapter 1 'vaṟalāṟu' appears to have both r's underlined (chapter 2 has 'varalāṟu'); doubtful."
+    },
+    {
+      "index_number": "510",
+      "heading_above": "",
+      "title": "Tivviyap pirapantam - mutalāyiram oru tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "Ponnammal, A",
+      "degree": "MA",
+      "year": "1969",
+      "university_code": "K",
+      "pages": "8 + 155 + 3",
+      "abstract": "",
+      "table_of_contents": "Nūṉmukam 1 Camutāyam 2 Camayac ceytikaḷ 3 Ilakkiyat tiṟaṉ 4 Varuṇaṉai 5 Yāppiyal 6 Tuṇai nūlkaḷ",
+      "notes": "'A' is read as the author's initial; the university code is K."
+    },
+    {
+      "index_number": "511",
+      "heading_above": "",
+      "title": "Treatment of Krishnakatha in Nalayira divya prabandam and Sursagar",
+      "language_marker": "",
+      "author": "Jamuna, K.A",
+      "degree": "PhD",
+      "year": "",
+      "university_code": "D",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No year is printed. 'K.A' is read as the author's initials and the final 'D' as the university code (Delhi)."
+    },
+    {
+      "index_number": "512",
+      "heading_above": "",
+      "title": "Vaiṇava ilakkiyattil nammāḻvār",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "58",
+      "abstract": "",
+      "table_of_contents": "1 Vaiṇavartiṉ toṉmai 2 ñāṉap pākkaḷ 3 ñāṉap perumāṉ nammāḻvār 4 Aruḷ malai 5 Tiruvāy moḻi kāṭṭum vaiṇava neṟi 6 Pērurai kaṇṭa peru makkaḷ 7 Tiru viruttamum akap pāṭalkaḷum 8 Pukaḻ pāṭum nūlkaḷ 9 Tiruvāy moḻiyai uraiyāciriyarkaḷ eṭuttāṇṭa perumai 10 Nammāḻvār taṉic ciṟappu",
+      "notes": "'Vaiṇavartiṉ' is as printed. Several macrons are broken in this entry ('pāṭalkaḷum', 'pāṭum', 'eṭuttāṇṭa', 'Nammāḻvār'); read from context of the visible traces."
+    },
+    {
+      "index_number": "513",
+      "heading_above": "",
+      "title": "Works of Cittars and their place in Hindu religious thought in Tamil literature",
+      "language_marker": "",
+      "author": "Jaya, P",
+      "degree": "PhD",
+      "year": "1976",
+      "university_code": "K",
+      "pages": "7 + 595",
+      "abstract": "",
+      "table_of_contents": "Preface 1 Introduction 2 Cittars 3 Works of Cittars 4 Features of Cittar's works 5 Notes on individual Cittar's 6 Concept of God 7 Concept of transmigration of souls 8 Karma and fate 9 Transitory nature of worldly life 10 Mukti 11 Mind 12 Body and the sense 13 Hindu ethics 14 Hindu society and Cittars 15 Conclusion. Bibliography",
+      "notes": "The first digit of the year and of the page figure '595' are faint; read as 1976 and 595. The whole contents list is printed at the top of the next page; merged here. 'Fea tures' is split over a line break without a hyphen; joined."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "pdf_page": 17,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "8",
+  "entries": [
+    {
+      "index_number": "37",
+      "heading_above": "",
+      "title": "Descriptive study of Tamil Dialect (Nanjilar and Christian Vellala)",
+      "language_marker": "",
+      "author": "Jagadeesan, M",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "A",
+      "pages": "191",
+      "abstract": "",
+      "table_of_contents": "1 Phonemes 2 Sandhi 3 Nouns 4 Verbs 5 Clitics 6 Some peculiar lexical items",
+      "notes": ""
+    },
+    {
+      "index_number": "38",
+      "heading_above": "",
+      "title": "Descriptive study of the Dikshitar Dialect of Tamil (Chidambaram)",
+      "language_marker": "",
+      "author": "Sivakumar, S",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "164",
+      "abstract": "This dialect closely resembles the dialect spoken by the Brahmin community. Since it is spoken by the temple priests of Chidambaram, the dialect consists of a number of borrowed Sanskrit lexical items. The analyst has clearly shown the influence of Sanskrit on this particular Tamil dialect",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "39",
+      "heading_above": "",
+      "title": "Instrumental analysis of the Consonants (Kanyakumari Christian Nadar Dialect of Tamil)",
+      "language_marker": "",
+      "author": "Robertson Daniel, J",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "3 + 177",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology. Instrumental analysis. Appendix",
+      "notes": ""
+    },
+    {
+      "index_number": "40",
+      "heading_above": "",
+      "title": "Instrumental analysis of the Vowel sounds",
+      "language_marker": "",
+      "author": "Natana Sabapathy, S",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "3 + 180",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology. Instrumental analysis. Appendix",
+      "notes": ""
+    },
+    {
+      "index_number": "41",
+      "heading_above": "",
+      "title": "Kanyakumari Catholic Christian Dialect of Tamil",
+      "language_marker": "",
+      "author": "Jean Lawrance",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "218",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology. Morphophonemics. Noun morphology. Verb morphology. Particles and clitics. Bibliography",
+      "notes": ""
+    },
+    {
+      "index_number": "42",
+      "heading_above": "",
+      "title": "Madurai Dialect (A descriptive study)",
+      "language_marker": "",
+      "author": "Namperumal Samy",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "A",
+      "pages": "188",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology. Morphophonemics. Nouns. Verbs. Appellative verbs. Particles. Clitics",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "pdf_page": 206,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "197",
+  "entries": [
+    {
+      "index_number": "1031",
+      "heading_above": "",
+      "title": "Pāratitācaṉ uvamaikaḷ āyvu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "64",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Uvamai vakaikaḷ 3 Uvamai tarum aimpulaṉiṉpam 4 Meyppāṭukaḷum Uvamaikaḷum 5 Pāttirap paṭaippukaḷum uvamaikaḷum 6 Kāṭci viḷakkikaḷ, uvamaikaḷ, 7 Muṭivurai",
+      "notes": "'Uvamaikaḷum' in item 4 is printed with a capital U, and the commas in item 6 are as printed. The macron on 'Pāttirap' in item 5 is faint."
+    },
+    {
+      "index_number": "1032",
+      "heading_above": "",
+      "title": "Pāratiyāriṉ kaṇṇaṉ pāṭṭu",
+      "language_marker": "T",
+      "author": "Ramakrishnan, T",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "59",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Palavakai uṟavukaḷil kaṇṇaṉ kāṭci 3 Kātal uṟavu 4 Ilakkiya nayaṅkaḷ 5 Pāratiyār kaṇṭa putumai 6 Vaiṇavak karuttukkaḷ",
+      "notes": ""
+    },
+    {
+      "index_number": "1033",
+      "heading_above": "",
+      "title": "Pāratiyāriṉ cuya caritai",
+      "language_marker": "T",
+      "author": "Gladius, A.S",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "91",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Varalāṟu 3 Vāḷkkai varalāṟu 4 Taṉvāḻkkai varalāṟukaḷ 5 Cuya caritaic ceytikaḷ 6 Paratiyiṉ kātalkoḷkai 7 Moḻip paṟṟu 8 Piṟamoḻi nāṭṭamiṉmai 9 Pāratiyiṉ pulamai 10 Muṭivurai",
+      "notes": "In item 3 the mark under the l of 'Vāḷkkai' is small and looks like a dot (ḷ), against the usual spelling vāḻkkai; doubtful, as the mark is tiny. In item 4 'Taṉvāḻkkai' has a clear bar (ḻ). 'Paratiyiṉ' in item 6 is printed without a macron on the first a. 'kātal-koḷkai' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "1034",
+      "heading_above": "",
+      "title": "Pāratiyāriṉ kuyil pāṭṭu ilakkiya nayam",
+      "language_marker": "T",
+      "author": "Rajalakshmi, M",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "50",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Pāratiyār kālattuc cūḻnilai 3 Pāratiyiṉ varalāṟu 4 Kuyil pāṭṭiṉ amaippu 5 Kuyil pāṭṭil katai 6 Kuyil pāṭṭil iyaṟkai 7 Kuyil pāṭṭil vētāntam 8 Pāṭṭin naṭaic ciṟappu",
+      "notes": "'Pāṭṭin' in item 8 is printed with a plain final n (no underline), as transcribed."
+    },
+    {
+      "index_number": "1035",
+      "heading_above": "",
+      "title": "Pāratiyāriṉ tēcīyap pātalkaḷ",
+      "language_marker": "T",
+      "author": "Ponnusamy",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "Author printed as 'Ponnusamy,' with no initial. No page count printed. 'tēcīyap' is printed with a long ī and 'pātalkaḷ' with a plain t (no dot), as transcribed."
+    },
+    {
+      "index_number": "1036",
+      "heading_above": "",
+      "title": "Pāratiyāriṉ uvamaikaḷ ōr āyvu",
+      "language_marker": "T",
+      "author": "Annamalai, P",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "63",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Uvamait tiṟaṉ 3 Āṭukku uvamaikaḷ 4 Nīti uvamaikaḷ 5 Uvamaiyum cuvaiyum 6 Uvamai kāṭṭum pārati 7 Muṭivurai",
+      "notes": "Contents list is printed at the top of the next page (printed page 198); merged here."
+    }
+  ]
+}

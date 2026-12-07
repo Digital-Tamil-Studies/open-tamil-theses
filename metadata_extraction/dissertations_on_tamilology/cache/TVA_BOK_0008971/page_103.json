@@ -1,0 +1,77 @@
+{
+  "pdf_page": 103,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "94",
+  "entries": [
+    {
+      "index_number": "486",
+      "heading_above": "",
+      "title": "Nalayira divya prapandam, a Critical study",
+      "language_marker": "",
+      "author": "Varadaraja Ayyangar, S.V",
+      "degree": "MOL",
+      "year": "1948",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "'S.V' is read as the author's initials, not the Sri Venkateswara code; the university code is Ms."
+    },
+    {
+      "index_number": "487",
+      "heading_above": "",
+      "title": "Nammāḻvār paṭalkaḷ tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "Venkatachalam, V",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "K",
+      "pages": "5 + 120",
+      "abstract": "",
+      "table_of_contents": "1 Vaiṇavam 2 Tirunālāyiram 3 Tiruvāymoḻi āciriyar varalāṟu 4 Varuṇaṉai 5 Tiruttalaṅkaḷ 6 Camutayac ceyti 7 Akapporuṭ tuṟaikaḷ 8 Uvamai 9 Yāppu 10 Muṭivurai. Payaṉpaṭṭa nūlkaḷ",
+      "notes": "'paṭalkaḷ' in the title is printed without a macron on the first a."
+    },
+    {
+      "index_number": "488",
+      "heading_above": "",
+      "title": "Paṭṭiṉattār pāṭal tiṟaṉ",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "1 Mukavurai 2 Kavitaik kaḷam 3 Tamiḻ maṇam 4 Pānalam 5 Vāḻkkai aṟam 6 Uṇarcci vaḷam 7 Aruṭperuñcelvam 8 Aṭikaḷār neñcam",
+      "notes": "Several letters in the first contents line are damaged ('Mukavurai', 'kaḷam', 'maṇam'); read from the visible traces."
+    },
+    {
+      "index_number": "489",
+      "heading_above": "",
+      "title": "Pāvai nōṉpu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1969",
+      "university_code": "Mi",
+      "pages": "120",
+      "abstract": "",
+      "table_of_contents": "1 Mukavurai 2 Pāvai nōṉpu 3 Mārkaḻi mātac ciṟappu 4 Āṇṭāl 5 Tiruppāvai piṟanta vitam 6 Tiruppāvai 7 Tiruppāvai oru nātakam 8 Māṇikkavācakar 9 Tiruvempāvai 10 Amaippu 11 Caktiyai viyantatu 12 Oṟṟumai vēṟṟumaikaḷ 13 Muṭivurai",
+      "notes": "Several macrons in this list are faint or broken ('Mārkaḻi mātac', 'Tiruppāvai', 'nātakam'); 'Āṇṭāl' and 'nātakam' appear without under-dots on the final l and the t."
+    },
+    {
+      "index_number": "490",
+      "heading_above": "",
+      "title": "Pāvaip pāṭalkaḷ",
+      "language_marker": "T",
+      "author": "Kasthuri Bai, R",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "K",
+      "pages": "2 + 167 + 4",
+      "abstract": "Published. 1971 Jayakumari Stores, Nagercoil",
+      "table_of_contents": "1 Āṇṭāḷ 2 Māṇikkavācakar 3 Pāvai colviḷakkam 4 Pāvaippātaliṉ tōṟṟamum vaḷarcciyum-Tainīrāṭalum makaḷir nīrāṭalum 5 Piṟa pāvaippāṭalkaḷ: Camaṇat tiruvempāvai. Centamilppāvai 6 Pāvaip paṭalkaḷ tarum nōṉpu muṟaikaḷ 7 Pāvaiyil iṟaipaṟṟiya kataikaḷ 8 Camayak karuttukkaḷ 9 Tattuvak karuttukkaḷ 10 Pāvaiyiṉ ilakkiyattiram 11 Pāvai nōṉpuṭaṉ toṭarpuṭaiya viḻākkaḷ 12 Tiruppāvaiyum tiruvempāvaiyum 13 Pāvaippāṭal iṉṟu 14 Kaṭal kaṭanta pāvaip pāṭalkaḷ 15 Pāvaip pātalkaḷ mūlam 16 Tuṇai nūṟkaḷ",
+      "notes": "The contents list continues at the top of the next page (9 onward), followed there by the publication note; merged here, publication note in abstract. Diacritics vary in print between 'pāṭal', 'pātal' and 'paṭal'; copied as read, and several broken macrons and letters on the last lines of the page ('Pāvaippātaliṉ', 'Camayak') are doubtful."
+    }
+  ]
+}

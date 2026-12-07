@@ -1,0 +1,49 @@
+{
+  "pdf_page": 29,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "20",
+  "entries": [
+    {
+      "index_number": "100",
+      "heading_above": "",
+      "title": "Tamil Prosody through the Ages",
+      "language_marker": "",
+      "author": "Annie Mrithulakumari Thomas",
+      "degree": "PhD",
+      "year": "1975",
+      "university_code": "K",
+      "pages": "5 + 586 + 70 + 12 + 40 (Charts)",
+      "abstract": "",
+      "table_of_contents": "1 Prosody an explanation 2 Tamil prosody an introduction 3 Prosodical elements 4 Tamil metres 5 Subvarieties of metres 6 Literary composition 7 New metres 8 Metres in Tamil literature, a historical development 9 Prosody and melody 10 Form and content 11 Recent developments in verse forms 12 Tamil and Malayalam metres 13 Conclusion. Appendix : Prosodical terms. Charts. Bibliography",
+      "notes": "The page count is printed on a separate line below the author line. The lines at the top of this page (contents and publication note) continue entry 99 from the previous page and are recorded there."
+    },
+    {
+      "index_number": "101",
+      "heading_above": "",
+      "title": "Taṟkālat tamiḻiṟ puṇarccivitikaḷ",
+      "language_marker": "T",
+      "author": "Aracamuttu, C",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "K",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai 1 Puṇarcci 2 Uyir muṉ uyir 3 Uyirīṟṟup puṇarcci 4 Kuṟṟukarap puṇarcci 5 Eṇṇup peyar 6 Meyyīṟṟup puṇarcci 7 Muṭivurai. Karuvi nūṟ paṭṭiyal",
+      "notes": "In the title the mark under the l of tamiḻiṟ is small (ḻ or ḷ) and the final ḷ of puṇarccivitikaḷ is faint."
+    },
+    {
+      "index_number": "102",
+      "heading_above": "",
+      "title": "The Concept and structure of poetry in Tolkāppiyam",
+      "language_marker": "",
+      "author": "Sankara narayanan, A",
+      "degree": "MLitt",
+      "year": "1962",
+      "university_code": "Ms",
+      "pages": "2 + 284 + 3 + 1",
+      "abstract": "",
+      "table_of_contents": "Preface Part I Introduction. Iṟaiyaṉār kaḷaviyal and paṉampāraṉār on Tolkāppiyam. The age of Tolkāppiyar. The philosophy of Tolkāppiyam. The concepts of aintiṇai. Pulaneṟi vaḻakkam. Love poetry. Pālai poetry. Sentiments or emotion. The rhetoric or figure of speech. On poetic diction Part II The structure of traditional verses. Poetry of unlimited length or dimension. The dramatic structure of poetry. The rhythmical structure of poetry. Conclusion. Transliteration. Bibliography",
+      "notes": "Entry continues at the top of the next page (from \"structure of poetry. The rhythmical ...\"). \"Part I\" and \"Part II\" are printed in italics. In \"paṉampāraṉār\" the first ā is broken (only its macron is printed); \"Senti / ments\" is split across lines without a hyphen and joined here. Marks under l in kaḷaviyal and vaḻakkam are small."
+    }
+  ]
+}

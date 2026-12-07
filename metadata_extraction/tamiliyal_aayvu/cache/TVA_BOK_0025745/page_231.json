@@ -1,0 +1,104 @@
+{
+  "pdf_page": 231,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "223",
+  "running_head": "அச்சேறிய ஆய்வுகள்",
+  "entries": [
+    {
+      "index_number": "95",
+      "heading_above": "",
+      "author": "சுதாகர், ம.வி.",
+      "title": "மெரீனாவின் நாடகங்கள் ஆய்வுரை",
+      "university_code": "",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "பூரம் பப்ளிகேஷன்ஸ், சென்னை-34, 1981, பக். 99",
+      "notes": "Under the degree line 'எம்.பில்.' (M.Phil.). 'பூரம்' / 'பப்ளிகேஷன்ஸ்' split across lines."
+    },
+    {
+      "index_number": "96",
+      "heading_above": "",
+      "author": "நிர்மலா மோகன்",
+      "title": "குறவஞ்சி",
+      "university_code": "",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "முத்துப் பதிப்பகம், மதுரை, 1977",
+      "notes": "Under the degree line 'எம்.பில்.'. Printed: 'நிர்மலா மோகன், முத்துச்சண்முகன், குறவஞ்சி, முத்துப் பதிப்பகம்,மதுரை, 1977.' A second name 'முத்துச்சண்முகன்' stands between the author and the title; taken as a co-author of the book and left out of author and title (it could instead be part of the title, 'முத்துச்சண்முகன் குறவஞ்சி'). Compare entry 53 (same author, 'குறவஞ்சி இலக்கியம்', Ph.D. section)."
+    },
+    {
+      "index_number": "97",
+      "heading_above": "",
+      "author": "பழனிசாமி, கருவை",
+      "title": "கா. சு. பிள்ளையின் ஆராய்ச்சித் திறன்",
+      "university_code": "",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "முத்துப் பதிப்பகம், மதுரை-19, 1981, பக். 219",
+      "notes": "Under the degree line 'எம்.பில்.'. 'கருவை' (a place-name prefix) stands where the initials go, printed 'கருவை ,' without a dot; copied."
+    },
+    {
+      "index_number": "98",
+      "heading_above": "",
+      "author": "புஷ்பா, பி.",
+      "title": "தமிழில் கீர்த்தனை நாடகங்கள்",
+      "university_code": "",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "முத்துப் பதிப்பகம், மதுரை-19, 1980, பக்.164",
+      "notes": "Under the degree line 'எம்.பில்.'."
+    },
+    {
+      "index_number": "99",
+      "heading_above": "",
+      "author": "மணிமாறன், பா.அ.ம.",
+      "title": "இந்திரா பார்த்தசாரதி-ஒரு மதிப்பீடு",
+      "university_code": "",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "விஜய் பப்ளிகேஷன்ஸ், மதுரை-1, 1979, பக். 100",
+      "notes": "Under the degree line 'எம்.பில்.'."
+    },
+    {
+      "index_number": "100",
+      "heading_above": "",
+      "author": "மல்லிகா, ப.",
+      "title": "இலக்கண மரபில் இடைச்சொற்கள்",
+      "university_code": "",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "பாஸ்கரன் வெளியீடு, காயல்மன்னம், பாலக்காடு, 1981, பக். 139",
+      "notes": "Under the degree line 'எம்.பில்.'. 'ண' in 'இலக்கண' is damaged; read from context."
+    },
+    {
+      "index_number": "101",
+      "heading_above": "",
+      "author": "ருக்மணி, சி.",
+      "title": "பேயோட்டும் உடுக்கடிப் பாடல்கள்",
+      "university_code": "",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "சமநீதா பதிப்பகம், க. புதுப்பட்டி, மதுரை மாவட்டம், 1988. பக். 188",
+      "notes": "Under the degree line 'எம்.பில்.'. Full stop after 1988 as printed."
+    },
+    {
+      "index_number": "102",
+      "heading_above": "",
+      "author": "வேலுசாமி, நா.",
+      "title": "கரக ஆட்டக்கலை",
+      "university_code": "",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "தேன்மொழி நூலகம், 27, வீரபத்திரபிள்ளை குடியிருப்பு, வில்லாபுரம், மதுரை-625012, 1986, பக். 209",
+      "notes": "Under the degree line 'எம்.பில்.'. Last entry of Appendix I. Mark after 'நூலகம்' looks like a semicolon; written as a comma. 'மதுரை-' / '625012' joined across the line break."
+    }
+  ]
+}

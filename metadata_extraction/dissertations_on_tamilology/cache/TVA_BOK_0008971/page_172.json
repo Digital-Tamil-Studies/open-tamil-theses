@@ -1,0 +1,77 @@
+{
+  "pdf_page": 172,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "163",
+  "entries": [
+    {
+      "index_number": "851",
+      "heading_above": "",
+      "title": "Pēyāḻvār's Mūṉṟām tiruvantāti",
+      "language_marker": "",
+      "author": "Narayanan, K",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "97+52",
+      "abstract": "",
+      "table_of_contents": "Introduction. The author. Religious aspect. Literary aspect. Social aspect. Linguistic aspect. Bibliography. Index",
+      "notes": "The mark under l in 'Pēyāḻvār's' is merged into the foot of the bold l; it looks flat (bar) rather than round, so read as ḻ, but it is not clearly separable."
+    },
+    {
+      "index_number": "852",
+      "heading_above": "",
+      "title": "Poṉvaṇṇat tantāti",
+      "language_marker": "",
+      "author": "Muthu, V",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "73+37",
+      "abstract": "",
+      "table_of_contents": "Introduction. Antāti literature. The author. The hero of the poem. The literary merits. Puranams and principles. Prosody. Conclusion. Appendix",
+      "notes": "No language letter printed after the title. 'princi-ples' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "853",
+      "heading_above": "",
+      "title": "Pulavan viṭu tūtu",
+      "language_marker": "T",
+      "author": "Manickam, V. A",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "84+41",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Tūtu ilakkiya varalāṟum ilakkaṇamum Āciriyar varalāṟum kālamum. Poruṭ pākupāṭu. Āciriyar pulamai. Celvariṉ paṇpum ciṟappum. Ilakkiya nayam. Purāṇa itikāca varalāṟṟuk kuṟippukkaḷ. Aṇi nalaṉkaḷ. Yāppamaiti. Oppumai ārāycci. Muṭivurai. Piṉṉiṇaippu",
+      "notes": "'Pulavan' in the title is printed with plain n. No full stop is printed after 'ilakkaṇamum'."
+    },
+    {
+      "index_number": "854",
+      "heading_above": "",
+      "title": "Rāmanuja Nūṟṟantāti",
+      "language_marker": "",
+      "author": "Hemalatha, S",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "Introduction. Author. Hero of the poem. References. Parallels. Customs and manners. Similes and metaphors. Prosody. Literary beauties. Bibliography",
+      "notes": "No language letter printed after the title."
+    },
+    {
+      "index_number": "855",
+      "heading_above": "",
+      "title": "Sankaralinga ula",
+      "language_marker": "",
+      "author": "Sivasubramanian N",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "A",
+      "pages": "130",
+      "abstract": "",
+      "table_of_contents": "Introduction. Author. Substance. Customs and manners. References. Similar passages. Similes. Prosody. Literary beauty. Conclusion. Word index. Subject index",
+      "notes": "No comma printed between the author's name and initial. 'ula' is printed without diacritics."
+    }
+  ]
+}

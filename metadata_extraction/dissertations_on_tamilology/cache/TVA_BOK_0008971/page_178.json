@@ -1,0 +1,77 @@
+{
+  "pdf_page": 178,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "169",
+  "entries": [
+    {
+      "index_number": "877",
+      "heading_above": "",
+      "title": "Tiruk kaṭaiyūr ulā",
+      "language_marker": "",
+      "author": "Ramasubhu, N",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "A",
+      "pages": "149",
+      "abstract": "",
+      "table_of_contents": "Introduction. Ulā literature. The author. The substance. Hints on Tirukkataivūr. References—Historical, puranic, mythological, literary. Similes and metaphors. Prosody. Parallels, internal and external. Literary beauties. Conclusion. Subject index. Bibliography",
+      "notes": "No language letter is printed. 'Con-clusion' is hyphenated across a line break and joined. 'Tirukkataivūr' in the contents is printed with plain t (the title has ṭ), as transcribed."
+    },
+    {
+      "index_number": "878",
+      "heading_above": "",
+      "title": "Tiruk kuṟṟālak kuṟavañci",
+      "language_marker": "",
+      "author": "Saroja",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No language letter and no page count are printed."
+    },
+    {
+      "index_number": "879",
+      "heading_above": "",
+      "title": "Tiruk kuṟṟālak kuṟavañci",
+      "language_marker": "T",
+      "author": "David Baskara das, J",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "Mi",
+      "pages": "65",
+      "abstract": "",
+      "table_of_contents": "1 Tōṟṟuvāy 2 Kuṟavañci tōṟṟam 3 Kuṟṟālak kuṟa vañci oru nāṭakam 4 Camayum 5 Yāppum kōppum 6 Ilakkiyap pāṇku 7 Niṟaivu",
+      "notes": "'kuṟa' ends a line without a hyphen and 'vañci' starts the next, kept as two words. 'Camayum' and 'pāṇku' are as printed."
+    },
+    {
+      "index_number": "880",
+      "heading_above": "",
+      "title": "Tiruk kuṟṟālak kuṟavañci",
+      "language_marker": "T",
+      "author": "Vijayambal, N",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "63",
+      "abstract": "",
+      "table_of_contents": "1 Nuḻaivāyil 2 Kuṟavañci varalāṟu 3 Kālam tanta kavitai marapu 4 Kuṟavañci marapu (ilakkaṇam) 5 Nāṭakak kuṟavañci 6 Kuṟṟālak kuṟavañciyum mīṉāṭciyammai kuṟamum 7 Kuṟṟālak kuṟavañci kāṭṭum kuṟiñci 8 Ilakkiya mākum īṉimaikaḷ 9 Malai vāḻ makkaḷiṉ vaḻi 10 Kuṟavañci kātal 11 Kālak kaṇṇāṭi 12 Kaṭai vāyil",
+      "notes": "No year printed. 'mīṉāṭci-yammai' is hyphenated across a line break and joined. 'īṉimaikaḷ' is printed with a long ī (macron clearly visible), as transcribed. 'vāḻ' ends a line and 'makkaḷiṉ' starts the next, kept as two words. Marks under l in 'Nuḻaivāyil', 'vāḻ' and 'vaḻi' are short bars (ḻ); in 'makkaḷiṉ' and 'īṉimaikaḷ' they are dots."
+    },
+    {
+      "index_number": "881",
+      "heading_above": "",
+      "title": "Tiruk kuṟṟālak kuṟavañci oru tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Kavirāyariṉ kālam 3 Tōṟṟamum vaḷarcciyum 4 Ceyyuḷ nalam pārāṭṭal 5 Varalāṟṟuc ceytikaḷ 6 Camayam 7 Paḻakka vaḻakkaṅkaḷum nampikkaikaḷum 8 Moḻinaṭai 9 Nāṭakap pōkku 10 Muṭivurai",
+      "notes": "Entry runs over to the top of the next page (printed page 170); contents from 'ceytikaḷ' onwards are merged here. No author printed. The l in 'Moḻinaṭai' is broken; its under-mark looks like a short bar, read as ḻ. Marks under l in 'Paḻakka' and 'vaḻakkaṅkaḷum' (first l) are bars (ḻ)."
+    }
+  ]
+}

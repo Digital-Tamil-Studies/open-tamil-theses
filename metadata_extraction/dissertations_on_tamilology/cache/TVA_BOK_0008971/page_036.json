@@ -1,0 +1,91 @@
+{
+  "pdf_page": 36,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "27",
+  "entries": [
+    {
+      "index_number": "131",
+      "heading_above": "",
+      "title": "Descriptive grammar of Muttoḷḷāyiram",
+      "language_marker": "",
+      "author": "Krishnaswamy, V.K",
+      "degree": "MA",
+      "year": "1966",
+      "university_code": "K",
+      "pages": "10 + viii + 121 + 77",
+      "abstract": "",
+      "table_of_contents": "Introduction 1 Phonemics 2 Internal sandhi 3 Morphemics 4 Appellative verbs 5 Nouns 6 Clitics. Bibliography. Index",
+      "notes": ""
+    },
+    {
+      "index_number": "132",
+      "heading_above": "",
+      "title": "Descriptive Grammar of Nītineṟiviḷakkam",
+      "language_marker": "",
+      "author": "Arunachalam, K.P",
+      "degree": "MA",
+      "year": "1967",
+      "university_code": "K",
+      "pages": "18 + 236 + + 81",
+      "abstract": "",
+      "table_of_contents": "Bibliography, etc. Introduction. Phonemics. Morphemics. Syntax. Index",
+      "notes": "Page count is printed '18+236++81' with a doubled plus sign (a number may have dropped out). Third digit of the year 1967 is faint."
+    },
+    {
+      "index_number": "133",
+      "heading_above": "",
+      "title": "Descriptive Grammar of Perumkatai",
+      "language_marker": "",
+      "author": "Ilavarasu, R",
+      "degree": "PhD",
+      "year": "1974",
+      "university_code": "K",
+      "pages": "7 + 6 + 381 + 6 + 1031 + ix + viii",
+      "abstract": "",
+      "table_of_contents": "Introduction 1 Story 2 Structure 3 Author 4 Editions 5 Title 6 Source 7 Date of composition 8 special features 9 Parallalism 10 List of notable words II Phonemics III Sandhi IV Morphemics V Introduction to the index VI Index VII Appendix VIII Bibliography",
+      "notes": "In the page count the group read as '1031' has a very faint, raised last stroke; it may be '103' followed by a stray mark. 'Parallalism' is as printed."
+    },
+    {
+      "index_number": "134",
+      "heading_above": "",
+      "title": "Grammar of Naṟṟiṇai with text translation and Index",
+      "language_marker": "",
+      "author": "Kamatchi, A",
+      "degree": "PhD",
+      "year": "1964",
+      "university_code": "K",
+      "pages": "xi + 201 + 800 + 493",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology. Morphology. Syntax (Transformational approach). Index",
+      "notes": ""
+    },
+    {
+      "index_number": "135",
+      "heading_above": "",
+      "title": "Grammatical notes on Sangam literature",
+      "language_marker": "",
+      "author": "Elayaperumal, M",
+      "degree": "PhD",
+      "year": "1976",
+      "university_code": "K",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "136",
+      "heading_above": "",
+      "title": "Grammatical study of Pattuppāṭṭu with index, text and translation",
+      "language_marker": "",
+      "author": "Sundaram, Rm",
+      "degree": "PhD",
+      "year": "1964",
+      "university_code": "K",
+      "pages": "189 + 764",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology. Morphology. Syntax (glossematic approach)",
+      "notes": ""
+    }
+  ]
+}

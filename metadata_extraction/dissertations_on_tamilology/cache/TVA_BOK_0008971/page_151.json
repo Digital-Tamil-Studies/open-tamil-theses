@@ -1,0 +1,77 @@
+{
+  "pdf_page": 151,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "142",
+  "entries": [
+    {
+      "index_number": "739",
+      "heading_above": "",
+      "title": "Structural study of the legends of Periyapurāṇam",
+      "language_marker": "T",
+      "author": "Sankari, A",
+      "degree": "M Phil",
+      "year": "1976",
+      "university_code": "K",
+      "pages": "330",
+      "abstract": "",
+      "table_of_contents": "1 Amaippiyal muṟai āyvu viḷakkam 2 Periyapurāṇak kataikaḷiṉ amaippiyal muṟai āyvu 3 Veṟum kataikaḷiṉ amaippu muṟai 4 Taṉivakaik kataikaḷiṉ amaippu muṟai 5 Kalappuk kataikaḷiṉ amaippu muṟai 6 Mikaik kalappuk kataikaḷiṉ amaippu muṟai. Nūlaṭaivu Part II An annotated Bibliography of Periyapurāṇam",
+      "notes": "Degree is printed with a space, 'M Phil'. 'Part II' is printed in italics."
+    },
+    {
+      "index_number": "740",
+      "heading_above": "",
+      "title": "Studies in Manimekalai",
+      "language_marker": "",
+      "author": "Baluchami, N",
+      "degree": "MLitt",
+      "year": "1960",
+      "university_code": "Ms",
+      "pages": "5+271+5",
+      "abstract": "",
+      "table_of_contents": "Preface 1 The Buddha and his religion 2 Tamilakam before and after the advent of Buddhism 3 Religion and philosophy in the Manimekalai 4 Civilization and culture as reflected in the Manimekalai 5 The socio historical aspects of the Manimekalai 6 Epic qualities in the manimekalai 7 Episodes in the Manimekalai 8 Treatment of Nature in Manimekalai 9 The author and his age. Books consulted",
+      "notes": "'mani-mekalai' in item 6 is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "741",
+      "heading_above": "",
+      "title": "Studies in Silappathikaram",
+      "language_marker": "",
+      "author": "Shanmugam pillai, M",
+      "degree": "MLitt",
+      "year": "1954",
+      "university_code": "A",
+      "pages": "201",
+      "abstract": "",
+      "table_of_contents": "Preface 1 The story 2 Kaṇṇaki 3 Kōvalaṉ 4 Mādhavi 5 Kavunti adigal 6 Life of Ancient Tamilnad",
+      "notes": ""
+    },
+    {
+      "index_number": "742",
+      "heading_above": "",
+      "title": "Tamiḻ maṟavaṉ",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "52",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Ceṅkuṭṭuvaṉiṉ kālam 3 Cilampu kāṭṭum cēraṉ 4 Māṇpuṟu maṉṉaṉ 5 Maṟappōr maṉṉaṉ 6 Illaṟa vāḻkkai 7 Camayap potumai 8 Aruḷ maṟavaṉ 9 Iṉaṅkātta tamiḻ maṟavaṉ 10 Muṭippurai",
+      "notes": "No author or year printed. A faint mark after '2' (like a full stop) and a speck before 'Māṇpuṟu' are taken as print noise."
+    },
+    {
+      "index_number": "743",
+      "heading_above": "",
+      "title": "Tēmpāvaṇi oru tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "58",
+      "abstract": "",
+      "table_of_contents": "1 Tōṟṟuvāy 2 Āciriyarum aruntamiḻk kāppiyamum 3 Nūl amaippum nuvalum poruḷum 4 Kāppiya naṭaiyiṉ māṇpu 5 Tēmpāvaṇiyil miḷirum aṇikaḷ 6 Coṟporuḷāṭciyiṉ māṭci 7 Piṟanūl perumaṇam 8 Tēmpāvaṇi oru puṉai katai 9 Kāppiya uṟuppiṉarkaḷ 10 Tēmpāvaṇi peruṅ kāppiyamā?",
+      "notes": "Contents list continues at the top of the next page (printed page 143); merged here. No author or year printed. 'Coṟporuḷā-ṭciyiṉ' is hyphenated across a line break and joined. Item 8 is printed 'Tēmpāvaṇi-' at the end of the line followed by 'oru' on the next page; since these are two separate words it is given as 'Tēmpāvaṇi oru'. The ṇ in 'aṇikaḷ' is broken in the print. 'māṭci' is as printed."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "pdf_page": 76,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "67",
+  "entries": [
+    {
+      "index_number": "347",
+      "heading_above": "",
+      "title": "Kuṟuntokaiyil kuṟiñci",
+      "language_marker": "",
+      "author": "Paramasivan",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "C",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No language letter is printed after the title."
+    },
+    {
+      "index_number": "348",
+      "heading_above": "",
+      "title": "Kuṟuntokaiyil tōḻi",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "86",
+      "abstract": "",
+      "table_of_contents": "1 Tōṟṟuvāy 2 Akattiṇaiyiyal 3 Aka vāḻvil tōḻi 4 Kuṟuntokaiyil tōḻi 5 Tōḻi kūṟṟukkaḷ uṇarttum piṟa ceytikaḷ 6 Iṟuvāy",
+      "notes": ""
+    },
+    {
+      "index_number": "349",
+      "heading_above": "",
+      "title": "Kuṟuntokaiyil uvamai",
+      "language_marker": "T",
+      "author": "Lakshmi, A",
+      "degree": "MA",
+      "year": "",
+      "university_code": "Mi",
+      "pages": "50",
+      "abstract": "",
+      "table_of_contents": "1 Tōṟṟuvāy 2 Uvamaviyal vaḻivanta uvamaikaḷ 3 Amaippum ciṟappum 4 Uvamai tarum uyariya kaṟpaṉai 5 Aintiṇai uvamaikaḷ 6 Uḷḷuṟai uvamam, iṟaicci 7 Varalāṟṟuc ceytikaḷ uvamaiyākum tiṟaṉ 8 Uvamait toṭar kaḷāl peyar peṟṟōr 9 Muṭivurai",
+      "notes": "'toṭar kaḷāl' is printed with a space inside the word."
+    },
+    {
+      "index_number": "350",
+      "heading_above": "",
+      "title": "Literary conventions in Cangam poetry",
+      "language_marker": "",
+      "author": "Periyakaruppan, R.M",
+      "degree": "PhD",
+      "year": "1968",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "351",
+      "heading_above": "",
+      "title": "Malaipaṭukaṭām",
+      "language_marker": "",
+      "author": "Ramalingam, R",
+      "degree": "MA",
+      "year": "1967",
+      "university_code": "A",
+      "pages": "240",
+      "abstract": "",
+      "table_of_contents": "Introduction. The substance of the idyll. The title. The author. The hero. Tamil civilization as reflected in the idyll. Simile. The treatment of nature. Prosody. The literary merits of the idyll. References. Textual criticism. Same occurrences. Contribution of Tamil literature. Conclusion. Appendix: Subject index, List of similes, List of sound, The route described by the benefited dancer",
+      "notes": ""
+    },
+    {
+      "index_number": "352",
+      "heading_above": "",
+      "title": "Malaipaṭu kaṭām",
+      "language_marker": "T",
+      "author": "Ramasamy, A",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "52",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Āciriyar varalāṟu 3 Āṟṟuppaṭai ilakkaṇamum malai paṭukaṭām amaippum 4 Malai vaḻiyum nila vaḷamum 5 Maṉitaṉatu ciṟappum cīrmaiyum 6 Nākarikak kuṟippukaḷ 7 Ilakkiya nayam",
+      "notes": "The final letter of 'kuṟippukaḷ' in item 6 is damaged."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "pdf_page": 224,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "216",
+  "running_head": "தமிழியல் ஆய்வு",
+  "entries": [
+    {
+      "index_number": "2133",
+      "heading_above": "",
+      "author": "இராமகிருட்டிணன், ஆ.",
+      "title": "அகத்திணைமாந்தர் - ஓர் ஆய்வு",
+      "university_code": "ம.கா.ப.",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "Second digit of the entry number is smudged; read 2133. Under the 'டி. லிட்.' (D.Litt.) degree line printed on PDF 223, though the abbreviation here is ம.கா.ப."
+    },
+    {
+      "index_number": "2134",
+      "heading_above": "",
+      "author": "இராமநாதன், ஆறு.",
+      "title": "நாட்டுப்புற மக்களின் வாழ்க்கையில் சிறு தெய்வங்கள்",
+      "university_code": "த.ப.",
+      "year": "",
+      "supervisor": "தேக்கமலை, சி செ.",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "Abbreviation printed 'த ப ,'; written in standard form. Supervisor's initials printed 'சி செ.' (dot dropped); copied as printed. Printed under the centred degree line 'டி. லிட்.' (D.Litt.) on PDF 223, not 'பிஎச்.டி.'."
+    },
+    {
+      "index_number": "2135",
+      "heading_above": "",
+      "author": "ஈசுவரபிள்ளை, தா.",
+      "title": "தமிழிலக்கியத்தில் அடிமை நிலை - கி.பி. எட்டாம் நூற்றாண்டுவரை",
+      "university_code": "த.ப.",
+      "year": "",
+      "supervisor": "சாரங்கபாணி, இரா., தேக்கமலை, சி செ.",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "Separator after 'நிலை' printed as a raised dot, written ' - '. 'அடிமை' and the first letter of 'எட்டாம்' are damaged in print. Abbreviation printed 'த ப.,'; written in standard form. Second supervisor's initials printed 'சி செ.,' (dot dropped); copied as printed. Printed under the centred degree line 'டி. லிட்.' (D.Litt.) on PDF 223, not 'பிஎச்.டி.'."
+    },
+    {
+      "index_number": "2136",
+      "heading_above": "",
+      "author": "கார்த்திகேயன், ஆ.",
+      "title": "தமிழில் சொல்லாக்கம்",
+      "university_code": "த.ப.",
+      "year": "",
+      "supervisor": "இராசாராம், சு.",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "Printed under the centred degree line 'டி. லிட்.' (D.Litt.) on PDF 223, not 'பிஎச்.டி.'."
+    },
+    {
+      "index_number": "2137",
+      "heading_above": "",
+      "author": "சித்திரபுத்திரபிள்ளை, எச்.",
+      "title": "சங்க இலக்கியத்தில் பலபொருள் சொற்கள்",
+      "university_code": "த.ப.",
+      "year": "",
+      "supervisor": "வீராசாமி, தா.வே.",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "Printed under the centred degree line 'டி. லிட்.' (D.Litt.) on PDF 223, not 'பிஎச்.டி.'."
+    },
+    {
+      "index_number": "2138",
+      "heading_above": "",
+      "author": "மருததுரை, அரு",
+      "title": "மூவர் தேவாரத்தில் சிவபெருமான்",
+      "university_code": "த.ப.",
+      "year": "",
+      "supervisor": "சண்முகம்பிள்ளை, மு., சாரங்கபாணி, இரா.",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "Third digit of the entry number is overprinted; read 2138. Final dot of the researcher's initials missing. Abbreviation printed 'த ப.,'; written in standard form. Supervisors printed run together as 'சண்முகம்பிள்ளை, முசாரங்கபாணி, இரா.'; separated as 'மு., சாரங்கபாணி'. Last entry of the list; only a short centred rule follows. Printed under the centred degree line 'டி. லிட்.' (D.Litt.) on PDF 223, not 'பிஎச்.டி.'."
+    }
+  ]
+}

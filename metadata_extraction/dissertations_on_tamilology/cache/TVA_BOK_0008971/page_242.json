@@ -1,0 +1,63 @@
+{
+  "pdf_page": 242,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "233",
+  "entries": [
+    {
+      "index_number": "1216",
+      "heading_above": "",
+      "title": "Viṉāyakar vaḻipāṭu",
+      "language_marker": "T",
+      "author": "Jaya, P",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "K",
+      "pages": "3 + iii + 207",
+      "abstract": "",
+      "table_of_contents": "Tōṟṟuvāy 1 Vaḻipāṭu 2 Viṉāyakar 3 Viṉāyakar vaḷipāṭu, tōṟṟam 4 Viṉāyakarukkum ēṉaiya kaṭāvuḷarukkumuḷḷa uṟavu muṟai 5 Viṉāyakar vakaikaḷ 6 Viṉāyakar tattuvam 7 Viṉāyakar vaḻipāṭu: Intiyā, Veḷināṭu 8 Tamiḻakattil viṉāyakar kōyilkaḷ 9 Viṉāyakar vaṇakkap pāṭalkaḷ 10 Viṉāyakar paṟṟiya nūḷkaḷ. Tokkuppurai. payaṉpaṭṭa nūlkaḷ",
+      "notes": "Published. 1972 Jayakumari Stores, Nagercoil. Marks under l at 6-8x zoom: title 'vaḻipāṭu' and contents items 1 and 7 'vaḻipāṭu' show a short bar (ḻ); in item 3 'vaḷipāṭu' the mark is a round dot (ḷ), against the usual spelling, kept as printed. In 'nūḷkaḷ' (item 10) the first l has a dot (ḷ), against the usual spelling 'nūl', kept as printed. The mark in 'Tamiḻakattil' is small and faint, read as a bar (ḻ) with some doubt. 'kaṭāvuḷarukkumuḷḷa' (with ā) and 'Tokkuppurai' (plain p, no diacritics) are as printed."
+    },
+    {
+      "index_number": "1217",
+      "heading_above": "",
+      "title": "Virasaiva philosophy",
+      "language_marker": "",
+      "author": "Hunashal, S.M",
+      "degree": "PhD",
+      "year": "1955",
+      "university_code": "L",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "Serial number is printed with a space, '1 217'. No page count printed."
+    },
+    {
+      "index_number": "1218",
+      "heading_above": "SUPPLEMENT",
+      "title": "A Comparative study of Tamil dialects",
+      "language_marker": "",
+      "author": "Govidarajan, S",
+      "degree": "MA",
+      "year": "1976",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "First entry of the SUPPLEMENT section (centred heading). Numbering continues from the main list (1217 -> 1218); the supplement entries restart alphabetically by title ('A Comparative ...'). No page count printed. Author 'Govidarajan' is as printed; a stray dot below the G is ignored."
+    },
+    {
+      "index_number": "1219",
+      "heading_above": "",
+      "title": "A Comparative study of two Tamil dialects of Kanyakumari district (Christian nadar and Christian vellala dialect)",
+      "language_marker": "",
+      "author": "Subramania Pillai, P",
+      "degree": "MA",
+      "year": "1976",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "In the SUPPLEMENT section. No page count printed."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "pdf_page": 50,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "41",
+  "entries": [
+    {
+      "index_number": "218",
+      "heading_above": "PROBLEM",
+      "title": "A Statistical approach to a few linguistic problems in Tamil",
+      "language_marker": "",
+      "author": "Ayyasami, M",
+      "degree": "MA",
+      "year": "1966",
+      "university_code": "A",
+      "pages": "88",
+      "abstract": "",
+      "table_of_contents": "Part I Statistical linguistics 1 Introduction 2 Method of sampling 3 Stylo statistics Part II Glottochronology 1 Introduction 2 Summary of the theory and the application 3 Conclusion",
+      "notes": "The printed page number is not legible at the top of this page in the scan (only bleed-through shows there); 41 is taken from the page sequence."
+    },
+    {
+      "index_number": "219",
+      "heading_above": "REVIEW",
+      "title": "A Critical review of moḻi iyal",
+      "language_marker": "",
+      "author": "Thirumalai, M.S",
+      "degree": "MA",
+      "year": "1963",
+      "university_code": "A",
+      "pages": "74",
+      "abstract": "",
+      "table_of_contents": "1 Phonology 2 Morphology: Tamil noun, Tamil verb 3 Syntax 4 Semantics 5 Dialects 6 Loan words 7 Technical terms. Appendix. Bibliography",
+      "notes": ""
+    },
+    {
+      "index_number": "220",
+      "heading_above": "",
+      "title": "A Critical review of moḻinūl",
+      "language_marker": "",
+      "author": "Murugaiyan, K",
+      "degree": "MA",
+      "year": "1962",
+      "university_code": "A",
+      "pages": "57",
+      "abstract": "",
+      "table_of_contents": "1 Summary 2 Vowels 3 Consonants 4 Duration or quantity 5 Stress and intonation 6 Distribution of phonemes 7 Colliṉ tiripu 8 Roots 9 Nouns 10 Cases. Bibliography",
+      "notes": "In the author line 'Murugaiyan, K MA 1962 A 57' the K is the author's initial; the university code is A."
+    },
+    {
+      "index_number": "221",
+      "heading_above": "",
+      "title": "A Critical review of mutal tāymoḻi",
+      "language_marker": "",
+      "author": "Srinivasa varma, G",
+      "degree": "MA",
+      "year": "1962",
+      "university_code": "A",
+      "pages": "65",
+      "abstract": "",
+      "table_of_contents": "1 Introduction 2 Author's introductory remarks 3 Kuṟippolik kāṇṭam 4 Deietic sounds 5 Etymology of certain words 6 Ideas developed from demonstratives. Bibliography",
+      "notes": "'Deietic' is printed so (apparent misprint for Deictic). The macron in 'kāṇṭam' is damaged in print."
+    },
+    {
+      "index_number": "222",
+      "heading_above": "",
+      "title": "A Critical review of Tamil language",
+      "language_marker": "",
+      "author": "Sakthivel, S",
+      "degree": "MA",
+      "year": "1963",
+      "university_code": "A",
+      "pages": "75",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonetics. Semantemes and morphemes. Semantics. Syntax. Bibliography",
+      "notes": "The contents list is printed at the top of the next page."
+    }
+  ]
+}

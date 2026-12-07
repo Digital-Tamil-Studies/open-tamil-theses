@@ -1,0 +1,91 @@
+{
+  "pdf_page": 39,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "30",
+  "entries": [
+    {
+      "index_number": "151",
+      "heading_above": "",
+      "title": "Language of Kapila tēva nāyaṉār’s works",
+      "language_marker": "",
+      "author": "Samikkannu, B",
+      "degree": "MA",
+      "year": "1966",
+      "university_code": "A",
+      "pages": "381",
+      "abstract": "",
+      "table_of_contents": "Introduction. Transliteration table. Phonology. Morphology. Verbs. Subject index. Introduction to the index verborum. Abbreviations. Index verborum. Pāṭapētam",
+      "notes": ""
+    },
+    {
+      "index_number": "152",
+      "heading_above": "",
+      "title": "Language of Kāraikkāl ammaiyar’s Works (Based on their index verborum)",
+      "language_marker": "",
+      "author": "Parimala, S",
+      "degree": "MA",
+      "year": "1966",
+      "university_code": "A",
+      "pages": "426",
+      "abstract": "",
+      "table_of_contents": "Introduction. Phonology. Morphology. Verbs. Subject index. Dictionary. Pāṭapētam",
+      "notes": ""
+    },
+    {
+      "index_number": "153",
+      "heading_above": "",
+      "title": "Language of Kuṟṟālak kuṟavañci",
+      "language_marker": "",
+      "author": "Natesan",
+      "degree": "MA",
+      "year": "1965",
+      "university_code": "A",
+      "pages": "368",
+      "abstract": "",
+      "table_of_contents": "Subject index. Phonology. Contrasting pairs. Distribution of phonemes. Tamilisation of foreign words. Morphology: Nouns. Verbs. Index",
+      "notes": ""
+    },
+    {
+      "index_number": "154",
+      "heading_above": "",
+      "title": "Language of Mukkūṭaṟ paḷḷu",
+      "language_marker": "",
+      "author": "Malliga",
+      "degree": "MA",
+      "year": "1965",
+      "university_code": "A",
+      "pages": "355",
+      "abstract": "",
+      "table_of_contents": "Introduction. Schemes of transliteration. Subject Index. Phonology. Morphology: Nouns. Verbs. Dictionary of words",
+      "notes": ""
+    },
+    {
+      "index_number": "155",
+      "heading_above": "",
+      "title": "Language of Nāṉmaṇik kaṭikai",
+      "language_marker": "",
+      "author": "Srinivasan",
+      "degree": "MA",
+      "year": "1962",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "156",
+      "heading_above": "",
+      "title": "Language of Nāṉmukaṉ tiruvantāti",
+      "language_marker": "",
+      "author": "Velayutham",
+      "degree": "MA",
+      "year": "1965",
+      "university_code": "A",
+      "pages": "186",
+      "abstract": "",
+      "table_of_contents": "Introduction, etc. 1 Terms denoting various subjects 2 Phonology 3 Vowel cluster 4 Sanskrit words 5 Nouns 6 Verbs 7 An introduction to the index 8 Abbreviations 9 Index",
+      "notes": ""
+    }
+  ]
+}

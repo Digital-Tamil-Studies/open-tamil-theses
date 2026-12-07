@@ -1,0 +1,77 @@
+{
+  "pdf_page": 43,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "34",
+  "entries": [
+    {
+      "index_number": "178",
+      "heading_above": "",
+      "title": "Nāṉmaṇik kaṭikai collilakkaṇamum collaṭaivum",
+      "language_marker": "T",
+      "author": "Annamalai Pillai, A",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "",
+      "pages": "4 + 31 + 86",
+      "abstract": "",
+      "table_of_contents": "Ilakkaṇak kuṟiyīṭukaḷ Pakuti I Collilakkaṇam 1 Mukavurai 2 Peyarccol 3 Vēṟṟumaikaḷ 4 Viṉaiccol 5 Iṭaiccol 6 Uriccol Pakuti II Collaṭaivu",
+      "notes": "No university code is printed between the year and the page count. In 'Ilakkaṇak' the ṇ is badly formed (looks like an r with under-dot)."
+    },
+    {
+      "index_number": "179",
+      "heading_above": "",
+      "title": "Nēminātam viḷakkaviyal ilakkaṇam",
+      "language_marker": "T",
+      "author": "Rajendran, C",
+      "degree": "MA",
+      "year": "1972",
+      "university_code": "K",
+      "pages": "16 + 115 + 69",
+      "abstract": "",
+      "table_of_contents": "Kuṟiyīṭṭu viḷakkam mutaliyaṉa 1 Mukavurai 2 Oliyaṉiyal 3 Poruḷaṉiyal. Tuṇai purinta nūlkaḷ. Collaṭaivu",
+      "notes": "In 'Tuṇai' the ṇ is badly formed (looks like r with under-dot)."
+    },
+    {
+      "index_number": "180",
+      "heading_above": "",
+      "title": "Noun morphology of Mīṉāṭci ammai piḷḷait tamil with index",
+      "language_marker": "",
+      "author": "Govindan Kutty, A",
+      "degree": "MA",
+      "year": "1963",
+      "university_code": "K",
+      "pages": "8 + 173",
+      "abstract": "",
+      "table_of_contents": "Introduction, etc. About piḷḷaittamiḻ. Mīṉāṭciammai piḷḷaittamiḻ. Nature of corpus. Noun morphology: The position classes, Number markers, Number and gender makers, Agentive, Empty morpheme, General plural, Double plural, Cases, Classification of noun stem. Comparison of cases-chart. Bibliography. Index",
+      "notes": "'tamil' in the title appears to be printed with a plain l (no underline), unlike 'piḷḷaittamiḻ' in the contents. 'gender makers' is as printed. 'posi/tion' breaks across a line without a hyphen and has been joined."
+    },
+    {
+      "index_number": "181",
+      "heading_above": "",
+      "title": "Noun morphology of Mukkūṭaṟ paḷḷu",
+      "language_marker": "",
+      "author": "Masillamani, M",
+      "degree": "MA",
+      "year": "1967",
+      "university_code": "K",
+      "pages": "14 + 105",
+      "abstract": "",
+      "table_of_contents": "Introduction. Noun morphology: Position classes, Number marker, Number and gender marker, Non-gender marker, Non-gender plural, Gender plural, Double plural, Cases. Bibliography. Index",
+      "notes": ""
+    },
+    {
+      "index_number": "182",
+      "heading_above": "",
+      "title": "Noun morphology of Naṉṉūl with index",
+      "language_marker": "",
+      "author": "Premela S. Nathaniel",
+      "degree": "MA",
+      "year": "1963",
+      "university_code": "K",
+      "pages": "5 + 27 + 128",
+      "abstract": "",
+      "table_of_contents": "Introduction. Nature of the corpus. Noun morphology. Comparison of cases-chart. Bibliography. Index",
+      "notes": ""
+    }
+  ]
+}

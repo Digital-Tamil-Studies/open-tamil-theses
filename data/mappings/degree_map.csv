@@ -1,0 +1,15 @@
+source_id,printed,degree_id,match_degree
+*,MA,masters,ma
+*,MOL,masters,mol
+*,MLitt,masters,mlitt
+*,MPhil,masters,mphil
+*,M Phil,masters,mphil
+*,PhD,doctorate,phd
+*,DPhil,doctorate,dphil
+*,D Phil,doctorate,dphil
+*,DLitt,doctorate,dlitt
+*,Post Doctoral,other,postdoctoral
+*,எம்.பில்.,masters,mphil
+*,பிஎச்.டி.,doctorate,phd
+*,எம்.லிட்.,masters,mlitt
+*,டி.லிட்.,doctorate,dlitt

@@ -1,0 +1,49 @@
+{
+  "pdf_page": 227,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "218",
+  "entries": [
+    {
+      "index_number": "1140",
+      "heading_above": "",
+      "title": "Early cēra kings",
+      "language_marker": "",
+      "author": "Satakopa Ramanujacharya, A M",
+      "degree": "MOL",
+      "year": "1935",
+      "university_code": "Ms",
+      "pages": "9+153",
+      "abstract": "",
+      "table_of_contents": "Preface. Part I Early cēra kings. Naṉṉaṉ and Kōcar from Akam and Puṟam Part II Patiṟṟuppattu Part III Silappatikaram and Senguttuvan",
+      "notes": "Line 2 is printed 'Satakopa Ramanujacharya, A  M MOL 1935 Ms 9+153' with a wider gap between 'A' and 'M'; 'M' is read as a second initial and 'MOL' as the degree, but 'M' could belong with the degree. The last digit of the year is broken (only the lower curve shows); read as 5. 'Part I', 'Part II', 'Part III' are in italics."
+    },
+    {
+      "index_number": "1141",
+      "heading_above": "",
+      "title": "Early history of vēlār basin with special reference to the Irukkuvēḷs of koṭumpāḷūr. A Study in veḷḷāḷa origin and early history",
+      "language_marker": "",
+      "author": "Arokiasami, M",
+      "degree": "PhD",
+      "year": "1947",
+      "university_code": "Ms",
+      "pages": "222+9",
+      "abstract": "",
+      "table_of_contents": "Introduction Part I 1 The origin of vēḷs 2 The vēḷs at the dawn of history 3 The early vēḷs in the south Part II 4 The early Irukkuvēḷs 5 First achievements 6 The three great cheifs 7 The Irukkuvēḷ Muttraiyaṉ relations 8 Adityavarman and the later Irukkuvēḷs 9 The end of Irukkuvēḷs 10 Irukkuvēḷ influences",
+      "notes": "All l-marks in 'vēḷs', 'Irukkuvēḷ(s)', 'koṭumpāḷūr', 'veḷḷāḷa' are dots (ḷ), checked at zoom; 'vēlār' has no mark under l. 'cheifs' is as printed. The ē in the last 'Irukkuvēḷ' (item 10) is faint. 'Part I', 'Part II' are in italics."
+    },
+    {
+      "index_number": "1142",
+      "heading_above": "",
+      "title": "Economic conditions in the Madras presidency 1800–1850",
+      "language_marker": "",
+      "author": "Sarada Raju, A",
+      "degree": "PhD",
+      "year": "1941",
+      "university_code": "Ms",
+      "pages": "15+292+28",
+      "abstract": "",
+      "table_of_contents": "Introduction Part I General 1 Political condition 2 The village community 3 Land tenures Part II Agriculture 4 Agricultural practice 5-6 Crop production 7 Cattle 8 Irrigation 9 Rural credit Part III Industries 10-11 State of industries Part IV Trade transport and prices 12 Internal trade 13 External trade 14 Transport 15 The course of prices Part V General economic condition 16 The economic policy of the state 17 Condition of the people 18 The famine problem 19 Conclusion. Appendices. List of references, Index",
+      "notes": "Published. Madras University. The last contents item and the 'Published' line are printed at the top of the next page (printed page 219); merged here. 'Agri-culture' is hyphenated across a line break and joined. 'Part I'...'Part V' are in italics."
+    }
+  ]
+}

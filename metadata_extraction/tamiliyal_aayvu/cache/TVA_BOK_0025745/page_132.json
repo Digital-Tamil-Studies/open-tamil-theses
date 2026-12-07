@@ -1,0 +1,68 @@
+{
+  "pdf_page": 132,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "124",
+  "running_head": "தமிழியல் ஆய்வு",
+  "entries": [
+    {
+      "index_number": "870",
+      "heading_above": "சங்க இலக்கியம்",
+      "author": "அண்ணாமலை",
+      "title": "சங்க இலக்கியத்தில் முல்லைத்திணை",
+      "university_code": "செ.ப.",
+      "year": "1978",
+      "supervisor": "மெ.சுந்தரம்",
+      "table_of_contents": "முல்லைத் திணை - தெய்வம் - ஆயர் - செடி, கொடி, மரங்கள் - விலங்குகள் - பறவைகள் - தலைவன் - தலைவி - தோழி - செவிலி உவமை நலம் - பழக்கவழககங்கள் - வரலாற்றுக்குறிப்புகள் - முல்லைத் திணைப் புலவர்கள்",
+      "publication": "",
+      "notes": "No initials printed. Abbreviation printed 'செ, ப.' (comma for the first dot); written as செ.ப. In the contents, no dash is printed between 'செவிலி' and 'உவமை நலம்'; 'பழக்கவழககங்கள்' (pulli missing) copied as printed; the end of 'வரலாற்றுக்குறிப்புகள்' is damaged, best reading."
+    },
+    {
+      "index_number": "871",
+      "heading_above": "",
+      "author": "அப்துல் சத்தார், இ.",
+      "title": "சங்க இலக்கியத்தில் பெருமிதம்",
+      "university_code": "திரு.வே.ப.",
+      "year": "",
+      "supervisor": "",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "Abbreviation printed spaced 'திரு. வே. ப.'; written in standard form. No year or supervisor printed."
+    },
+    {
+      "index_number": "872",
+      "heading_above": "",
+      "author": "அமிர்தகௌரி, ஆ.",
+      "title": "சங்க இலக்கியத்தில் உரையாடல்கள்",
+      "university_code": "செ.ப.",
+      "year": "",
+      "supervisor": "பாலசுப்பிரமணியள், சி.",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "Abbreviation printed spaced 'செ. ப.'; written in standard form. Supervisor's name printed 'பாலசுப்பிரமணியள்' (ள், probably a misprint for பாலசுப்பிரமணியன்); copied as printed. The இ of 'இலக்கியத்தில்' is smudged."
+    },
+    {
+      "index_number": "873",
+      "heading_above": "",
+      "author": "அமிர்தவல்லி, எஸ்",
+      "title": "சங்க இலக்கியத்தில் வைணவ நெறி",
+      "university_code": "செ.ப.",
+      "year": "",
+      "supervisor": "ராமச்சந்திரன், கோ.",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "Initial printed 'எஸ்' without a dot, copied as printed. Abbreviation printed 'செ. ப ,'; written as செ.ப."
+    },
+    {
+      "index_number": "874",
+      "heading_above": "",
+      "author": "அருணாசலம், எஸ்.",
+      "title": "சங்க கால விழாக்களும் சடங்குகளும்",
+      "university_code": "ம.கா.ப.",
+      "year": "",
+      "supervisor": "நடராசன், தி.",
+      "table_of_contents": "",
+      "publication": "",
+      "notes": "Abbreviation printed spaced 'ம. கா. ப.'; written in standard form."
+    }
+  ]
+}

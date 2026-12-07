@@ -1,0 +1,63 @@
+{
+  "pdf_page": 19,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "10",
+  "entries": [
+    {
+      "index_number": "49",
+      "heading_above": "",
+      "title": "Regional differences of the educated Tamil speakers",
+      "language_marker": "",
+      "author": "Rajaram, S",
+      "degree": "MA",
+      "year": "1966",
+      "university_code": "A",
+      "pages": "191",
+      "abstract": "",
+      "table_of_contents": "1 Scope and purpose of this study 2 Questionaire 3 Phonemes 4 Grammatical difference 5 Lexical difference 6 Structural dialectology 7 Practical difficulties. Appendix: Data collected. Bibliography",
+      "notes": ""
+    },
+    {
+      "index_number": "50",
+      "heading_above": "",
+      "title": "Social startification and linguistic validity in the Vellala speech of Nambiyur",
+      "language_marker": "",
+      "author": "Somasundaram, K.M",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "The sociolinguistic analysis presented in this study is an investigation of the Vellala speech variety of Tamil within the social context of the community in which it is spoken. The linguistic behaviour of the community is correlated with the overall social structure of the Vellala caste",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "51",
+      "heading_above": "",
+      "title": "Socio-linguistic description of Chidambaram Saiva Vellala speech",
+      "language_marker": "",
+      "author": "Gnanam, M",
+      "degree": "MA",
+      "year": "1975",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "There exists a close inter relationship between language and society. In the present socio-linguistic description the very nature and extent of the correlation between various linguistic units and social parameters of speech community concerned have been investigated. Another investigation covers the overall socio-linguistic system of the Vellala speech based on the different sociai constraints",
+      "table_of_contents": "",
+      "notes": ""
+    },
+    {
+      "index_number": "52",
+      "heading_above": "",
+      "title": "South African Tamil Dialect",
+      "language_marker": "",
+      "author": "Mariappan, V",
+      "degree": "MA",
+      "year": "1974",
+      "university_code": "A",
+      "pages": "",
+      "abstract": "This descriptive work compares the Tamil speech of South Africans with that of Tamilnadu. It explains the special features of the dialect and its deviation from the mainland Tamil in the Phonological and Morphological levels. Special word lists are also given",
+      "table_of_contents": "",
+      "notes": ""
+    }
+  ]
+}

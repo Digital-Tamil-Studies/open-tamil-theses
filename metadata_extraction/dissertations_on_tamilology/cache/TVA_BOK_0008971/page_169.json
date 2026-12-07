@@ -1,0 +1,91 @@
+{
+  "pdf_page": 169,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "160",
+  "entries": [
+    {
+      "index_number": "833",
+      "heading_above": "",
+      "title": "Muppaḷḷukaḷ—mukkūṭaṟ paḷḷu, Ceṇpakarāmaṉ paḷḷu, Vaiyāpurip paḷḷu",
+      "language_marker": "T",
+      "author": "Sivaraj, N",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "K",
+      "pages": "6 + 164 + 6",
+      "abstract": "",
+      "table_of_contents": "1 Paḷḷu ilakkiyaṅkaḷ oru muṉṉurai 2 Paḷḷu nūṟkaḷ 3 Muppaḷḷukaḷ oru kaṇṇōṭṭam 4 Oppiyal tiṟaṉāyvu 5 Taṉittaṉmai 6 Paḷḷu ilakkiyamum iṉṟaiya vāḻvum 7 Tuṇai nūlkaḷ",
+      "notes": "The title wraps onto a second line; the dash after 'Muppaḷḷukaḷ' is printed as a long dash."
+    },
+    {
+      "index_number": "834",
+      "heading_above": "",
+      "title": "Mutal tiruvantāti",
+      "language_marker": "T",
+      "author": "Jeyadevan, V",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "84",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Āciriyar varalāṟu. Camayat tattuvaṅkaḷ. Camutāyak kuṟippukkaḷ, Ilakkiyac ciṟappukkaḷ. Moḻiyiyal kūṟukaḷ. Aruñcoṟkaḷ",
+      "notes": "'Moḻi-yiyal' is hyphenated across a line break and joined. The comma after 'kuṟippukkaḷ' is as printed."
+    },
+    {
+      "index_number": "835",
+      "heading_above": "",
+      "title": "Muttoḷḷāyiram tiṟaṉāyvu",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "57",
+      "abstract": "",
+      "table_of_contents": "1 Muttoḷḷāyiram nūl varalāṟu 2 Kaṟpaṉai nayam 3 Ōcai nayam 4 Collāṭcic ciṟappu 5 Aṇinalaṉ 6 Iyaṟkaik kāṭcikaḷ 7 Camutāya nilai 8 Iṟuvāy",
+      "notes": "'kāṭci-kaḷ' is hyphenated across a line break and joined. The vowel in 'varalāṟu' (item 1) is faint and looks like ī; read as ā. 'Aṇinalaṉ' is as printed."
+    },
+    {
+      "index_number": "836",
+      "heading_above": "",
+      "title": "Muttuk kumāracāmi piḷḷaittamiḻ",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1970",
+      "university_code": "Mi",
+      "pages": "60",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Piḷḷait tamiḻiṉ tōṟṟamum vaḷarcciyum 3 Kumarakuruparariṉ kaṟpaṉai vaḷam 4 Muttuk kumāracāmi piḷḷait tamiḷ 5 Pulamait tiṟaṉ 6 Muṭivurai",
+      "notes": "'kumāra-cāmi' is hyphenated across a line break and joined. In item 4 the mark under the final l of 'tamiḷ' is clearly a dot (ḷ), against the usual spelling tamiḻ; kept as printed. In the title and item 2 it is a bar (ḻ)."
+    },
+    {
+      "index_number": "837",
+      "heading_above": "",
+      "title": "Nāṉmukaṉ tiruvantāti",
+      "language_marker": "",
+      "author": "Thanu krishna Piliai, C",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "A",
+      "pages": "69 + 1",
+      "abstract": "",
+      "table_of_contents": "Introduction. The history of the author. Philosophical things. Literary merit. Social life. Puranical references. Conclusion",
+      "notes": "No language letter is printed after the title, though the title is Tamil. 'Piliai' (for Pillai) and lower-case 'krishna' are as printed."
+    },
+    {
+      "index_number": "838",
+      "heading_above": "",
+      "title": "Nantik kalampakam",
+      "language_marker": "T",
+      "author": "Ramaswamy, N",
+      "degree": "MA",
+      "year": "1973",
+      "university_code": "A",
+      "pages": "120 + 5",
+      "abstract": "",
+      "table_of_contents": "Muṉṉurai. Nantik kalampaka āciriyarum nōkkamum. Pāṭṭuṭait talaivaṉum kālamum. Kalampaka ilakkaṇamum nantik kalampaka amaippum. Nantik kalampakattiṉ poruṭpākupāṭu. Oppumai yāyvu. Purāṇak karuttukkaḷ. Yāppu muṟai. Āciriyar pulamai. Anikaḷ. Muṭivurai. Piṟcērkkai",
+      "notes": "Contents list continues at the top of the next page (printed page 161); merged here. The first letter there ('nantik') is blotted. 'Anikaḷ' (plain n) and 'poruṭpākupāṭu' (one word) are as printed."
+    }
+  ]
+}

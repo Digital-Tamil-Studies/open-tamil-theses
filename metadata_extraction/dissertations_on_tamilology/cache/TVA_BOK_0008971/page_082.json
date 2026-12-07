@@ -1,0 +1,77 @@
+{
+  "pdf_page": 82,
+  "model": "claude-fable-5-2 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "73",
+  "entries": [
+    {
+      "index_number": "380",
+      "heading_above": "",
+      "title": "Ōrampōkiyār",
+      "language_marker": "",
+      "author": "Ramaswamy, T",
+      "degree": "MA",
+      "year": "1968",
+      "university_code": "A",
+      "pages": "137",
+      "abstract": "",
+      "table_of_contents": "Introduction. Author of the poem. Substance of the poems. Akattiṇai and marutam. Tuṟais in ōrampōkiyar's verses. Ōram pōkiyār as a Nature poet. The Tamilian civilization as reflected in the poem. References. Literary beauties. Simile and metaphor. Implied similes. Prosodical features. Internal and external references. Conclusion. Appendix: Index, Glossary, Pāṭa vēṟupāṭu",
+      "notes": ""
+    },
+    {
+      "index_number": "381",
+      "heading_above": "",
+      "title": "Ōram pōkiyār",
+      "language_marker": "T",
+      "author": "",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "62",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Marutak kāṭci 3 Nuṇmāṇ nuḻaipulam 4 Akkālac camutāyam 5 Uḻaviyaṟ kāṭcikaḷ 6 Ilakkiyac ciṟappu 7 Muṭivurai",
+      "notes": "No author printed. In 'Uḻaviyaṟ' the mark under the l is unclear (ḻ or ḷ); read as ḻ."
+    },
+    {
+      "index_number": "382",
+      "heading_above": "",
+      "title": "Ōram pōkiyār pāṭalkaḷ",
+      "language_marker": "T",
+      "author": "Ganesan, R",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "51",
+      "abstract": "",
+      "table_of_contents": "1 Muṉṉurai 2 Peyarum perumaiyum 3 Karuttum kaṟpaṉai yum 4 Uvamaiyum aṇi nalṉ kaḷum 5 Akattiṇai māntarkaḷ 6 Nākarikamum paṇpāṭum",
+      "notes": "'kaṟpaṉai yum' is split across a line break without a hyphen; 'nalṉ kaḷum' is printed so (apparent misprint for nalaṉ); both kept as printed."
+    },
+    {
+      "index_number": "383",
+      "heading_above": "",
+      "title": "Ōtalāntaiyār",
+      "language_marker": "",
+      "author": "Kribaikkani, R",
+      "degree": "MA",
+      "year": "1968",
+      "university_code": "A",
+      "pages": "184",
+      "abstract": "",
+      "table_of_contents": "Introduction. The author. The appropriateness of the captions. Analysis of the poems. Similes. Implied simile. Nature. Civilization and culture. Prosody. The literary beauties. Internal and external references. The poet's contribution to Tamil literature. Subject index. Conclusion. Appendix",
+      "notes": ""
+    },
+    {
+      "index_number": "384",
+      "heading_above": "",
+      "title": "Pālaikkali",
+      "language_marker": "T",
+      "author": "Premavathy, R",
+      "degree": "MA",
+      "year": "1971",
+      "university_code": "Mi",
+      "pages": "56",
+      "abstract": "",
+      "table_of_contents": "1 Caṅka ilakkiyattil pālait tiṇai 2 Pālaikkaliyum ataṉ āciriyarum 3 Pirivu eṉṉum oḻukkam 4 Ilakkiya māntarkaḷ 5 Tamiḻc camutāyam 6 Avalamum accamum 7 Ilakkiya nayam 8 Uvama ulakam 9 Kaṟpaṉai 10 Muṭivurai",
+      "notes": "Contents list is printed at the top of the next page (printed p. 74). Several letters there are damaged (pālait, oḻukkam, māntarkaḷ, Tamiḻc); read from context of the visible strokes."
+    }
+  ]
+}

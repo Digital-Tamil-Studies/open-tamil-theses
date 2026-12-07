@@ -1,0 +1,63 @@
+{
+  "pdf_page": 222,
+  "model": "claude-opus-5-5 (read in a Claude Code session, not via the API)",
+  "printed_page_number": "213",
+  "entries": [
+    {
+      "index_number": "1117",
+      "heading_above": "",
+      "title": "The Position of women in Tamilnad from Sangam age to ninth century A D",
+      "language_marker": "",
+      "author": "Prasanna Lakshmi, M. J",
+      "degree": "PhD",
+      "year": "1973",
+      "university_code": "Ms",
+      "pages": "2 + 224 + 17",
+      "abstract": "",
+      "table_of_contents": "Preface. Introduction 1 Geography of ancient Tamilagam and its influence 2 Marriage and married life 3 Widows and widowhood 4 Property rights and status of women 5 Dress and ornaments 6 Music and dancing 7 valour, worship and pastime 8 Occupations opened to women in ancient Tamilagam. Appendix: The author of Kudumiyamalai inscription on music. Irulappatti hero-stones. Bibliography. Pictures",
+      "notes": "'Kudumiya-malai' and 'Bib-liography' are hyphenated across line breaks and joined."
+    },
+    {
+      "index_number": "1118",
+      "heading_above": "",
+      "title": "The Social life of the ancient Tamils as revealed in Tolkāppiyam",
+      "language_marker": "",
+      "author": "Rajamanickam, V",
+      "degree": "MLitt",
+      "year": "1967",
+      "university_code": "Ms",
+      "pages": "",
+      "abstract": "",
+      "table_of_contents": "",
+      "notes": "No page count printed."
+    },
+    {
+      "index_number": "1119",
+      "heading_above": "",
+      "title": "The Social life of the Tamils in the Cankam age",
+      "language_marker": "",
+      "author": "Shanmugam, R",
+      "degree": "MLitt",
+      "year": "1962",
+      "university_code": "Ms",
+      "pages": "26 + vi + 225 + 67 + 43",
+      "abstract": "",
+      "table_of_contents": "Preface. Introduction. Family and society. The state and society. The daily routine of Cankam life. Preference etc. Bibliography. Appendix: List of food, drinks, ornaments, weapons, etc",
+      "notes": "'orna-ments' is hyphenated across a line break and joined."
+    },
+    {
+      "index_number": "1120",
+      "heading_above": "",
+      "title": "The Sucindram Temple–a monograph",
+      "language_marker": "",
+      "author": "Kanakasabapathi pillai, K",
+      "degree": "DLitt",
+      "year": "1946",
+      "university_code": "Ms",
+      "pages": "xix + 448 + 72",
+      "abstract": "",
+      "table_of_contents": "Foreword, etc 1 Geographical basin 2 Historical background 3 Description of the temple 4 Legends 5 Origin and development 6 History of the management 7 The functionaries 8 Pujas and festivals 9 The temple and society 13 The sucindram pratyayam 11 Architecture 12 Sculpture 13 Iconography 14 Painting and other art 15 Inscriptions. Appendices. glossary. Bibliography",
+      "notes": "Contents continue at the top of the next page (printed page 214) from 'functionaries' onward; merged here. The dash in the title is printed without spaces (rendered as an en dash). 'back-ground' is hyphenated across a line break and joined. The item after 9 is printed as '13' (not 10), so '13' occurs twice in the list; recorded as printed."
+    }
+  ]
+}
