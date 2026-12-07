@@ -1,8 +1,24 @@
-# Pipeline scripts
+# திறந்த தமிழ் ஆய்வேடுகள் — Open Tamil Theses
 
-These scripts turn the source extractions into the combined, bilingual records
-and then into the portal (SRD.md sections 5 and 6). They use only the Python
-standard library.
+A bilingual (Tamil and English) index of theses and dissertations written in
+Tamil, or about the Tamil language and Tamil-speaking people. It holds
+descriptions only, not full text. The requirements are in `SRD.md`.
+
+This guide explains how the portal is produced and maintained.
+
+| Folder | What it holds |
+|---|---|
+| `metadata_extraction/` | One folder per source: its extraction script, page cache, output CSV and review notes. |
+| `data/` | Hand-kept lists, mappings, decisions and translations; `data/generated/` is built. |
+| `scripts/` | The pipeline that turns the extractions into the site. |
+| `site_src/` | The hand-written parts of the site: styles, scripts, interface text. |
+| `site/` | The built site. Not committed; the deploy workflow rebuilds it. |
+
+## The pipeline
+
+The scripts in `scripts/` turn the source extractions into the combined,
+bilingual records and then into the portal (SRD.md sections 5 and 6). They use
+only the Python standard library.
 
 ```
 python3 scripts/run_pipeline.py
