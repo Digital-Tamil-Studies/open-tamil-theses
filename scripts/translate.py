@@ -26,6 +26,7 @@ from __future__ import annotations
 
 import argparse
 import datetime
+import fcntl
 from collections import Counter
 from pathlib import Path
 
@@ -77,6 +78,16 @@ def protected(entry: dict) -> bool:
 
 
 def import_file(path: Path, quiet: bool = False) -> None:
+    # Several machine_translate.py runs can import at the same time. Each reads
+    # the whole map, adds to it and writes it back, so only one may do that at a
+    # time, or one run's entries would be lost or the file damaged.
+    c.GENERATED.mkdir(parents=True, exist_ok=True)
+    with (c.GENERATED / "translation_map.lock").open("w") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        _import_file(path, quiet)
+
+
+def _import_file(path: Path, quiet: bool) -> None:
     entries = load_map()
     today = datetime.date.today().isoformat()
     added = replaced = kept = skipped = 0

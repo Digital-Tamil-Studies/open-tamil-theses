@@ -13,6 +13,7 @@ Usage:
     python3 scripts/machine_translate.py --field-kind "Institution name"
     python3 scripts/machine_translate.py --field-kind Title --kind translation --limit 200
     python3 scripts/machine_translate.py --field-kind Subject --dry-run
+    python3 scripts/machine_translate.py --field-kind Description --batch-size 15 --shard 1/4
 
 After it finishes, run scripts/translate.py (or run_pipeline.py) to rebuild
 works_bilingual.json.
@@ -133,6 +134,9 @@ def main() -> None:
     parser.add_argument("--language", choices=["en", "ta", "ta-Latn"], help="Only texts in this original language.")
     parser.add_argument("--limit", type=int, help="At most this many texts (the most used first).")
     parser.add_argument("--batch-size", type=int, default=40, help="Texts per request (default %(default)s).")
+    parser.add_argument("--shard", metavar="I/N", help="Do only part I of N of the selected texts, so that N runs "
+                        "can work at the same time (for example 1/4, 2/4, 3/4 and 4/4). Import each run file "
+                        "again afterwards with translate.py --import-file, in case two runs saved at once.")
     parser.add_argument("--model", default=MODEL, help="Model id (default %(default)s).")
     parser.add_argument("--dry-run", action="store_true", help="Show the first prompt and stop; nothing is sent.")
     args = parser.parse_args()
@@ -146,13 +150,19 @@ def main() -> None:
                  "Run scripts/translate.py first if the list is out of date.")
     rows.sort(key=lambda r: -int(r["uses"] or 0))
     rows = rows[: args.limit] if args.limit else rows
+    shard = ""
+    if args.shard:
+        part, parts = (int(n) for n in args.shard.split("/"))
+        if not 1 <= part <= parts:
+            sys.exit("--shard must be I/N with 1 <= I <= N")
+        rows, shard = rows[part - 1::parts], f"_{part}of{parts}"
 
     groups: dict[tuple[str, str], list[dict]] = {}
     for row in rows:
         groups.setdefault((row["kind"], row["original_language"]), []).append(row)
 
     stamp = datetime.datetime.now().strftime("%Y%m%d-%H%M%S")
-    run_file = RUNS / f"{stamp}_{re.sub(r'[^a-z]+', '-', args.field_kind.lower())}.csv"
+    run_file = RUNS / f"{stamp}_{re.sub(r'[^a-z]+', '-', args.field_kind.lower())}{shard}.csv"
     run_columns = ["original_text", "original_language", "field_kind", "kind", "result", "method", "reviewed", "model"]
     done: list[dict] = []
     failed = 0

@@ -62,7 +62,7 @@
       });
       r.ft = fold(r.t[0] + " \n " + r.t[1]);
       r.fa = fold(r.a[0] + " \n " + r.a[1]);
-      r.fr = fold([(r.s || []).join(" "), r.k || "",
+      r.fr = fold([(r.s || []).join(" "), (r.m || []).join(" "), r.k || "",
         r.v.subject.map(function (v) { return label("subject", v); }).join(" "),
         r.v.institution.map(function (v) { return label("institution", v); }).join(" "), r.y || ""].join(" "));
       if (r.y) { yearMin = yearMin ? Math.min(yearMin, r.y) : r.y; yearMax = Math.max(yearMax, r.y); }
@@ -79,15 +79,38 @@
 
   function tokens() { return fold(state.q).split(/\s+/).filter(Boolean); }
 
+  /* The descriptions and tables of contents are long, so they are kept in a
+     file of their own and fetched the first time someone searches. Until it
+     arrives the search covers the other fields; then the list is drawn again. */
+  var full = "none";                           // "none", "loading", "ready" or "failed"
+  function loadFulltext() {
+    if (full !== "none" || !meta.fulltext) return;
+    full = "loading";
+    fetch(meta.fulltext).then(function (response) {
+      if (!response.ok) throw new Error(response.status);
+      return response.json();
+    }).then(function (texts) {
+      rows.forEach(function (r) { if (texts[r.i]) r.fx = fold(texts[r.i]); });
+      full = "ready";
+    }).catch(function () {
+      full = "failed";
+    }).then(function () {
+      if (state.q) draw(true);
+    });
+  }
+
   /* 0 when the record does not contain every search word; otherwise higher is
-     better: a word in the title counts most, then the researcher, then the rest. */
+     better: a word in the title counts most, then the researcher, then the
+     other short fields, then the description and table of contents. */
   function score(r, words, phrase) {
     var total = 0;
+    r.deep = false;
     for (var i = 0; i < words.length; i++) {
       var w = words[i];
       if (r.ft.indexOf(w) >= 0) total += 10;
       else if (r.fa.indexOf(w) >= 0) total += 6;
       else if (r.fr.indexOf(w) >= 0) total += 2;
+      else if (r.fx && r.fx.indexOf(w) >= 0) { total += 1; r.deep = true; }
       else return 0;
     }
     if (words.length > 1 && r.ft.indexOf(phrase) >= 0) total += 15;
@@ -190,7 +213,8 @@
       return '<li class="result"><h2><a href="work/' + r.i + '.html" lang="' + (isTamil(title) ? "ta" : "en") + '">' +
         highlight(title, words) + "</a></h2>" +
         (second && second !== title ? '<p class="result-second" lang="' + (isTamil(second) ? "ta" : "en") + '">' + highlight(second, words) + "</p>" : "") +
-        '<p class="result-meta">' + bits.join('<span class="sep" aria-hidden="true"> · </span>') + "</p></li>";
+        '<p class="result-meta">' + bits.join('<span class="sep" aria-hidden="true"> · </span>') + "</p>" +
+        (words.length && r.deep ? '<p class="result-found">' + escapeHtml(S.found_in_fulltext) + "</p>" : "") + "</li>";
     }).join("");
     $results.innerHTML = html;
     var left = list.length - state.shown;
@@ -310,11 +334,13 @@
 
   function draw(keepShown) {
     if (!keepShown) state.shown = PAGE;
+    if (state.q) loadFulltext();
     var list = sortRows(matching(null));
     var filters = activeFilters();
     chipFilters = filters;
     $count.textContent = list.length === rows.length ? t("count_all", { n: rows.length })
       : (list.length === 1 ? S.count_one + " / " + rows.length : t("count_filtered", { n: list.length, total: rows.length }));
+    if (state.q && full === "loading") $count.textContent += " · " + S.fulltext_loading;
     $apply.textContent = t("filters_apply", { n: list.length });
     writeAddress();          // first: the empty state reads the address back to restore the state
     drawSort();

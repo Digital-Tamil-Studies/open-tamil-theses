@@ -395,7 +395,8 @@ class Site:
             "language": {i: self.label("languages", i, lang) for i in self.vocab["languages"]},
             "source": {s["id"]: self.source_name(s, lang) for s in self.sources},
         }
-        meta = {"lang": lang, "strings": self.strings[lang], "labels": labels, "data": "../data/works.json"}
+        meta = {"lang": lang, "strings": self.strings[lang], "labels": labels, "data": "../data/works.json",
+                "fulltext": "../data/fulltext.json"}
         body = f"""<div class="finder">
 <section class="search" aria-labelledby="search-label">
   <h1 class="visually-hidden">{t("site_name")}</h1>
@@ -437,9 +438,19 @@ class Site:
         self.page(lang, "index.html", self.t(lang, "nav_browse"), body, nav="browse", scripts=scripts,
                   skip_key="skip_to_results")
 
+    @staticmethod
+    def second_texts(second) -> list[str]:
+        """Every second-language text of a field, however its values are nested."""
+        if isinstance(second, dict):
+            return [second["text"]] if second.get("text") else []
+        return [text for item in second or [] for text in Site.second_texts(item)]
+
     def data_file(self) -> None:
-        """The compact records the browse page searches and filters."""
+        """The compact records the browse page searches and filters, and beside
+        them the long texts (description and table of contents), which the page
+        loads only once someone searches."""
         rows = []
+        fulltext = {}
         for work in self.works:
             normal = work["normalised"]
             title, author, supervisor = (self.both(work, f) for f in ("title", "author", "supervisor"))
@@ -454,6 +465,16 @@ class Site:
             }
             if supervisor:
                 row["s"] = [self.show(supervisor, "ta"), self.show(supervisor, "en")]
+            committee = self.both(work, "thesis_committee_members")
+            if committee:
+                row["m"] = [self.show(committee, "ta"), self.show(committee, "en")]
+            long_texts = []
+            for field in ("abstract_description", "table_of_contents"):
+                if work["fields"].get(field):
+                    long_texts.append(work["fields"][field])
+                    long_texts += self.second_texts(work.get("second_language", {}).get(field))
+            if long_texts:
+                fulltext[row["i"]] = " \n ".join(long_texts)
             keywords = work["fields"].get("subjects_keywords", []) + work["fields"].get("additional_keywords", [])
             keywords += [s[0]["text"] for s in work.get("second_language", {}).get("additional_keywords", []) if s]
             if keywords:
@@ -462,6 +483,8 @@ class Site:
         target = SITE / "data" / "works.json"
         target.parent.mkdir(parents=True)
         target.write_text(json.dumps(rows, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        (SITE / "data" / "fulltext.json").write_text(
+            json.dumps(fulltext, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
     def root_pages(self) -> None:
         names = " · ".join(self.strings[lang]["site_name"] for lang in LANGS)

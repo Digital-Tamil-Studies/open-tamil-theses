@@ -32,7 +32,7 @@ runs all the stages in order. Each can also be run alone.
 | Combine | `combine.py` | the normalised CSVs, `data/decisions/duplicates.csv` | `data/generated/works.json`, `works.csv` |
 | Translate | `translate.py` | `works.json`, `data/translations/` | `data/generated/works_bilingual.json` |
 | Researchers | `researchers.py` | `works_bilingual.json`, `data/decisions/researchers.csv` | `data/generated/researchers.json`: name-only researcher records and the works under each |
-| Build | `build_site.py` | the two files above, `site_src/` | `site/`: every page in Tamil (`site/ta/`) and English (`site/en/`), plus `site/data/works.json` for search |
+| Build | `build_site.py` | the two files above, `site_src/` | `site/`: every page in Tamil (`site/ta/`) and English (`site/en/`), plus `site/data/works.json` for search and `site/data/fulltext.json` (descriptions and tables of contents, fetched when someone first searches) |
 | Check | `check_site.py` | `site/` | nothing; fails if an internal link is broken or a work has no page |
 
 Everything under `data/generated/` and `site/` is rebuilt on every run and can

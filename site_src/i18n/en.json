@@ -45,6 +45,8 @@
   "show_more": "Show {n} more",
   "showing": "Showing {shown} of {total}",
   "loading": "Loading the theses …",
+  "fulltext_loading": "still loading descriptions and contents …",
+  "found_in_fulltext": "Found in the description or table of contents",
   "load_error": "The list of theses could not be loaded. Try reloading the page.",
   "noscript": "Searching and filtering need JavaScript. You can still browse the list of theses from each source page.",
   "empty_title": "No theses match",
@@ -106,7 +108,7 @@
   "help_title": "Search help",
   "help_intro": "A short guide to searching, filtering and sorting the theses.",
   "help_s1_h": "What is searched",
-  "help_s1_p": "The search looks in the title, the researcher's name, the supervisor's name, the subject, the institution and the year. You can type in Tamil or in English: both the Tamil and the English form of each record are searched.",
+  "help_s1_p": "The search looks in the title, the names of the researcher, supervisor and thesis committee members, the subject and keywords, the institution, the year, the description and the table of contents. You can type in Tamil or in English: both the Tamil and the English form of each record are searched.",
   "help_s2_h": "How words match",
   "help_s2_p1": "If you type several words, only records containing all of them are shown. Part of a word matches too: typing “silappathi” finds “Silappathikaram”.",
   "help_s2_p2": "In Latin letters, capitals and accent marks are ignored: “canka” matches “Caṅka”. A different spelling does not match, though; if “Sangam” finds nothing, try “Cankam” or “சங்க”.",
@@ -114,7 +116,7 @@
   "help_s3_p1": "You can narrow the list by subject, year, institution, degree, language and source. Choosing several values in one filter shows records that match any of them; different filters must all match together.",
   "help_s3_p2": "For the year, give a From and To range, or click a year in the chart. Many theses have no year in their source, and a year range leaves them out. To see only those, choose “Only theses with no year”.",
   "help_s4_h": "Sorting",
-  "help_s4_p": "Results can be ordered by title, alphabetically, or by year. A “Relevance” order is offered only while there is search text: matches in the title come first, then matches in the researcher's name. Ordered by year, theses with no year come last.",
+  "help_s4_p": "Results can be ordered by title, alphabetically, or by year. A “Relevance” order is offered only while there is search text: matches in the title come first, then matches in the researcher's name, and matches found only in the description or table of contents come last. Ordered by year, theses with no year come last.",
   "help_s5_h": "Sharing a search",
   "help_s5_p": "The search text, filters and order are kept in the page's address. Copy and share that address to open the same list. Switching language keeps the search as it is."
 }

@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import csv
 import json
+import os
 import re
 import unicodedata
 from pathlib import Path
@@ -59,10 +60,14 @@ def read_csv(path: Path) -> list[dict]:
 
 def write_csv(path: Path, columns: list[str], rows: list[dict]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    with path.open("w", encoding="utf-8-sig", newline="") as f:  # BOM so spreadsheets detect UTF-8
+    # Written beside the file and then moved into place, so that a reader never
+    # sees a half-written file and an interrupted run leaves the old one whole.
+    partial = path.with_name(f".{path.name}.{os.getpid()}.partial")
+    with partial.open("w", encoding="utf-8-sig", newline="") as f:  # BOM so spreadsheets detect UTF-8
         writer = csv.DictWriter(f, fieldnames=columns, extrasaction="ignore")
         writer.writeheader()
         writer.writerows(rows)
+    os.replace(partial, path)
 
 
 def read_json(path: Path):
