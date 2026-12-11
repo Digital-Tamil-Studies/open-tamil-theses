@@ -36,13 +36,16 @@ TRANSLATION_USAGE = GENERATED / "translation_usage.csv"
 # Work fields carried from a source extraction into the master data records
 # (SRD 4.1), plus "publication", which only some sources give.
 WORK_FIELDS = [
-    "title", "author", "supervisor", "contributors", "date", "subjects_keywords",
+    "title", "author", "supervisor", "thesis_committee_members", "contributors", "date", "subjects_keywords",
+    "additional_keywords",
     "abstract_description", "discipline_department", "institution_publisher", "degree",
     "language", "pages", "table_of_contents", "url", "publication",
 ]
 # Fields where a further, different value from a later source is added rather
 # than reported as a disagreement.
-MULTI_VALUE_FIELDS = {"subjects_keywords", "language", "url"}
+MULTI_VALUE_FIELDS = {"subjects_keywords", "additional_keywords", "institution_publisher", "language", "url"}
+# The roles a person can have on a work (SRD 4.3); each is a Work field holding a name.
+RESEARCHER_ROLES = ("author", "supervisor", "thesis_committee_members", "contributors")
 
 
 # --- files -----------------------------------------------------------------
@@ -87,6 +90,17 @@ def load_sources() -> list[dict]:
 def clean(text: str) -> str:
     """Unicode NFC, whitespace collapsed. Used wherever text is a lookup key."""
     return re.sub(r"\s+", " ", unicodedata.normalize("NFC", text or "")).strip()
+
+
+def split_values(text: str) -> list[str]:
+    """The values of a multi-value field of a source extraction, which are
+    separated by ";". Blanks and repeats are dropped; the order is kept."""
+    values: list[str] = []
+    for part in (text or "").split(";"):
+        part = clean(part)
+        if part and part not in values:
+            values.append(part)
+    return values
 
 
 def has_tamil(text: str) -> bool:
@@ -210,5 +224,6 @@ def match_key(text: str) -> str:
 
 def author_key(author: str) -> str:
     """Match key of the surname: the part before the first comma, or the whole
-    name when there is no comma."""
-    return match_key(author.split(",")[0])
+    name when there is no comma. A note in brackets after the name, such as an
+    affiliation, is not part of the name."""
+    return match_key(re.sub(r"\([^)]*\)", " ", author).split(",")[0])

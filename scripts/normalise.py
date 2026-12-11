@@ -3,7 +3,7 @@
 
 Reads each source extraction named in data/sources.csv and writes
 data/generated/normalised/<source id>.csv: the extraction's own columns, unchanged,
-plus record_key, year, degree_id, institution_id, subject_ids and language_ids.
+plus record_key, year, degree_id, institution_id, institution_ids, subject_ids and language_ids.
 
 Printed values are mapped with the hand-kept files in data/mappings/. A printed
 value with no mapping is not guessed: it is listed in
@@ -21,7 +21,7 @@ import common as c
 # Which year stands for a range such as "1986-87": "first" or "last".
 RANGE_YEAR = "last"
 
-NORMALISED_COLUMNS = ["record_key", "year", "degree_id", "degree_match", "institution_id", "subject_ids", "language_ids", "language_assumed"]
+NORMALISED_COLUMNS = ["record_key", "year", "degree_id", "degree_match", "institution_id", "institution_ids", "subject_ids", "language_ids", "language_assumed"]
 
 
 def load_mapping(name: str, id_column: str, vocabulary: set[str]) -> dict[tuple[str, str], str]:
@@ -106,8 +106,6 @@ def main() -> None:
             printed_institution = row.get("institution_publisher", "") or row.get("institution_code", "")
             for column, mapping, printed in (
                 ("degree_id", degree_map, row.get("degree", "")),
-                ("institution_id", institution_map, printed_institution),
-                ("subject_ids", subject_map, row.get("subjects_keywords", "")),
                 ("language_ids", language_map, row.get("language", "")),
             ):
                 value = lookup(mapping, sid, printed) if c.clean(printed) else ""
@@ -115,6 +113,22 @@ def main() -> None:
                     unmapped[(column, sid, c.clean(printed))] += 1
                     value = ""
                 row[column] = value
+            # Institution and subject can hold several values, separated by ";".
+            # Each is mapped on its own, and the ids are gathered in order.
+            for column, mapping, printed in (
+                ("institution_ids", institution_map, printed_institution),
+                ("subject_ids", subject_map, row.get("subjects_keywords", "")),
+            ):
+                ids: list[str] = []
+                for one in c.split_values(printed):
+                    value = lookup(mapping, sid, one)
+                    if value is None:
+                        unmapped[(column, sid, one)] += 1
+                        continue
+                    ids += [i for i in filter(None, value.split(";")) if i not in ids]
+                row[column] = ";".join(ids)
+            # The first institution is the one works are compared on (SRD DD-11).
+            row["institution_id"] = row["institution_ids"].split(";")[0]
             # A source that prints no language can name the one its works are
             # taken to be in (default_language in data/sources.csv). The value
             # is marked as assumed, and the printed field stays empty.

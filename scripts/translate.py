@@ -39,7 +39,9 @@ FIELD_KINDS = {
     "title": "Title",
     "author": "Person name",
     "supervisor": "Person name",
+    "thesis_committee_members": "Person name",
     "contributors": "Person name",
+    "additional_keywords": "Subject",
     "abstract_description": "Description",
     "discipline_department": "Discipline",
     "table_of_contents": "Contents item",
@@ -181,6 +183,12 @@ def main() -> None:
         for field, field_kind in FIELD_KINDS.items():
             text = work["fields"].get(field)
             if not text:
+                continue
+            if isinstance(text, list):
+                # A multi-value field is translated value by value (TR-9).
+                second[field] = [resolve(work["id"], f"{field}[{n}]", field_kind, item,
+                                         c.text_language(item, work_language), {})
+                                 for n, item in enumerate(text, start=1)]
                 continue
             language = c.text_language(text, work_language)
             # The same value as another source writes it (SRD DM-9): Tamil script

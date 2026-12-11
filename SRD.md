@@ -50,23 +50,29 @@ A thesis or dissertation.
 | Field | Required | Multiple | Notes |
 |---|---|---|---|
 | Title | Yes | No | In the language it appears in the source. |
+| Identifier | No | Yes | The identifier the holding repository gives the work, e.g. a handle, DOI, or accession number. Recorded as the repository gives it. |
 | Author | Yes | Yes | Reference to a Researcher. |
 | Supervisor | No | Yes | Reference to a Researcher. |
-| Contributors | No | Yes | Reference to a Researcher; other roles such as co-supervisor or examiner. |
+| Thesis Committee Members | No | Yes | Reference to a Researcher; members of the thesis or examination committee, other than the supervisor. |
+| Contributors | No | Yes | Reference to a Researcher; other roles such as co-supervisor. |
 | Date | No | No | Year at minimum; full date if known. |
 | Subjects/Keywords | No | Yes | |
+| Additional Keywords | No | Yes | Finer keywords or sub-headings a source gives beside its subject heading. Kept as the source prints them; not mapped to the shared subject list. |
 | Abstract/Description | No | No | |
 | Discipline/Department | No | No | |
-| Institution/Publisher | No | Yes | Reference to an Institution. |
+| Institution/Publisher | No | Yes | Reference to an Institution. A work can name several, e.g. the awarding university and the affiliated college where the research was done; each is a separate value. |
 | Degree | No | No | E.g. M.A., M.Phil., Ph.D. |
 | Language | No | Yes | Language of the work itself. |
 | Pages | No | No | Page count. |
 | Table of Contents | No | No | |
 | Url | No | Yes | Link to the work or its record elsewhere. |
+| Rights | No | No | The rights or licence statement for the work, as the repository gives it, e.g. a copyright statement or a Creative Commons licence. |
 | Source | Yes | Yes | Reference to a Source; one for each source the work was found in. |
 | Source Index | No | Yes | The entry number of the work within that source. Stored together with its Source as a pair. |
 
 Source and Source Index go together: each value of Source carries its own Source Index (empty if that source does not number its entries). A work found in three sources has three Source / Source Index pairs.
+
+Identifier is distinct from both Source Index and the portal's own identifier for the record (DM-1): Source Index is the entry number in a source the record was extracted from, while Identifier is what the repository holding the work calls it.
 
 ### 4.2 Institution
 
@@ -79,15 +85,16 @@ A university, college, or other body that awarded the degree or published the wo
 
 ### 4.3 Researcher
 
-A person connected to a work as author, supervisor, or contributor.
+A person connected to a work as author, supervisor, thesis committee member, or contributor.
 
 | Field | Required | Multiple | Notes |
 |---|---|---|---|
 | Name | Yes | No | |
 | Title | No | Yes | Honorifics and qualifications, e.g. Dr., M.A., Ph.D. |
 | Affiliations | No | Yes | Reference to an Institution. |
+| ORCID | No | No | The person's ORCID iD, e.g. 0000-0002-1825-0097. |
 
-The current sources give nothing about a person but a name, so for now a Researcher record is a name (in the script the source prints, and in the other script where known) and the works listed under it. Title and Affiliations stay empty until a source provides them. Works are grouped under one Researcher only on evidence: the same name after evening out spacing and punctuation, two spellings that a work found in two sources shows to be one person, or a decision recorded by a person. Names that merely look alike are not joined, and a Researcher page says it lists the works under that name, since different people can share a name.
+The current sources give nothing about a person but a name, so for now a Researcher record is a name (in the script the source prints, and in the other script where known) and the works listed under it. Title, Affiliations, and ORCID stay empty until a source provides them. Works are grouped under one Researcher only on evidence: the same name after evening out spacing and punctuation, two spellings that a work found in two sources shows to be one person, or a decision recorded by a person. Names that merely look alike are not joined, and a Researcher page says it lists the works under that name, since different people can share a name.
 
 ### 4.4 Source
 
@@ -106,11 +113,12 @@ Each record keeps the original value of a field, as it appears in the source, an
 
 | Entity | Field | Second-language value |
 |---|---|---|
-| Work | Title, Abstract/Description, Table of Contents, Subjects/Keywords, Discipline/Department | Translated. |
+| Work | Title, Abstract/Description, Table of Contents, Subjects/Keywords, Additional Keywords, Discipline/Department | Translated. |
 | Work | Degree, Language | Taken from a fixed bilingual list. |
-| Work | Date, Pages, Url, Source Index | None. |
+| Work | Identifier, Date, Pages, Url, Rights, Source Index | None. |
 | Researcher | Name | Transliterated, not translated. |
 | Researcher | Title | Taken from a fixed bilingual list. |
+| Researcher | ORCID | None. |
 | Institution | Name, Location | Translated once on the Institution record. |
 | Source | Name, Description | Translated once on the Source record. |
 
@@ -135,9 +143,9 @@ The field kinds are:
 
 | Field kind | Fields it covers |
 |---|---|
-| Person name | Researcher Name, whether the person is an author, supervisor, or contributor. |
+| Person name | Researcher Name, whether the person is an author, supervisor, thesis committee member, or contributor. |
 | Title | Work Title. |
-| Subject | Work Subjects/Keywords. |
+| Subject | Work Subjects/Keywords and Additional Keywords. |
 | Discipline | Work Discipline/Department. |
 | Contents item | One item of a Work's Table of Contents. |
 | Description | Work Abstract/Description. |
@@ -152,7 +160,7 @@ The map does not record which records use an entry. That changes with every buil
 
 ### 4.6 Relationships
 
-- A Work has one or more Authors, and zero or more Supervisors and Contributors, all of whom are Researchers.
+- A Work has one or more Authors, and zero or more Supervisors, Thesis Committee Members, and Contributors, all of whom are Researchers.
 - A Work is found in one or more Sources, with a Source Index for each where the source has one.
 - A Work is associated with one or more Institutions.
 - A Researcher is affiliated with zero or more Institutions.
@@ -202,9 +210,9 @@ Sources write the same thing in different ways: one prints a degree as "M.Phil."
 
 - **NM-1** Date, Degree, Institution, Subject, and Language each have a normalised value, held beside the value the source prints. The printed value is kept and is never overwritten (DM-3).
 - **NM-2 Date** — the normalised date is a four-digit year. A range such as "1986-87" is normalised to one year by a stated rule. A year that is plainly a misprint, or cannot be read as a year, is left without a normalised value and reported.
-- **NM-3 Degree** — each printed degree is mapped to one of four values: Undergrad (இளங்கலை), Master's (முதுகலை), Doctorate (முனைவர்), or Other (ஏனையவை). The exact degree the source prints (for example M.Phil. or M.Litt.) is kept on the record and is still used to tell works apart during de-duplication.
-- **NM-4 Institution** — each printed institution name or abbreviation is mapped to one Institution record, whichever language, spelling, or abbreviation the source uses.
-- **NM-5 Subject** — each printed subject heading or keyword is mapped to one or more values on a single subject list shared by all sources.
+- **NM-3 Degree** — each printed degree is mapped to one of five values: Undergrad (இளங்கலை), Master's (முதுகலை), MPhil (இளமுனைவர்), Doctorate (முனைவர்), or Other (ஏனையவை). The exact degree the source prints (for example M.A. or M.Litt.) is kept on the record and is still used to tell works apart during de-duplication.
+- **NM-4 Institution** — each printed institution name or abbreviation is mapped to one Institution record, whichever language, spelling, or abbreviation the source uses. Where a work names several institutions, each is mapped separately, and the work is counted under each of them in the Institution facet.
+- **NM-5 Subject** — each printed subject heading or keyword is mapped to one or more values on a single subject list shared by all sources. Additional Keywords are not normalised: they stay as the source prints them and are not part of the Subject facet.
 - **NM-6** The mappings from printed values to normalised values are hand-kept, version-controlled files, separate from the generated records. They are applied on every regeneration.
 - **NM-7** A printed value that has no mapping is reported by the build and is not guessed. The work still appears on the portal, without a value in that facet.
 - **NM-8** De-duplication compares normalised values where they exist (DD-11).
@@ -244,7 +252,7 @@ Sources write the same thing in different ways: one prints a degree as "M.Phil."
 - **TR-6** A translation made or reviewed by a person is never overwritten by a machine run. A machine run only adds missing entries, or replaces machine-made entries that have not been reviewed.
 - **TR-7** When an original value changes, the new text is translated afresh. The entry for the old text is kept, unused, and is picked up again if the original reverts. The change is listed for review, together with the earlier translation where a person made or reviewed it.
 - **TR-8** The translation map is keyed by the original text (after normalising Unicode form and whitespace), the field kind, and the kind of entry (translation or transliteration), not by record. The same text in two field kinds has two entries, which can differ. The requirements in this section apply to transliterations in the same way as to translations. It is version-controlled, kept separately from the generated master data records, and is never regenerated from scratch.
-- **TR-9** List-like fields (Table of Contents, Subjects/Keywords) are translated item by item, so that a correction to one item does not discard the translations of the others.
+- **TR-9** List-like fields (Table of Contents, Subjects/Keywords, Additional Keywords) are translated item by item, so that a correction to one item does not discard the translations of the others.
 - **TR-10** In the rare case where the same text in the same field kind needs different translations in different records, a translation can be recorded for one field of one record, and takes precedence over the map.
 - **TR-11** Each build reports the entries added to the map, the entries no longer used, and the fields whose original value changed since the previous build. It also writes a usage list giving, for each entry, the records and fields that use it, so that a reviewer can see where a text occurs.
 - **TR-12** Translations can be listed and reviewed by field kind.
@@ -259,7 +267,7 @@ Sources write the same thing in different ways: one prints a degree as "M.Phil."
 - **FR-2** In the item view, each Institution is a link to a page for that Institution, which shows its details and lists its Works below.
 - **FR-3** In the item view, each Researcher is a link to a page for that Researcher, which shows their details and lists below the Works they authored, supervised, or contributed to.
 - **FR-4** The user can browse the list of Works and narrow it with facets. The facets are Subject, Date, Institution, Degree, Language, and Source. Each facet shows its values with the number of Works for each, several facets can be applied together, and they can be combined with a search.
-- **FR-5** Search across Works by title, author, and keywords, in both Tamil and English. A search matches either the original or the translated value. It also covers supervisor, subject, institution, and year; all the words typed must be present, part of a word matches, and capitals and Latin accent marks are ignored.
+- **FR-5** Search across Works by title, author, and keywords, in both Tamil and English. A search matches either the original or the translated value. It also covers supervisor, subject, additional keywords, institution, and year; all the words typed must be present, part of a word matches, and capitals and Latin accent marks are ignored.
 - **FR-6** Work pages link out to the Url where one is recorded.
 - **FR-7** Work pages show every source the record was found in, each with its source index.
 - **FR-8** In the item view, each Source is a link to a page for that Source, which shows its name, description, and URL, and lists below the Works found in it.

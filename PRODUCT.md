@@ -38,7 +38,7 @@ One de-duplicated record per work, combined from printed bibliographies that are
 - Second-language values are machine translations or rule-based transliterations unless a person has reviewed them, and must be labelled as such.
 - Original values are shown as the source prints them, beside any translation, with the original identified.
 - Researcher records are names only; nothing else is known about a person from the current sources.
-- Terminology: Work, Researcher, Institution, Source; Degree groups are Undergrad (இளங்கலை), Master's (முதுகலை), Doctorate (முனைவர்), Other (ஏனையவை).
+- Terminology: Work, Researcher, Institution, Source; Degree groups are Undergrad (இளங்கலை), Master's (முதுகலை), MPhil (இளமுனைவர்), Doctorate (முனைவர்), Other (ஏனையவை).
 
 ## Brand Commitments
 

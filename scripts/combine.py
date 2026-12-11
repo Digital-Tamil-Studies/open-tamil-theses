@@ -108,18 +108,18 @@ def load_decisions() -> dict[tuple[str, str], str]:
 
 
 def new_record(entry_key: str, source_id: str, row: dict, normalised: dict) -> dict:
-    fields = {f: c.clean(row.get(f, "")) for f in c.WORK_FIELDS if c.clean(row.get(f, ""))}
+    fields = {f: field_value(f, row) for f in c.WORK_FIELDS if field_value(f, row)}
     return {
         # Derived from the first source that has the work and its index there,
         # so the id is the same after every regeneration (SRD DM-1).
         "id": entry_key.replace(":", "-"),
-        "fields": {f: ([v] if f in c.MULTI_VALUE_FIELDS else v) for f, v in fields.items()},
+        "fields": fields,
         "field_sources": {f: source_id for f in fields},          # which source each value came from (DD-7)
         "other_script": {},                                       # the same value as another source writes it
         "normalised": {
             "year": normalised["year"],
             "degree_id": normalised["degree_id"],
-            "institution_id": normalised["institution_id"],
+            "institution_ids": [s for s in normalised["institution_ids"].split(";") if s],
             "subject_ids": [s for s in normalised["subject_ids"].split(";") if s],
             "language_ids": [s for s in normalised["language_ids"].split(";") if s],
             "language_assumed": normalised["language_assumed"] == "yes",
@@ -127,6 +127,13 @@ def new_record(entry_key: str, source_id: str, row: dict, normalised: dict) -> d
         "sources": [source_ref(source_id, row)],
         "entries": [entry_key],
     }
+
+
+def field_value(field: str, row: dict):
+    """A Work field of a source entry: a list for a multi-value field, else text."""
+    if field in c.MULTI_VALUE_FIELDS:
+        return c.split_values(row.get(field, ""))
+    return c.clean(row.get(field, ""))
 
 
 def source_ref(source_id: str, row: dict) -> dict:
@@ -147,16 +154,15 @@ def merge(record: dict, entry_key: str, source_id: str, row: dict, normalised: d
                             "new_value": new, "new_source": source_id, "new_entry": entry_key})
 
     for field in c.WORK_FIELDS:
-        new = c.clean(row.get(field, ""))
+        new = field_value(field, row)
         if not new:
             continue
         old = record["fields"].get(field)
         if not old:
-            record["fields"][field] = [new] if field in c.MULTI_VALUE_FIELDS else new
+            record["fields"][field] = new
             record["field_sources"][field] = source_id
         elif field in c.MULTI_VALUE_FIELDS:
-            if new not in old:
-                old.append(new)
+            old.extend(value for value in new if value not in old)
         elif c.match_key(old) == c.match_key(new) and c.script(old) == c.script(new):
             pass  # the same value, give or take punctuation
         elif c.script(old) != c.script(new):
@@ -169,7 +175,10 @@ def merge(record: dict, entry_key: str, source_id: str, row: dict, normalised: d
             differs(field, old, new)
 
     held = record["normalised"]
-    for field in ("year", "degree_id", "institution_id"):
+    for institution in filter(None, normalised["institution_ids"].split(";")):
+        if institution not in held["institution_ids"]:
+            held["institution_ids"].append(institution)
+    for field in ("year", "degree_id"):
         if normalised[field] and not held[field]:
             held[field] = normalised[field]
         elif normalised[field] and normalised[field] != held[field] and field != "year":  # "date" reports the year
@@ -209,7 +218,8 @@ def main() -> None:
         new_count = 0
         for row in rows:
             entry_key = f"{sid}:{row['record_key']}"
-            normalised = {f: row.get(f, "") for f in ("year", "degree_id", "degree_match", "institution_id", "subject_ids",
+            normalised = {f: row.get(f, "") for f in ("year", "degree_id", "degree_match", "institution_id",
+                                                     "institution_ids", "subject_ids",
                                                      "language_ids", "language_assumed")}
             keys = keys_of(row, normalised)
 
@@ -259,7 +269,7 @@ def main() -> None:
                     "title_a": other["fields"].get("title", ""), "title_b": row.get("title", ""),
                     "author_a": other["fields"].get("author", ""), "author_b": row.get("author", ""),
                     "degree_a": other["fields"].get("degree", ""), "degree_b": row.get("degree", ""),
-                    "institution_a": other["fields"].get("institution_publisher", ""),
+                    "institution_a": "; ".join(other["fields"].get("institution_publisher", [])),
                     "institution_b": row.get("institution_publisher", ""),
                     "date_a": other["fields"].get("date", ""), "date_b": row.get("date", ""),
                 })
@@ -270,13 +280,13 @@ def main() -> None:
     for r in records:
         line = {f: ("; ".join(v) if isinstance(v, list) else v) for f, v in r["fields"].items()}
         line.update(id=r["id"], year=r["normalised"]["year"], degree_id=r["normalised"]["degree_id"],
-                    institution_id=r["normalised"]["institution_id"],
+                    institution_ids="; ".join(r["normalised"]["institution_ids"]),
                     subject_ids="; ".join(r["normalised"]["subject_ids"]),
                     language_ids="; ".join(r["normalised"]["language_ids"]),
                     sources="; ".join(f"{s['source']}:{s['source_index']}" for s in r["sources"]),
                     other_script="; ".join(f"{f}: {o['value']}" for f, os in r["other_script"].items() for o in os))
         flat.append(line)
-    c.write_csv(c.WORKS_CSV, ["id", *c.WORK_FIELDS, "year", "degree_id", "institution_id", "subject_ids", "language_ids",
+    c.write_csv(c.WORKS_CSV, ["id", *c.WORK_FIELDS, "year", "degree_id", "institution_ids", "subject_ids", "language_ids",
                               "sources", "other_script"], flat)
     c.write_csv(c.REPORTS / "duplicates_merged.csv",
                 ["work_id", "merged_entry", "why", "work_title", "entry_title", "work_author", "entry_author"], merged)

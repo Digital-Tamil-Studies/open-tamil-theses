@@ -134,14 +134,15 @@ be left out or left empty.
 |---|---|
 | `title` | Required. Shown, searched, and matched against other sources. |
 | `author` | Researcher. Shown, searched, matched. |
-| `supervisor`, `contributors` | Shown; each name gets a researcher page. |
+| `supervisor`, `thesis_committee_members`, `contributors` | Shown; each name gets a researcher page. |
 | `date` | Printed date. A four-digit year is taken from it for the Year facet. |
-| `degree` | Printed degree, mapped to Undergrad / Master's / Doctorate / Other. |
-| `institution_publisher` | Printed institution name, mapped to an institution record. |
+| `degree` | Printed degree, mapped to Undergrad / Master's / MPhil / Doctorate / Other. |
+| `institution_publisher` | Printed institution name, mapped to an institution record. Several institutions (for example a university and its affiliated college) are separated with `;`; each is mapped on its own, and the first is the one used when looking for duplicates. |
 | `institution_code` | Printed abbreviation; used for the mapping when the name is empty. |
-| `subjects_keywords` | Printed subject heading, mapped to the shared subject list. |
+| `subjects_keywords` | Printed subject heading, mapped to the shared subject list. Several headings are separated with `;`. |
+| `additional_keywords` | Finer keywords the source gives beside its subject heading, separated with `;`. Shown and searched as printed; not mapped to the subject list. |
 | `language` | Language of the work, if the source states it. |
-| `pages`, `table_of_contents`, `abstract_description`, `discipline_department`, `url`, `publication` | Shown on the work's page. In `table_of_contents`, separate items with ` - ` so they are translated one by one. |
+| `pages`, `table_of_contents`, `abstract_description`, `discipline_department`, `url`, `publication` | Shown on the work's page. Several values of `url` are separated with `;`. In `table_of_contents`, separate items with ` - ` so they are translated one by one. |
 | `source_index_number` | The entry's number in the source. Identifies the entry, and gives the work its id. |
 | `source_printed_page`, `source_pdf_page` | Shown with the source reference. |
 | `extraction_notes` | For reviewers only; not shown. |

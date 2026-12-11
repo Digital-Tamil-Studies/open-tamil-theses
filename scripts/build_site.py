@@ -25,7 +25,7 @@ RESEARCHERS_JSON = c.GENERATED / "researchers.json"
 LANGS = ("ta", "en")
 MARKER = ".generated-by-build-site"   # only a folder holding this file is ever deleted
 ROLES = (("author", "works_as_author"), ("supervisor", "works_as_supervisor"),
-         ("contributors", "works_as_contributor"))
+         ("thesis_committee_members", "works_as_committee_member"), ("contributors", "works_as_contributor"))
 
 esc = html.escape
 
@@ -210,7 +210,7 @@ class Site:
             return f'<span class="second" lang="{text_lang(text)}">{t("as_printed")}: {esc(text)}</span>'
 
         for field, key in (("author", "field_author"), ("supervisor", "field_supervisor"),
-                           ("contributors", "field_contributors")):
+                           ("thesis_committee_members", "field_committee"), ("contributors", "field_contributors")):
             value = self.both(work, field)
             if value:
                 rows.append((t(key), self.pair(value, lang, f'../researcher/{people[field]}.html')))
@@ -221,11 +221,11 @@ class Site:
             group = (f'<a href="../index.html?degree={normal["degree_id"]}">{esc(self.label("degrees", normal["degree_id"], lang))}</a>'
                      if normal["degree_id"] else "")
             rows.append((t("field_degree"), group + (printed(fields["degree"]) if fields.get("degree") else "")))
-        if normal["institution_id"] or fields.get("institution_publisher"):
-            name = (f'<a href="../institution/{normal["institution_id"]}.html">'
-                    f'{esc(self.label("institutions", normal["institution_id"], lang))}</a>' if normal["institution_id"] else "")
+        if normal["institution_ids"] or fields.get("institution_publisher"):
+            names = ", ".join(f'<a href="../institution/{i}.html">{esc(self.label("institutions", i, lang))}</a>'
+                              for i in normal["institution_ids"])
             rows.append((t("field_institution"),
-                         name + (printed(fields["institution_publisher"]) if fields.get("institution_publisher") else "")))
+                         names + "".join(printed(s) for s in fields.get("institution_publisher", []))))
         if fields.get("date"):
             year = normal["year"]
             shown = (f'<a href="../index.html?from={year}&amp;to={year}">{esc(year)}</a>' if year else "")
@@ -240,6 +240,14 @@ class Site:
             names = ", ".join(f'<a href="../index.html?subject={i}">{esc(self.label("subjects", i, lang))}</a>'
                               for i in normal["subject_ids"])
             rows.append((t("field_subjects"), names + "".join(printed(s) for s in fields.get("subjects_keywords", []))))
+        if fields.get("additional_keywords"):
+            second = work.get("second_language", {}).get("additional_keywords") or []
+            items = []
+            for position, keyword in enumerate(fields["additional_keywords"]):
+                translated = second[position][0]["text"] if position < len(second) and second[position] else ""
+                extra = f'<span class="second" lang="{text_lang(translated)}">{esc(translated)}</span>' if translated else ""
+                items.append(f'<span lang="{text_lang(keyword)}">{esc(keyword)}</span>{extra}')
+            rows.append((t("field_additional_keywords"), ", ".join(items)))
         if fields.get("pages"):
             rows.append((t("field_pages"), esc(fields["pages"])))
 
@@ -324,8 +332,8 @@ class Site:
 
         by_institution, by_source = defaultdict(list), defaultdict(list)
         for work in self.works:
-            if work["normalised"]["institution_id"]:
-                by_institution[work["normalised"]["institution_id"]].append(work["id"])
+            for institution in work["normalised"]["institution_ids"]:
+                by_institution[institution].append(work["id"])
             for ref in work["sources"]:
                 by_source[ref["source"]].append(work["id"])
 
@@ -440,14 +448,16 @@ class Site:
                 "t": [self.show(title, "ta"), self.show(title, "en")],
                 "a": [self.show(author, "ta"), self.show(author, "en")],
                 "y": int(normal["year"]) if normal["year"] else 0,
-                "d": normal["degree_id"], "n": normal["institution_id"],
+                "d": normal["degree_id"], "n": normal["institution_ids"],
                 "j": normal["subject_ids"], "l": normal["language_ids"],
                 "r": sorted({ref["source"] for ref in work["sources"]}),
             }
             if supervisor:
                 row["s"] = [self.show(supervisor, "ta"), self.show(supervisor, "en")]
-            if work["fields"].get("subjects_keywords"):
-                row["k"] = " ".join(work["fields"]["subjects_keywords"])
+            keywords = work["fields"].get("subjects_keywords", []) + work["fields"].get("additional_keywords", [])
+            keywords += [s[0]["text"] for s in work.get("second_language", {}).get("additional_keywords", []) if s]
+            if keywords:
+                row["k"] = " ".join(keywords)
             rows.append(row)
         target = SITE / "data" / "works.json"
         target.parent.mkdir(parents=True)

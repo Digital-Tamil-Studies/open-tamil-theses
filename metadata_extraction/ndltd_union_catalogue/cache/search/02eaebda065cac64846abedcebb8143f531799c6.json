@@ -1,0 +1,1 @@
+{"q": "rameswaram", "page": 1, "page_size": 100, "total": 0, "items": [], "facets": {"repo_id_s": [], "year_i": [], "degree_level_group_ss": [], "language_ss": [], "field_broad_ss": [], "field_ss": []}, "backend": "solr", "profile": "metadata", "applied_filters": {"repo_id": null, "year": null, "degree_level": null, "language": null, "field": null}}

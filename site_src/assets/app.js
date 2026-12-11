@@ -64,7 +64,7 @@
       r.fa = fold(r.a[0] + " \n " + r.a[1]);
       r.fr = fold([(r.s || []).join(" "), r.k || "",
         r.v.subject.map(function (v) { return label("subject", v); }).join(" "),
-        label("institution", r.v.institution[0]), r.y || ""].join(" "));
+        r.v.institution.map(function (v) { return label("institution", v); }).join(" "), r.y || ""].join(" "));
       if (r.y) { yearMin = yearMin ? Math.min(yearMin, r.y) : r.y; yearMax = Math.max(yearMax, r.y); }
     });
     LISTS.forEach(function (f) { totals[f.key] = countValues(rows, f.key); });
@@ -182,7 +182,7 @@
       var bits = [];
       bits.push(r.a[L] ? '<span lang="' + (isTamil(r.a[L]) ? "ta" : "en") + '">' + highlight(r.a[L], words) + "</span>"
         : '<span class="absent">' + escapeHtml(S.no_author) + "</span>");
-      if (r.n) bits.push(escapeHtml(label("institution", r.n)));
+      if (r.n && r.n.length) bits.push(escapeHtml(r.n.map(function (v) { return label("institution", v); }).join(", ")));
       if (r.y) bits.push('<span class="year">' + r.y + "</span>");
       if (r.j && r.j.length) {
         bits.push('<span class="subjects">' + r.j.map(function (v) { return highlight(label("subject", v), words); }).join(", ") + "</span>");

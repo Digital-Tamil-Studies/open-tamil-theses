@@ -26,7 +26,7 @@ import common as c
 
 RESEARCHERS_JSON = c.GENERATED / "researchers.json"
 DECISIONS = c.DATA / "decisions" / "researchers.csv"
-ROLES = ("author", "supervisor", "contributors")
+ROLES = c.RESEARCHER_ROLES
 
 
 def name_key(name: str) -> str:
